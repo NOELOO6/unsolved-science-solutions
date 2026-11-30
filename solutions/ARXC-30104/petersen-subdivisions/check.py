@@ -124,6 +124,25 @@ def check():
     assert all(sorted(len(c & m) for m in MATCHINGS) == [0,2,2,2,2,2] for c in five)
     assert all(len(c & m) == 2 for c in six for m in MATCHINGS)
     assert all(len([c for c in five if not m & c]) == 2 for m in MATCHINGS)
+    sides = []
+    for matching in MATCHINGS:
+        complements = [c for c in five if not matching & c]
+        side = {v for e in complements[0] for v in EDGES[e]}
+        other = {v for e in complements[1] for v in EDGES[e]}
+        assert len(side) == len(other) == 5 and not side & other
+        assert all(((u in side) != (v in side)) == (e in matching)
+                   for e, (u, v) in enumerate(EDGES))
+        sides.append(side)
+    for u, v in combinations(range(10), 2):
+        assert sum((u in s) != (v in s) for s in sides) == (2 if (u,v) in EDGES else 4)
+    induced = 0
+    for e, f in combinations(range(15), 2):
+        if any({e, f} <= c for c in five):
+            continue
+        assert all(u != v and tuple(sorted((u, v))) not in EDGES for u in EDGES[e] for v in EDGES[f])
+        assert all(not {e,f} <= m for m in MATCHINGS)
+        induced += 1
+    assert induced
     matrix = [[int(e in c)-int(e in six[0]) for e in range(15)] for c in six[1:]]
     assert rank(matrix) == 9
     group = action()
