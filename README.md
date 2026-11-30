@@ -43,6 +43,12 @@ Proofs for numbered questions from [Unsolved Science](https://unsolvedscience.or
 
 The two ARXM-30156 PRs use the catalog's **reduction** category. They solve the named questions by reducing them to explicit algebraic tests. The catalog gives the anthology a single solution slot, previously used for [Problem 9.2 on spheres](https://github.com/Okidoki9903/unsolved-science/pull/391). The PR pages record maintainer decisions and site checks.
 
+## LeftToSolve physics
+
+| Problem | Verified result | LeftToSolve |
+| --- | --- | --- |
+| [Dimer entropy of the simple cubic lattice](physics/cubic-lattice-dimer-constant/) | Exact-arithmetic lower bound of 0.445062 per lattice site. The write-up derives the bound from local matching probabilities and includes a reproducible certificate. | [Physics proposal #145875](https://github.com/lefttosolve2/open-math-agents/pull/145875) |
+
 ## Verification
 
 For a quick check of a tetrahedron and a circle–ellipse pair, run the following from this repository with Python 3.10 or later. It uses exact rational arithmetic and the standard library.
