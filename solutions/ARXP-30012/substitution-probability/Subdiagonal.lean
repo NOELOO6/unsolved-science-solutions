@@ -4,7 +4,7 @@ import Mathlib.Tactic.Ring
 
 namespace SubstitutionProbability
 
-def entry (a b t : ℝ) : ℝ := t*a+t*(t-1)*b/2
+noncomputable def entry (a b t : ℝ) : ℝ := t*a+t*(t-1)*b/2
 
 /-- Two entries determine the first free digit without the quadratic slope. -/
 theorem eliminate_slope (a b t : ℝ) :
