@@ -13,6 +13,8 @@ def rat(value):
 
 
 def exact(value):
+    if z3.is_int_value(value):
+        return F(value.as_long())
     return F(value.numerator_as_long(), value.denominator_as_long())
 
 
