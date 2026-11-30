@@ -2,6 +2,8 @@
 
 For fixed period $K$, the scalar cycle search in Goujaud, Taylor and Dieuleveut sorts the $K$ iterates and solves one linear feasibility problem per proposed order. Section 2 suggests that one order suffices. We give an exact counterexample at $K=5$. On every fixed smooth strongly convex class $0<\mu<L$, the minimum number of orders required is unbounded: it grows at least logarithmically along all odd periods. For each $K\ge3$ there is also a single class arbitrarily close to condition number one on which different tunings require at least $\varphi(K)/2$ orders. Time shifts and global sign changes do not eliminate these obstructions. [Original paper, §2](https://arxiv.org/abs/2502.19916)
 
+For the main scalar nonacceleration question, a separate estimate lowers the published asymptotic upper bound on the best rate coefficient from $50/3$ to $16$. This reaches the known limit of the single-jump cycle and slow-quadratic method. [Rate proof](RATE.md)
+
 ## An exact five-cycle
 
 Use the iteration $x_{t+1}=(1+\beta)x_t-\beta x_{t-1}-\gamma g(x_t)$, with $g=f'$. Fix $\gamma=1$, $\beta=99/100$, $\mu=7/2$, and $L=15/4$. The period-five orbit is

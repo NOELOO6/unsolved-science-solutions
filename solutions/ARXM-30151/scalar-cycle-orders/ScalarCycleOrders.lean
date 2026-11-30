@@ -186,4 +186,20 @@ theorem zeros_switch_sign (b u v : ℝ) (hb : 0 < b) (hu : 0 < u)
   rw [h]
   exact mul_neg_of_neg_of_pos (neg_lt_zero.mpr hb) hu
 
+/-- The selected discrete frequency satisfies the sufficient cycle inequality. -/
+theorem mesh_cycle (h d q e : ℝ) (hh : 0 ≤ h)
+    (mesh : 4*e^2 ≤ 9/32*h^3)
+    (small : d ≤ h*(1/8 - q/2 - 9*h/64)) :
+    4*e^2 - h^2/4 + 2*h*d + q*h^2 ≤ 0 := by
+  nlinarith [mul_nonneg hh (sub_nonneg.mpr small)]
+
+theorem large_step_discriminant (d u : ℝ) (hd : 0 ≤ d) (hu : 0 ≤ u)
+    (h : 400*u ≤ 81*d^2) :
+    (2*d/5)^2 ≤ (d+u)^2-4*u := by
+  nlinarith [mul_nonneg hd hu, sq_nonneg u, sq_nonneg d]
+
+theorem uniform_denominator (h q : ℝ) (hbound : h ≤ 400*q)
+    (hq : q ≤ 1/1024) : 0 < 1-454*q ∧ 1-454*q ≤ 1-4*q-9*h/8 := by
+  constructor <;> linarith
+
 end ScalarCycleOrders
