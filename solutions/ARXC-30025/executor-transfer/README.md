@@ -1,0 +1,44 @@
+# What paired principle annotations identify about executor transfer
+
+Clifford et al. measure two kinds of disagreement: changing the executor on a fixed vote matrix (§3.2) and changing the annotator while holding principle text fixed (§3.3). Tables 6 and 7 report per-principle applicability and conditional vote agreement. What can these summaries establish about the final majority or priority decision? We give the **sharp identified interval** for every collection of paired ternary vote tables. Endpoints come with explicit joint vote distributions. For odd binary majority with heterogeneous symmetric error tables, we give a closed form.
+
+The result concerns identifiable execution behavior. Whether a principle faithfully describes a human's reasons for preferring one response is a different empirical question. The source already measures executor agreement when joint row-level annotations are available. The earlier catalog audit illustrated disagreement between two rules under uniform configurations. Here cross-principle dependence is unknown, and both extremizers must match the **same observed tables**. [Clifford et al., §§3.2–3.3 and Appendix K](https://arxiv.org/pdf/2606.30116) · [Authors' release](https://github.com/eleanor-clifford/OpenProblemsInCAI) · [Prior specification audit](https://github.com/Okidoki9903/unsolved-science/pull/816)
+
+## Arbitrary paired vote tables
+
+Let (Xⱼ,Yⱼ)∈{−1,0,+1}² be the two annotators' votes on principle j, with zero denoting abstention. For each j, the nine-cell probability table Pⱼ is given. No independence assumption is made. Fix an executor on each side. Majority accumulates the signed sum and predicts +1 on a tie, as in the source's Algorithm 2. Priority uses the first nonzero vote in a specified order and defaults to +1 if all abstain.
+
+Keep a state (s,t) containing both executors' running states after j principles. In layer j add an arc for each positive-probability letter pair (u,v) from the incoming state to its deterministic successor. Put unit flow at the starting state and impose flow conservation at intermediate states. For each j,u,v require the sum over arcs with that label in layer j to equal Pⱼ(u,v). Minimize or maximize the terminal flow into states whose two decisions differ.
+
+**Proof of sharpness.** Any joint ballot law induces feasible arc flows by taking its path marginals. Conversely every feasible flow decomposes into unit-total weighted paths in the layered acyclic graph. Each path is a full joint ballot, and its weight realizes the required paired tables by the layer equations. The terminal objective is exactly the disagreement probability. The feasible set is nonempty (the product across layers is one admissible joint law), compact and convex. Both endpoints are attained and every intermediate value is obtained by mixing. For rational input there are rational endpoint witnesses, realizable as finite datasets after clearing denominators. If the dataset size itself is fixed, integral arc counts are necessary; the population interval may then be wider.
+
+For d principles two majority scores require at most (2j+1)² states after j votes, yielding O(d³) arcs. Two priorities in common scan order use nine states and O(d) arcs. Different priority orders can be handled by remembering each side's best applicable rank and sign seen so far. When comparing rules on the *same* annotations, set the off-diagonal cells of Pⱼ to zero and run the two different executors. A summary such as conditional vote agreement h can replace full table rows by linear constraints, for example Pr[X=Y≠0]=h Pr[X≠0,Y≠0], with positive joint coverage specified so the ratio exists. A labeled outcome can also be carried as a constant two-valued state when label-conditioned summaries are available.
+
+`flow.py` implements full paired tables for majority and common-scan-order priority, runs exact rational linear optimization and checks the reconstructed endpoints against every supplied table. The general method uses the classical path decomposition of a flow. Tight bounds for scalar combinatorial sums from marginal information have an established literature; here the terminal event compares two different stateful decisions on paired, possibly abstaining votes. [Prior work on extremal probability bounds](https://optimization-online.org/wp-content/uploads/2021/08/8566-1.pdf)
+
+## A closed form for heterogeneous majority errors
+
+Suppose d is odd and every principle is applicable. At coordinate j the two agreement cells each have probability (1−εⱼ)/2 and the two disagreement cells each have probability εⱼ/2. Write S=Σεⱼ. Then the sharp interval for **final disagreement** is
+
+    [max(0, S−d+1), min(1, S)].
+
+Necessity follows row by row. Opposite decisions require at least one flipped vote. Equal decisions require at least one unchanged vote, since complementing all d votes reverses an odd majority. Averaging the flip count gives both bounds.
+
+For sufficiency, prescribe the set F of flipped coordinates, with k=|F|. To force opposite outputs when k>0, give F signed sum 1 if k is odd, or 2 if k is even, and give its complement signed sum 0 or 1, respectively. Both sums are achievable by parity. To force equal outputs when k<d, give F sum 0 or 1 according to its parity, and its complement sum 1 or 2, respectively. If k is odd and k<d its complement has positive even size. Negating both complete ballots with probability 1/2 preserves the output relation and yields the specified symmetric table for each flip probability.
+
+To attain the upper endpoint lay consecutive intervals of lengths εⱼ around a unit circle, wrapping modulo one. For a uniform point on the circle take F as the set of containing intervals. The event F≠∅ has probability min(1,S); force opposite outputs on every such row. For the lower endpoint use consecutive intervals of lengths 1−εⱼ for the **unchanged** coordinates. This minimizes Pr[F is all coordinates] to max(0,S−d+1); force equal outputs on every other row. Interval endpoints give finitely supported witnesses without any simulation. Thus even per-principle agreement of 1−1/d can coexist with disagreement on every final decision or agreement on every one (odd d≥3).
+
+## Calibrating the ambiguity to the reported percentages
+
+Here is an explicit ternary construction for **even d≥4** with no tied decisions. Let c be coverage agreement and h the agreement conditional on both votes being present. If q=1−h belongs to [2/d,1−2/d], two joint ballot laws with identical per-coordinate **nine-cell tables** can give respectively 0% and 100% final disagreement.
+
+With probability c make all votes present on both sides. For a row with the same strict majority, attainable symmetric endpoint flip fractions are zero (identical unanimous ballots) and (d−2)/d (keep two + votes, flip the remaining balanced block). For a row with opposite strict majorities, the endpoint fractions are 2/d (flip two decisive + votes, keep a balanced block) and one (opposite unanimous ballots). In either world interpolate to q and randomize by a cyclic coordinate rotation and simultaneous sign. Each coordinate then has the same four-cell binary table in both worlds. On the remaining mass 1−c let the annotators vote on complementary halves, choosing the two half-ballot signs to realize the desired agreement. Random common sign, rotation and a random interchange of sides give the same four one-sided cells in both worlds. The joint applicability probability is c, making the reported conditional ratio well defined.
+
+For d=10 this applies to the two rounded **headline pairs** (82.8%,72.2%) and (80.9%,73.0%) in Tables 6 and 7. For d=30 it applies separately to **all 30 model-pair table entries** across the two methods. Each check uses the printed pair as target probabilities. These are compatibility examples for a pair of annotators at a time. The source reports averages across datasets; the constructions do not reconstruct its annotation rows or assert joint consistency of all six annotator models in a single population.
+
+## Reproduction
+
+* `python witnesses.py` constructs both endpoint distributions for 65 heterogeneous error vectors, then verifies all nine cells per coordinate for 32 pairs calibrated to the source tables. The script uses the standard library.
+* With `z3-solver==4.15.4.0`, run `python flow.py --self-test` to compare 16 compact-flow optima and realizing distributions to a separate full-ballot linear program.
+* For new tables, run `python flow.py input.json`. For example, use `{"rules":["majority","priority"],"tables":[{"1,1":"1/2","-1,0":"1/2"},{"-1,1":"1"}]}`. Both exact endpoints and their ballot witnesses are printed.
+* `Transfer.lean` proves the integrated flip-count inequalities and the sign inequalities used to construct the two ballot relations. The flow argument and endpoint constructions are proved above.
