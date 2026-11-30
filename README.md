@@ -4,6 +4,7 @@ Proofs for numbered questions from [Unsolved Science](https://unsolvedscience.or
 
 | Source problem | Result | Official submission |
 | --- | --- | --- |
+| [ARXC-30049 · Algebraic collisions of graph centrality](solutions/ARXC-30049/algebraic-centrality/) | A regular simple digraph disproves Problem 1 at exactly t=1. Connected simple bipartite graphs have arbitrarily many strict rank reversals. | [PR #1748](https://github.com/Okidoki9903/unsolved-science/pull/1748) |
 | [ARXC-30053 · Minimax learning from partial records](solutions/ARXC-30053/masked-interactions/) | Exact finite-sample minimax excess risk, identifiability, and a certified estimator for interaction probabilities. | [PR #1586](https://github.com/Okidoki9903/unsolved-science/pull/1586) |
 | [ARXC-30079 · Effective midpoint stumps in Optimal AdaBoost](solutions/ARXC-30079/effective-stumps/) | Sharp one-feature counts and saturation, with polynomial-horizon support lower bounds under label noise. | [PR #1540](https://github.com/Okidoki9903/unsolved-science/pull/1540) |
 | [ARXM-30149 · Polynomial cyclicity of the Hardy semigroup](solutions/ARXM-30149/polynomial-cyclicity/) | Exact finite zero-set test for every polynomial vector, including the boundary of the source family. | [PR #1488](https://github.com/Okidoki9903/unsolved-science/pull/1488) |
