@@ -42,3 +42,7 @@ Thus the polynomial orbit converges geometrically to the inverse throughout this
 ## Verification
 
 `moment_vanishing` verifies in Lean that the integration-by-parts recurrence forces every orbit moment below the first nonzero order to vanish. `excludes_closed_orbit` uses an actual continuous complex-linear functional and the topological closure of the complex span to certify exclusion. The differential identities, existence and uniqueness of the inverse, and the Fourier estimates are proved above. [Lean certificate](MomentObstruction.lean)
+
+## Extension to unbounded sources
+
+A supplementary analytic proof classifies all smooth data for which the integrating factor and its reciprocal are bounded on the source support. It gives an exact moment-determinacy test, a sharp stretched-exponential threshold, and an obstruction for spatial gaps even with general absorption. The Lean file in this submission verifies the two lemmas described above. [Read the supplementary proof](SpectralCriterion.md)
