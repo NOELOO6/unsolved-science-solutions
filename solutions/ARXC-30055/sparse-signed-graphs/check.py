@@ -1,10 +1,14 @@
 """Independent exact calculations for the signed-graph witnesses."""
 
+import argparse
+from hashlib import sha256
+from pathlib import Path
 from fractions import Fraction
 from itertools import product
 from math import isqrt
 
-from sparse import adjacency, automorphisms, exchanges, matching_counts, reverses
+from sparse import (adjacency, automorphisms, exchanges, matching_counts, odd_traces_vanish,
+                    reverses, signatures, vertices)
 
 
 def characteristic(matrix):
@@ -111,7 +115,47 @@ def check_minimax():
     assert shifted_minors(clustered, 1, 13, 5)[-1] == -269036352
 
 
+def check_catalog(path):
+    data = Path(path).read_bytes()
+    assert sha256(data).hexdigest() == 'cbebf320a2ab7f39c018bed0316d43a7653e8a89c8ab26b1638d736023090215'
+    graphs, bipartite, tested, symmetric = 0, 0, 0, 0
+    for line in data.splitlines():
+        if line[0] - 63 != 9:
+            continue
+        bits = ''.join(format(v - 63, '06b') for v in line[1:])
+        pairs = ((i, j) for j in range(1, 9) for i in range(j))
+        edges = [e for e, value in zip(pairs, bits) if value == '1']
+        assert len(edges) == 10
+        graphs += 1
+        rows = adjacency(9, edges)
+        colors, todo = {0: 0}, [0]
+        while todo:
+            i = todo.pop()
+            for j in vertices(rows[i]):
+                if j not in colors:
+                    colors[j] = 1 - colors[i]
+                    todo.append(j)
+        if all(colors[i] != colors[j] for i, j in edges):
+            bipartite += 1
+            continue
+        autos = None
+        for matrix in signatures(rows):
+            tested += 1
+            if odd_traces_vanish(matrix):
+                symmetric += 1
+                if autos is None:
+                    autos = list(automorphisms(rows))
+                assert any(reverses(matrix, image) for image in autos)
+    assert (graphs, bipartite, tested, symmetric) == (797, 130, 2668, 204)
+    print('Independent nine-vertex graph6 census passed.')
+
+
 if __name__ == '__main__':
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument('--catalog', help='Path to McKay’s ge10c.g6 for the independent census')
+    args = parser.parse_args()
+    if args.catalog:
+        check_catalog(args.catalog)
     check_books()
     check_extremal_graphs()
     check_seidel()

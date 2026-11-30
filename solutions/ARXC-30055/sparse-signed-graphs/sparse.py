@@ -1,7 +1,7 @@
 """Exact lower-bound census for the minimum-edge theorem, standard library only."""
 
 from functools import lru_cache
-from itertools import combinations, permutations
+from itertools import combinations, permutations, product
 
 
 def vertices(mask):
@@ -171,10 +171,16 @@ def reverses(matrix, image):
 
 def automorphisms(rows):
     n = len(rows)
-    for image in permutations(range(n)):
+    degree_classes = {}
+    for i, row in enumerate(rows):
+        degree_classes.setdefault(row.bit_count(), []).append(i)
+    cells = list(degree_classes.values())
+    domain = [i for cell in cells for i in cell]
+    for choice in product(*(permutations(cell) for cell in cells)):
+        image = dict(zip(domain, [v for cell in choice for v in cell]))
         if all(((rows[i] >> j) ^ (rows[image[i]] >> image[j])) & 1 == 0
                for i in range(n) for j in range(i)):
-            yield image
+            yield tuple(image[i] for i in range(n))
 
 
 def check_small(n):
