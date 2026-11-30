@@ -48,6 +48,7 @@ The two ARXM-30156 PRs use the catalog's **reduction** category. They solve the 
 
 | Problem | Verified result | LeftToSolve |
 | --- | --- | --- |
+| [Sources in absorbing transport](physics/krylov-solvability-of-steady-transport-with-absorption/) | Complete moment criterion for bounded changes of constant absorption, a sharp spectral-tail transition and an obstruction for spatial gaps at arbitrary absorption. | [Physics proposal #147398](https://github.com/lefttosolve2/open-math-agents/pull/147398) |
 | [Dimer entropy of the simple cubic lattice](physics/cubic-lattice-dimer-constant/) | Exact-arithmetic lower bound of 0.446083 per lattice site, combining reflected short cycles with 24 matching moments. | [Physics proposal #145875](https://github.com/lefttosolve2/open-math-agents/pull/145875) |
 
 ## Verification
