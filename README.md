@@ -4,6 +4,7 @@ Proofs for numbered questions from [Unsolved Science](https://unsolvedscience.or
 
 | Source problem | Result | Official submission |
 | --- | --- | --- |
+| [ARXP-30046 · Stationary kinetic exchange with two transfer cutoffs](solutions/ARXP-30046/two-cutoff-exchange/) | Exact moment-fit shape, finite-population variance, and a full classification of gamma equilibria for the paired transfer rule. | [PR #2027](https://github.com/Okidoki9903/unsolved-science/pull/2027) |
 | [ARXP-30061 · Cayley-table recovery under missing observations](solutions/ARXP-30061/isotope-recovery/) | Sharp sample orders for recovering group isotopes from product labels or scalar bits, with a separate obstruction for real-valued penalized fits. | [PR #2016](https://github.com/Okidoki9903/unsolved-science/pull/2016) |
 | [ARXP-30015 · Expressiveness of low-weight commuting quantum circuits](solutions/ARXP-30015/parity-collisions/) | Exact ordered collision probabilities at every moment and locality, including the first excess over full histogram matching. | [PR #2005](https://github.com/Okidoki9903/unsolved-science/pull/2005) |
 | [ARXP-30074 · Forward–backward particle-count correlations](solutions/ARXP-30074/hemisphere-leakage/) | A fixed two-class model produces the multiplicity-40 hump. Gives the sharp fixed-bin threshold for recovering leakage contrasts. | [PR #1968](https://github.com/Okidoki9903/unsolved-science/pull/1968) |
