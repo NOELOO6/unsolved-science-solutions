@@ -4,6 +4,7 @@ Proofs for numbered questions from [Unsolved Science](https://unsolvedscience.or
 
 | Source problem | Result | Official submission |
 | --- | --- | --- |
+| [ARXC-30067 · Fixed-memory AdamW under heavy tails](solutions/ARXC-30067/fixed-memory/) | Gives a matching growing-batch oracle rate and an all-horizon fixed-batch obstruction under the stated schedules. | [PR #1961](https://github.com/Okidoki9903/unsolved-science/pull/1961) |
 | [ARXC-30025 · Transfer of principle-based preferences](solutions/ARXC-30025/executor-transfer/) | Exact endpoint disagreement bounds and realizing vote distributions, including identical summary tables with opposite majority outcomes. | [PR #1956](https://github.com/Okidoki9903/unsolved-science/pull/1956) |
 | [ARXM-30144 · Branching in four dimensions and rectangular minimizers](solutions/ARXM-30144/four-dimensional-branching/) | Arbitrarily large optimal branching degree in fixed dimension four. All rectangular boundary minimizers at and above the inradius. | [PR #1952](https://github.com/Okidoki9903/unsolved-science/pull/1952) |
 | [ARXM-30051 · Robust bistability of stochastic operators](solutions/ARXM-30051/robust-bistability/) | A nine-type strictly non-Volterra operator has two attracting interior states that persist under perturbations. The proof gives the exact noise threshold. | [PR #1808](https://github.com/Okidoki9903/unsolved-science/pull/1808) |
