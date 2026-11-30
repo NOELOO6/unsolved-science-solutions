@@ -106,7 +106,19 @@ if __name__ == '__main__':
     import sys
     if len(sys.argv)>1:
         k = int(sys.argv[1])
-        if '--input' in sys.argv:
+        if '--cnf' in sys.argv:
+            order,tiles = indexed(k,'--fixed' in sys.argv)
+            incident = [[] for p in order]
+            for index, tile in enumerate(tiles,1):
+                for v in tile:
+                    incident[v].append(index)
+            clauses = list(incident)
+            for choices in incident:
+                clauses.extend((-a,-b) for a,b in combinations(choices,2))
+            print('p cnf',len(tiles),len(clauses))
+            for c in clauses:
+                print(*c,0)
+        elif '--input' in sys.argv:
             order,tiles = indexed(k,'--fixed' in sys.argv)
             print(len(order),len(tiles))
             for tile in tiles:

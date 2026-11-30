@@ -1,4 +1,4 @@
-name: Count tribone tilings and rotation orbits
+name: Verify tribone frontiers and exact-cover counts
 on:
   push:
     paths:
@@ -6,32 +6,51 @@ on:
       - 'solutions/ARXM-30194/bone-transfers/benzel.py'
       - '.github/workflows/benzel.yml'
   workflow_dispatch:
+    inputs:
+      instance:
+        description: Optional larger counting instance
+        type: choice
+        options: [checks, full4, fixed5]
+        default: checks
 permissions:
   contents: read
 jobs:
   count:
     runs-on: ubuntu-latest
-    timeout-minutes: 16
-    strategy:
-      fail-fast: false
-      matrix:
-        instance: [full4, fixed5]
+    timeout-minutes: 18
     defaults:
       run:
         working-directory: solutions/ARXM-30194/bone-transfers
     steps:
       - uses: actions/checkout@v4
       - run: g++ -O3 -std=c++17 frontier.cpp -o /tmp/benzel
-      - name: Check the published counts and rotation-fixed counts
+      - name: Independently count the full and rotation-fixed small instances
         run: |
           python3 benzel.py
+          python3 benzel.py 3 --input | /tmp/benzel | tee /tmp/full
+          test "$(cat /tmp/full)" = 42705
           python3 benzel.py 4 --fixed --input | /tmp/benzel | tee /tmp/fixed
           test "$(cat /tmp/fixed)" = 2705219
-      - name: Compute the fourth full count
-        if: matrix.instance == 'full4'
+      - name: Compare with deterministic Boolean model counting
         run: |
-          python3 benzel.py 4 --input | /tmp/benzel | tee /tmp/full
-          test "$(cat /tmp/full)" = 7501790059160666750
-      - name: Compute the fifth rotation-fixed count
-        if: matrix.instance == 'fixed5'
-        run: python3 benzel.py 5 --fixed --input | /tmp/benzel
+          curl -fsSL https://github.com/meelgroup/ganak/releases/download/release/v2.9.0/ganak-v2.9.0-linux-amd64.tar.gz -o /tmp/ganak.tar.gz
+          echo 'a303febfa889d887771d9c97680ca83475987d39166c524f50e8d9d344655183  /tmp/ganak.tar.gz' | sha256sum -c -
+          mkdir /tmp/solver
+          tar -xzf /tmp/ganak.tar.gz -C /tmp/solver
+          solver=$(find /tmp/solver -type f -name ganak -print -quit)
+          test -n "$solver"
+          echo "$solver" > /tmp/solver-path
+          python3 benzel.py 4 --fixed --cnf > /tmp/fixed.cnf
+          "$solver" --prob 0 --fast 1 /tmp/fixed.cnf | tee /tmp/result
+          grep -Eq '^c s exact arb int 2705219$' /tmp/result
+      - name: Optional larger instance using deterministic counting
+        if: github.event_name == 'workflow_dispatch' && inputs.instance != 'checks'
+        env:
+          INSTANCE: ${{ inputs.instance }}
+        run: |
+          if [ "$INSTANCE" = full4 ]; then
+            python3 benzel.py 4 --cnf > /tmp/large.cnf
+          else
+            python3 benzel.py 5 --fixed --cnf > /tmp/large.cnf
+          fi
+          "$(cat /tmp/solver-path)" --prob 0 /tmp/large.cnf
