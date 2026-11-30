@@ -1,3 +1,4 @@
+import Mathlib.Algebra.Group.Prod
 import Mathlib.Data.Real.Basic
 import Mathlib.Tactic.Linarith
 import Mathlib.Tactic.Ring
@@ -16,16 +17,34 @@ def Sidon (S : Set Dot) : Prop :=
   ∀ a ∈ S, ∀ b ∈ S, ∀ c ∈ S, ∀ d ∈ S,
     a+b = c+d → (a=c ∧ b=d) ∨ (a=d ∧ b=c)
 
+private theorem swap_eq (a b c d : Dot) : a-b=c-d ↔ a+d=c+b := by
+  constructor <;> intro e
+  all_goals
+    have ex := congrArg Prod.fst e
+    have ey := congrArg Prod.snd e
+    exact Prod.ext
+      (by first | change a.1-b.1=c.1-d.1 at ex | change a.1+d.1=c.1+b.1 at ex
+          first | change a.1+d.1=c.1+b.1 | change a.1-b.1=c.1-d.1
+          omega)
+      (by first | change a.2-b.2=c.2-d.2 at ey | change a.2+d.2=c.2+b.2 at ey
+          first | change a.2+d.2=c.2+b.2 | change a.2-b.2=c.2-d.2
+          omega)
+
 theorem displacement_sidon (S : Set Dot) : DistinctDifferences S ↔ Sidon S := by
   constructor
   · intro hd a ha b hb c hc d hd' eq
     by_cases h : a=c
-    · exact Or.inl ⟨h,add_left_cancel (h ▸ eq)⟩
-    · have swap : a-c = d-b := sub_eq_sub_iff_add_eq_add.mpr (by simpa [add_comm] using eq)
+    · subst c
+      have ex := congrArg Prod.fst eq
+      have ey := congrArg Prod.snd eq
+      exact Or.inl ⟨rfl, Prod.ext
+        (by change a.1+b.1=a.1+d.1 at ex; omega)
+        (by change a.2+b.2=a.2+d.2 at ey; omega)⟩
+    · have swap : a-c = d-b := (swap_eq a c d b).2 (by simpa only [add_comm] using eq)
       obtain ⟨x,y⟩ := hd a ha c hc d hd' b hb h swap
       exact Or.inr ⟨x,y.symm⟩
   · intro hs a ha b hb c hc d hd' ne eq
-    have swap : a+d=c+b := sub_eq_sub_iff_add_eq_add.mp eq
+    have swap : a+d=c+b := (swap_eq a b c d).1 eq
     rcases hs a ha d hd' c hc b hb swap with ⟨x,y⟩ | ⟨x,_⟩
     · exact ⟨x,y.symm⟩
     · exact (ne x).elim
