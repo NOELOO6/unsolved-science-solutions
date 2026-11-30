@@ -21,10 +21,11 @@ theorem cost_derivative (x : ℝ) : HasDerivAt cost
     (-(1-x)/horizontalNorm 4 (1-x) + Real.exp (horizontalNorm 1 x) *
        (x/horizontalNorm 1 x)) x := by
   have hsub : HasDerivAt (fun t : ℝ => 1-t) (-1) x := by
-    simpa using (hasDerivAt_const x (1:ℝ)).sub (hasDerivAt_id x)
+    exact (hasDerivAt_id x).const_sub (1:ℝ)
   have h := (((norm_derivative (c:=4) (by norm_num) (1-x)).comp x hsub).add
     (norm_derivative (c:=1) (by norm_num) x).exp).sub_const 1
-  convert h using 1 <;> unfold cost <;> simp [Function.comp_def] <;> ring
+  unfold cost
+  convert h using 1 <;> simp [Function.comp_def] <;> ring
 
 /-- Applied to the real algebraic numbers, 'avoidsExp' is the classical
 Hermite--Lindemann theorem. This lemma isolates its exact use. -/
@@ -38,8 +39,10 @@ theorem outside_field (K : Subfield ℝ)
   have hK : 1-x ∈ K := K.sub_mem K.one_mem hxK
   have hrK : horizontalNorm 1 x ∈ K :=
     closedSqrt _ (K.add_mem K.one_mem (K.pow_mem hxK 2))
+  have htwo : (2:ℝ) ∈ K := by convert K.add_mem K.one_mem K.one_mem using 1 <;> norm_num
+  have hfour : (4:ℝ) ∈ K := by convert K.add_mem htwo htwo using 1 <;> norm_num
   have hsK : horizontalNorm 4 (1-x) ∈ K :=
-    closedSqrt _ (K.add_mem (by exact_mod_cast K.natCast_mem 4) (K.pow_mem hK 2))
+    closedSqrt _ (K.add_mem hfour (K.pow_mem hK 2))
   have hr : 0 < horizontalNorm 1 x := by unfold horizontalNorm; positivity
   have hs : 0 < horizontalNorm 4 (1-x) := by unfold horizontalNorm; positivity
   apply avoidsExp _ hrK hr
