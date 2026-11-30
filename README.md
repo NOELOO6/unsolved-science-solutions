@@ -4,6 +4,7 @@ Proofs for numbered questions from [Unsolved Science](https://unsolvedscience.or
 
 | Source problem | Result | Official submission |
 | --- | --- | --- |
+| [ARXC-30006 · Costas density, binary Golomb recognition and minimum padding](solutions/ARXC-30006/sidon-and-padding/) | Log-density asymptotics, an exact characteristic-two recognition theorem, folding bounds and unequal-order common differences. | [PR #2495](https://github.com/Okidoki9903/unsolved-science/pull/2495) |
 | [ARXM-30078 · Cantorval sums and central differences](solutions/ARXM-30078/sums-and-differences/) | Both partner questions (11 and 12), an explicit counterexample to central interior (14), and two tail bounds (5 and 13). | [PR #2170](https://github.com/Okidoki9903/unsolved-science/pull/2170) |
 | [ARXC-30098 · Bayesian budget balance](solutions/ARXC-30098/interim-budget/) | Strong NP-completeness for all eight incentive, participation and budget combinations via an exact independence-number formula. | [PR #2167](https://github.com/Okidoki9903/unsolved-science/pull/2167) |
 | [ARXC-30163 · Three voter types](solutions/ARXC-30163/three-type-trades/) | Conjecture 6.3 for every prescribed row count and minimum invariant-trade length, with exactly three voter types. | [PR #2162](https://github.com/Okidoki9903/unsolved-science/pull/2162) |
