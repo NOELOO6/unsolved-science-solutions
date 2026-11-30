@@ -4,6 +4,7 @@ Proofs for numbered questions from [Unsolved Science](https://unsolvedscience.or
 
 | Source problem | Result | Official submission |
 | --- | --- | --- |
+| [ARXP-30008 · Mathieu orthogonality masses](solutions/ARXP-30008/mathieu-measure/) | Exact Chebyshev-slice measure and separate inverse-square support asymptotics for both signs in the positive-alpha region. | [PR #2076](https://github.com/Okidoki9903/unsolved-science/pull/2076) |
 | [ARXP-30031 · Flashing ratchets and nonredundant information rate](solutions/ARXP-30031/feedback-rate/) | Grid-independent Brownian flux and power bounds, with a linear rate bound for optimized power in reflection-symmetric potentials. | [PR #2074](https://github.com/Okidoki9903/unsolved-science/pull/2074) |
 | [ARXP-30076 · Action–angle uncertainty and entropy](solutions/ARXP-30076/equipartition-region/) | Counterexamples to equipartition duality at every strict entropy slack, with an exact characterization of all attainable block uncertainties. | [PR #2073](https://github.com/Okidoki9903/unsolved-science/pull/2073) |
 | [ARXP-30012 · Random finite substitution matrices](solutions/ARXP-30012/substitution-probability/) | The conjectured asymptotic ratio tends uniformly to zero. For integer entries in 1…r, these matrices disappear entirely by size 4r+1. | [PR #2040](https://github.com/Okidoki9903/unsolved-science/pull/2040) |
