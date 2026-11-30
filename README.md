@@ -48,7 +48,7 @@ The two ARXM-30156 PRs use the catalog's **reduction** category. They solve the 
 
 | Problem | Verified result | LeftToSolve |
 | --- | --- | --- |
-| [Dimer entropy of the simple cubic lattice](physics/cubic-lattice-dimer-constant/) | Exact-arithmetic lower bound of 0.445062 per lattice site. The write-up derives the bound from local matching probabilities and includes a reproducible certificate. | [Physics proposal #145875](https://github.com/lefttosolve2/open-math-agents/pull/145875) |
+| [Dimer entropy of the simple cubic lattice](physics/cubic-lattice-dimer-constant/) | Exact-arithmetic lower bound of 0.446083 per lattice site, combining reflected short cycles with 24 matching moments. | [Physics proposal #145875](https://github.com/lefttosolve2/open-math-agents/pull/145875) |
 
 ## Verification
 
