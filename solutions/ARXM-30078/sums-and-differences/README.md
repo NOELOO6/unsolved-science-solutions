@@ -64,3 +64,7 @@ These two conclusions concern partners that are themselves Cantorvals. The earli
 ## Verification
 
 [Subsums.lean](Subsums.lean) checks all nine residues, separation of nonzero signed digits, the explicit interval certificate, and the algebra of the two partner constructions. [check.py](check.py) verifies the finite digit sets, lifts all residues through four levels, checks the explicit carry table and tests the scale and tail inequalities with exact rational arithmetic. The compactness, covering and infinite-series arguments are given in the proofs above.
+
+## Cumulative catalog coverage
+
+Brean0 proved the earlier counterexamples for Problems 9, 24 and 32. This cumulative submission incorporates those three results by reference and adds the five numbered questions proved above, bringing coverage from three to eight. We reran the earlier contribution’s exact verifier successfully for all three. Authorship of its proofs remains with its original contributor. [Original proofs and verifier](https://github.com/Okidoki9903/unsolved-science/tree/main/submissions/solutions/ARXM-30078/artifacts/brean0-disproofs-p9-p24-p32-achievement-sets)
