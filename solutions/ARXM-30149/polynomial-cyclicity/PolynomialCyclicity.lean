@@ -14,7 +14,8 @@ theorem recover_coefficients (a : ℕ → ℂ) (j m : ℕ) :
   induction m with
   | zero => simp
   | succ m ih =>
-    rw [Finset.sum_range_succ, ih, Nat.add_succ]
+    rw [Finset.sum_range_succ, ih]
+    change (a j - a (j+m)) + (a (j+m) - a (j+m+1)) = a j - a (j+m+1)
     ring
 
 /-- Uniform radial estimate for every linear factor with reciprocal root
