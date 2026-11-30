@@ -8,14 +8,14 @@ section ExactMaps
 variable {G H : Type*} [Group G] [Group H]
 
 theorem normalized_maps (A B D : G → H) (ha : A 1 = 1) (hb : B 1 = 1)
-    (matches : ∀ x y, A x * B y = D (x*y)) :
+    (product_eq : ∀ x y, A x * B y = D (x*y)) :
     (∀ x, A x = D x) ∧ (∀ y, B y = D y) ∧ (∀ x y, D (x*y) = D x * D y) := by
-  have hA : ∀ x, A x = D x := fun x => by simpa [hb] using matches x 1
-  have hB : ∀ y, B y = D y := fun y => by simpa [ha] using matches 1 y
+  have hA : ∀ x, A x = D x := fun x => by simpa [hb] using product_eq x 1
+  have hB : ∀ y, B y = D y := fun y => by simpa [ha] using product_eq 1 y
   refine ⟨hA, hB, ?_⟩
   intro x y
   rw [← hA x, ← hB y]
-  exact (matches x y).symm
+  exact (product_eq x y).symm
 
 theorem single_row_error (a a' b d : H) (h : a*b = d) (ha : a' ≠ a) :
     a'*b ≠ d := by
