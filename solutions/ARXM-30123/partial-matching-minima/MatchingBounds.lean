@@ -23,8 +23,13 @@ theorem triangle_endpoint_bound (t : Nat) : 9*27^(t+3) < 4*36^(t+3) := by
   induction t with
   | zero => decide
   | succ t ih =>
-    rw [show t.succ+3 = (t+3)+1 by omega, pow_succ, pow_succ]
-    omega
+    rw [show t.succ+3 = (t+3)+1 by omega, pow_succ (27:Nat) (t+3),
+      pow_succ (36:Nat) (t+3)]
+    calc
+      9 * (27^(t+3)*27) = (9*27^(t+3))*27 := by ring
+      _ < (4*36^(t+3))*27 := Nat.mul_lt_mul_of_pos_right ih (by decide)
+      _ ≤ (4*36^(t+3))*36 := Nat.mul_le_mul_left _ (by decide)
+      _ = 4 * (36^(t+3)*36) := by ring
 
 /-- Exponent arithmetic in the direct, independent binary-choice proof. -/
 theorem exponential_from_factor (n k m q count : Nat)
