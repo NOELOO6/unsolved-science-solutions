@@ -4,6 +4,7 @@ Proofs for numbered questions from [Unsolved Science](https://unsolvedscience.or
 
 | Source problem | Result | Official submission |
 | --- | --- | --- |
+| [ARXC-30098 · Bayesian budget balance](solutions/ARXC-30098/interim-budget/) | Strong NP-completeness for all eight incentive, participation and budget combinations via an exact independence-number formula. | [PR #2167](https://github.com/Okidoki9903/unsolved-science/pull/2167) |
 | [ARXC-30163 · Three voter types](solutions/ARXC-30163/three-type-trades/) | Conjecture 6.3 for every prescribed row count and minimum invariant-trade length, with exactly three voter types. | [PR #2162](https://github.com/Okidoki9903/unsolved-science/pull/2162) |
 | [ARXC-30016 · Polling-epoch PGFs and renewal fluid limits](solutions/ARXC-30016/polling-limits/) | Give both gated/1-limited joint transforms with certified bounds and prove stationary renewal limits for gated, multigated and exhaustive queues. | [PR #2145](https://github.com/Okidoki9903/unsolved-science/pull/2145) |
 | [ARXC-30010 · Directed gossip protocols](solutions/ARXC-30010/directed-gossip/) | Characterize all feasible directed graphs and exact active call graphs, and prove optimal worst-case private gossip bounds for five and six agents. | [PR #2136](https://github.com/Okidoki9903/unsolved-science/pull/2136) |
