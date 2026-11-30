@@ -4,6 +4,7 @@ Proofs for numbered questions from [Unsolved Science](https://unsolvedscience.or
 
 | Source problem | Result | Official submission |
 | --- | --- | --- |
+| [ARXM-30155 · Deciding convergence and forcing harmonic divergence](solutions/ARXM-30155/positive-series/) | Sharp complexity on regularly varying rational terms and completely monotone moments, with an exact forcing criterion for arbitrary costs. | [PR #2609](https://github.com/Okidoki9903/unsolved-science/pull/2609) |
 | [ARXM-30065 · Group and sphere symmetry numbers](solutions/ARXM-30065/symmetry-numbers/) | Strictness for odd-order groups, the sharp two-color minimum 1/8, separation of SO(3) and SU(2), and both sphere formulations for n≥3. | [PR #2596](https://github.com/Okidoki9903/unsolved-science/pull/2596) |
 | [ARXM-30024 · Finite temperature snapshots and planar nodal sets](solutions/ARXM-30024/heat-snapshots/) | Continuum nonuniqueness under a positive source, endpoint identification on a stationary class, and a planar isotropic counterexample. | [PR #2575](https://github.com/Okidoki9903/unsolved-science/pull/2575) |
 | [ARXM-30194 · Tribone recurrences, triangle parity and flip components](solutions/ARXM-30194/bone-transfers/) | Exact rotation quotient and all tile frequencies, parity for all sides from three, and disks with exponentially many isolated tilings. | [PR #2557](https://github.com/Okidoki9903/unsolved-science/pull/2557) |
