@@ -33,21 +33,21 @@ theorem union_upper {r : V → V → Prop} {i j : V} {s t : V → Prop}
 
 /-- In a finite topological ordering, choose the last missing secret.
 All of its strict successors are already known. -/
-theorem enabled_of_missing {n : Nat} {r : Fin n → Fin n → Prop}
-    (rises : ∀ {x y}, r x y → x < y) (i : Fin n) (s : Fin n → Prop)
+theorem enabled_of_missing [LinearOrder V] (people : Finset V) (covers : ∀ x, x ∈ people)
+    {r : V → V → Prop} (rises : ∀ {x y}, r x y → x < y) (i : V) (s : V → Prop)
     (own : s i) (upper : Upper r s) (missing : ∃ x, ¬ s x) :
     ∃ j, Guard r i j s := by
   classical
-  let m := Finset.univ.filter (fun x : Fin n => ¬ s x)
+  let m := people.filter (fun x : V => ¬ s x)
   have ne : m.Nonempty := by
     obtain ⟨x,hx⟩ := missing
-    exact ⟨x, Finset.mem_filter.mpr ⟨Finset.mem_univ _,hx⟩⟩
+    exact ⟨x, Finset.mem_filter.mpr ⟨covers _,hx⟩⟩
   let j := m.max' ne
   have mem : j ∈ m := Finset.max'_mem m ne
   refine ⟨j,(Finset.mem_filter.mp mem).2,fun x h => upper own h,?_⟩
   intro x hx
   by_contra hn
-  have xm : x ∈ m := Finset.mem_filter.mpr ⟨Finset.mem_univ _,hn⟩
+  have xm : x ∈ m := Finset.mem_filter.mpr ⟨covers _,hn⟩
   exact (not_lt_of_ge (Finset.le_max' m x xm)) (rises hx)
 
 /-- Transitive propagation of an incoming-information prohibition. clean
@@ -64,7 +64,7 @@ theorem propagate {r : V → V → Prop} {p b a : V}
 
 /-- Acyclicity of the actual missing arcs follows from transitivity and
 the impossibility of mutual distinct exclusions. -/
-theorem path_exclusion {r : V → V → Prop} (tr : Transitive r)
+theorem path_exclusion {r : V → V → Prop} (tr : ∀ ⦃a b c⦄, r a b → r b c → r a c)
     {x y : V} (path : Relation.TransGen r x y) : r x y := by
   induction path with
   | single h => exact h
@@ -72,7 +72,7 @@ theorem path_exclusion {r : V → V → Prop} (tr : Transitive r)
 
 /-- Secrets needed to execute an arbitrary permitted arc without giving
 the caller the callee's secret. -/
-theorem arc_preparation {r : V → V → Prop} (tr : Transitive r)
+theorem arc_preparation {r : V → V → Prop} (tr : ∀ ⦃a b c⦄, r a b → r b c → r a c)
     (irr : ∀ x, ¬ r x x) {i j : V} (ij : i ≠ j) (allowed : ¬ r i j) :
     let s := fun x => x = i ∨ r i x ∨ r j x
     Upper r s ∧ s i ∧ Guard r i j s := by
