@@ -4,6 +4,7 @@ Proofs for numbered questions from [Unsolved Science](https://unsolvedscience.or
 
 | Source problem | Result | Official submission |
 | --- | --- | --- |
+| [ARXC-30016 · Polling-epoch PGFs and renewal fluid limits](solutions/ARXC-30016/polling-limits/) | Give both gated/1-limited joint transforms with certified bounds and prove stationary renewal limits for gated, multigated and exhaustive queues. | [PR #2145](https://github.com/Okidoki9903/unsolved-science/pull/2145) |
 | [ARXC-30010 · Directed gossip protocols](solutions/ARXC-30010/directed-gossip/) | Characterize all feasible directed graphs and exact active call graphs, and prove optimal worst-case private gossip bounds for five and six agents. | [PR #2136](https://github.com/Okidoki9903/unsolved-science/pull/2136) |
 | [ARXC-30104 · Geodetic Moore-graph subdivisions](solutions/ARXC-30104/petersen-subdivisions/) | Refute the unlabelled Petersen count for every diameter ≥8, enumerate its labelled system, and solve the Hoffman–Singleton and conditional degree-57 equal-cycle systems. | [PR #2124](https://github.com/Okidoki9903/unsolved-science/pull/2124) |
 | [ARXC-30042 · High-dimensional rook-walk recurrences](solutions/ARXC-30042/rook-recurrences/) | Proves all nine published operators in dimensions 4–12 at every nonnegative index with exact polynomial-moment certificates. | [PR #2111](https://github.com/Okidoki9903/unsolved-science/pull/2111) |
