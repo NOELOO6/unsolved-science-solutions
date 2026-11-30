@@ -57,9 +57,9 @@ def PrimeFieldDLogInFP : Prop :=
       ∀ p g h : ℕ, w = encode p g h → promise p g h →
         ∃ x : ℕ, answer p g h x ∧ writes c x
 
-example : answer 7 3 1 0 := by decide
-example : answer 7 3 5 5 := by decide
-example : ¬ answer 7 3 5 11 := by decide
-example : answer 2 1 1 0 := by decide
+example : answer 7 3 1 0 := by unfold answer; decide
+example : answer 7 3 5 5 := by unfold answer; decide
+example : ¬ answer 7 3 5 11 := by unfold answer; decide
+example : answer 2 1 1 0 := by unfold answer; decide
 
 end PrimeFieldSearch
