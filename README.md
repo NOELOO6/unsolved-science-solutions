@@ -4,6 +4,7 @@ Proofs for numbered questions from [Unsolved Science](https://unsolvedscience.or
 
 | Source problem | Result | Official submission |
 | --- | --- | --- |
+| [ARXP-30061 · Cayley-table recovery under missing observations](solutions/ARXP-30061/isotope-recovery/) | Sharp sample orders for recovering group isotopes from product labels or scalar bits, with a separate obstruction for real-valued penalized fits. | [PR #2016](https://github.com/Okidoki9903/unsolved-science/pull/2016) |
 | [ARXP-30015 · Expressiveness of low-weight commuting quantum circuits](solutions/ARXP-30015/parity-collisions/) | Exact ordered collision probabilities at every moment and locality, including the first excess over full histogram matching. | [PR #2005](https://github.com/Okidoki9903/unsolved-science/pull/2005) |
 | [ARXP-30074 · Forward–backward particle-count correlations](solutions/ARXP-30074/hemisphere-leakage/) | A fixed two-class model produces the multiplicity-40 hump. Gives the sharp fixed-bin threshold for recovering leakage contrasts. | [PR #1968](https://github.com/Okidoki9903/unsolved-science/pull/1968) |
 | [ARXP-30016 · Gaussian protection of known quantum states](solutions/ARXP-30016/gaussian-protection/) | A symplectic rank counts noiseless modes. Gives sharp recovery fidelities for a lossy single photon under the stated decoder classes. | [PR #1967](https://github.com/Okidoki9903/unsolved-science/pull/1967) |
