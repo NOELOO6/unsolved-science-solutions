@@ -1,4 +1,4 @@
-import Mathlib.Computability.PostTuringMachine
+import Mathlib.Computability.TuringMachine.PostTuringMachine
 import Mathlib.Computability.Encoding
 import Mathlib.Data.Nat.Pairing
 import Mathlib.Data.Nat.Prime.Defs
