@@ -4,6 +4,7 @@ Proofs for numbered questions from [Unsolved Science](https://unsolvedscience.or
 
 | Source problem | Result | Official submission |
 | --- | --- | --- |
+| [ARXM-30198 · Open sphere projections and crystallographic stabilizers](solutions/ARXM-30198/open-projections/) | Exactly two extra coordinates suffice for every sphere of dimension at least two. Sharp weighted stabilizer bounds for two crystallographic classes. | [PR #2932](https://github.com/Okidoki9903/unsolved-science/pull/2932) |
 | [ARXM-30096 · Four-point reflection symmetry](solutions/ARXM-30096/interval-symmetry/) | Exact four-point extremizer, explicit convergence rates for interval colorings, and sharp two-color values for a family of finite fields. | [PR #2926](https://github.com/Okidoki9903/unsolved-science/pull/2926) |
 | [ARXC-30004 · Integer grids for disk intersections](solutions/ARXC-30004/planar-disk-grids/) | Matching exponential upper and lower bounds on planar grid size, quadratic worst-case binary output, and rounding without triple intersections. | [PR #2919](https://github.com/Okidoki9903/unsolved-science/pull/2919) |
 | [ARXM-30123 · Partial matchings and cubic haffnians](solutions/ARXM-30123/partial-matching-minima/) | Sharp matching counts through two-thirds density, the cubic haffnian threshold at eight vertices, and a growing uniform-minimizer range. | [PR #2912](https://github.com/Okidoki9903/unsolved-science/pull/2912) |
