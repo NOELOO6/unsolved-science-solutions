@@ -1,0 +1,28 @@
+name: Bounded Beal search
+on:
+  workflow_dispatch:
+  push:
+    paths:
+      - 'solutions/MATH-10390/height-search/search.py'
+      - '.github/workflows/beal-search.yml'
+permissions:
+  contents: read
+jobs:
+  census:
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    defaults:
+      run:
+        working-directory: solutions/MATH-10390/height-search
+    steps:
+      - uses: actions/checkout@v4
+      - name: Compare with direct enumeration at two heights
+        run: |
+          python3 search.py 1000000
+          python3 search.py 1000000000
+      - name: Enumerate through ten to the eighteenth power
+        run: python3 search.py 1000000000000000000 --report result.json
+      - uses: actions/upload-artifact@v4
+        with:
+          name: beal-census
+          path: solutions/MATH-10390/height-search/result.json
