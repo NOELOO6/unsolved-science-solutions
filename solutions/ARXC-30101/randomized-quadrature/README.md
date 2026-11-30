@@ -46,7 +46,20 @@ Put $g(\theta)=f((1+\cos\theta)/2)$, and expand g in a cosine series. With the n
 
 At the root angles $(2j-1)\pi/(2m)$, each tail cosine is either zero (residue m modulo 2m) or equals a signed cosine of a unique order b<m, with its frequency congruent to ±b modulo 2m. Each interval $[hm,(h+1)m)$ for h≥1 contains at most two members of any one alias class. Thus in each class $\sum_{\ell\ge m}\ell^{-2k}\le 2m^{-2k}\sum_{h\ge1}h^{-2k}$. Cauchy–Schwarz bounds the square of the folded coefficient by this factor times its class's sum of $\ell^{2k}|a_\ell|^2$. The low cosines are orthogonal in ν; summing the squared folded errors gives an $O_k(m^{-2k})$ bound for the squared norm of the interpolated tail. Together with the truncation bound and the domination of dx by ν this proves $\|f-I_m f\|_{L^2(dx)}=O_k(m^{-k})$.
 
-The resulting RMS error and expected absolute error are both $O_k(m^{-k-1/2})$. This matches the classical randomized lower rate for the source's $F_1^k$ and removes the logarithmic loss for this sampling estimator. The deterministic supremum over random draws is a different criterion. [Novak, §2, randomized Bakhvalov bound, and §3](https://arxiv.org/pdf/2307.06787)
+The resulting RMS error and expected absolute error are both $O_k(m^{-k-1/2})$. This matches the classical randomized lower rate for the source's $F_1^k$ and removes the logarithmic loss for this sampling estimator. The deterministic supremum over random draws is treated below. [Novak, §2, randomized Bakhvalov bound, and §3](https://arxiv.org/pdf/2307.06787)
+
+## Worst realization of the random choices
+
+For a fixed grid size n the deterministic worst error on the same periodic ball is $\sqrt{2\zeta(2s)}/(2\pi n)^s$, at every shift. Cauchy–Schwarz on the nonzero frequencies divisible by n gives the bound. Choosing their Fourier coefficients proportional to $(2\pi|j|)^{-2s}$ with phases cancelling the shift attains it, with conjugate symmetry for a real integrand. For a random size law, use its smallest supported n.
+
+For the nonperiodic residual rule the supremum over realizations on $F_1^k$ is of order $m^{-k}\log(m+1)$, despite the log-free RMS bound. For the upper bound, the error in every realization is at most twice the sup norm of the interpolation residual. The Chebyshev-root Lebesgue constant is $O(\log(m+1))$, and the Jackson bound for best uniform approximation on this class is $O_k(m^{-k})$. The latter also follows by applying the periodic Jackson theorem to the even function g above and expressing an even trigonometric polynomial as a polynomial in the cosine. [Jackson](https://www.jstor.org/stable/1988583) · [Chebyshev interpolation and Lebesgue constants](https://people.maths.ox.ac.uk/trefethen/ATAP/)
+
+For a matching lower bound pick $\theta_*=j\pi/m$ nearest $\pi/2$, $x_*=(1+\cos\theta_*)/2$. For the nodes with $\pi/3\le\theta_i\le2\pi/3$, the cardinal polynomial $L_i$ satisfies
+$$|L_i(x_*)|=\frac{\sin\theta_i}{m|\cos\theta_*-\cos\theta_i|}
+ \ge\frac{\sqrt3}{2m|\theta_*-\theta_i|}.$$
+This follows by writing the cardinal polynomial as the quotient of the Chebyshev polynomial by its linear factor and its derivative at the root. Summing over these nodes gives at least a constant times log m. They are separated in x by at least c/m and lie at least c/m from $x_*$ and from all other nodes, for some absolute c>0 and all large m.
+
+Put disjoint smooth bumps of width less than c/(2m) at the chosen nodes, of common height $c_k m^{-k}$ and signs $\operatorname{sgn} L_i(x_*)$. Start with one fixed smooth compactly supported bump of value one at its center, and choose the constant $c_k$ so that all derivatives up to order k of the sum have magnitude at most one. This f vanishes at $x_*$ and at the other nodes. Its interpolant at $x_*$ is at least a constant times $m^{-k}\log m$. Meanwhile $|\int(f-I_m f)|=O_k(m^{-k})$ by the squared-quadrature estimate applied to the bounded nodal data and the sup norm bound for f. If all m residual samples fall sufficiently close to $x_*$, the estimator therefore incurs error of order $m^{-k}\log m$. Continuity gives a positive-probability neighborhood of such realizations for each m. This proves the lower bound even for the essential supremum.
 
 ## A comparison on the same inputs
 
