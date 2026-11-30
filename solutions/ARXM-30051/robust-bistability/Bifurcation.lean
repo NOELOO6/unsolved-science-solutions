@@ -5,8 +5,8 @@ import Mathlib.Tactic.Ring
 
 namespace RobustBistability
 
-def nextC (e c d : ℝ) : ℝ := (1-e)*((1-c)^2-d^2)/2+e/3
-def nextD (e c d : ℝ) : ℝ := (1-e)*(1+c)*d
+noncomputable def nextC (e c d : ℝ) : ℝ := (1-e)*((1-c)^2-d^2)/2+e/3
+noncomputable def nextD (e c d : ℝ) : ℝ := (1-e)*(1+c)*d
 
 theorem lump_difference (e a b c : ℝ) (h : a+b+c=1) :
     (1-e)*(a^2+2*a*c+c^2/2)+e/3 -
