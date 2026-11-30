@@ -1,5 +1,7 @@
 # Exact collision counts for low-weight commuting quantum circuits
 
+The companion proof treats §1 of the same source. It gives sharp landmark size bounds, an obstruction to genus recovery, cycle-length bounds on persistence, and an optimal edge perturbation bound. [Graph results and reproducible checks](https://github.com/NOELOO6/unsolved-science-solutions/tree/main/solutions/ARXP-30015/dowker-graphs)
+
 Aksoy et al., §2, Problem 2.1 asks for the probability that two independently sampled binary n-by-t matrices X,Y give identical parity counts for every nonempty mask of weight at most k. The counts below are for **ordered** pairs (X,Y). Divide by 2^(2nt) for the requested probability. We give two exact formulas for all parameters, one with preprocessing independent of n and one polynomial in t for fixed n. We also evaluate in closed form the first deviation from the full-mask answer. With n=4, k=2 and t=4 the probability is 82591/268435456. [Source question](https://arxiv.org/abs/2303.11464)
 
 ## The first deviation, exactly
