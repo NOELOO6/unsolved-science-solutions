@@ -10,11 +10,11 @@ permissions:
 jobs:
   bounds:
     runs-on: ubuntu-latest
-    timeout-minutes: 15
+    timeout-minutes: 20
     steps:
       - uses: actions/checkout@v4
-      - name: Check the published four-agent case and the five- and six-agent bounds
+      - name: Check the published four-agent case and the bounds through seven agents
         run: |
-          for n in 4 5 6; do
+          for n in 4 5 6 7; do
             python3 solutions/ARXC-30010/directed-gossip/history_bound.py "$n"
           done

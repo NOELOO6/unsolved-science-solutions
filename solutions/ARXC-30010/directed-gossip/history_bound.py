@@ -12,12 +12,16 @@ class Search:
         self.initial = (tuple(1 << i for i in range(size)), tuple(range(size)), budget)
         self.arcs = tuple(permutations(range(size), 2))
         self.observations = {}
+        self.owners = list(range(size))
+        self.mentioned = [1 << i for i in range(size)]
         self.nodes = 0
 
     def observe(self, previous, caller, callee, result):
         key = previous, caller, callee, result
         if key not in self.observations:
             self.observations[key] = self.size + len(self.observations)
+            self.owners.append(self.owners[previous])
+            self.mentioned.append(self.mentioned[previous] | (1 << caller) | (1 << callee) | result)
         return self.observations[key]
 
     @cache
@@ -69,7 +73,20 @@ class Search:
         if not deadlocks:
             return decisions
         options = min((actions - forbidden for actions in deadlocks), key=len)
+        # Agents absent from every selected rule can be permuted freely.
+        # They have participated in no reachable call under this partial policy.
+        used = 0
+        for observation, target in decisions:
+            used |= self.mentioned[observation] | (1 << target)
+        orbits = set()
         for action in sorted(options):
+            observation, target = action
+            caller = self.owners[observation]
+            orbit = (observation if used & (1 << caller) else -1,
+                     target if used & (1 << target) else -1)
+            if orbit in orbits:
+                continue
+            orbits.add(orbit)
             result = self.solve(decisions | {action})
             if result is not None:
                 return result
