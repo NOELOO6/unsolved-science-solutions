@@ -1,6 +1,7 @@
 """Exact spectral checks using integer polynomials in a primitive 2(n+1)-th root."""
 from fractions import Fraction as F
 from functools import cache
+from itertools import permutations
 
 
 def divide(f,g):
@@ -46,6 +47,31 @@ def moment(n,j,k):
     return F(s-1,n)*raw
 
 
+def check_eight_site_law():
+    # All phases in the dependent construction are twelfth roots of unity.
+    outcomes = []
+    for base in permutations((0, 3, 6, 9)):
+        for rotation in range(12):
+            odd = tuple((v + rotation) % 12 for v in base)
+            if (odd[0] + odd[2] + odd[3]) % 12:
+                continue
+            exponents = [0] * 8
+            for slot, value in enumerate(odd):
+                exponents[2 * slot] = value
+                exponents[7 - 2 * slot] = (-value) % 12
+            outcomes.append(exponents)
+    assert len(outcomes) == 72
+    for j in range(8):
+        for k in range(8):
+            poly = [0] * 12
+            for outcome in outcomes:
+                poly[(outcome[j] - outcome[k]) % 12] += 1
+            expected = 72 if j == k else (-24 if (j-k) % 2 == 0 else 0)
+            poly[0] -= expected
+            _, remainder = divide(poly, cyclotomic(12))
+            assert not any(remainder), (j, k)
+
+
 def check_path(n):
     size=2*(n+1)
     weights=[]
@@ -72,6 +98,7 @@ def check_path(n):
 
 
 if __name__=="__main__":
+    check_eight_site_law()
     sizes=(5,6,7,8,9,10,12,13,15)
     total=sum(check_path(n) for n in sizes)
     print(f"{total} exact transition probabilities checked on nine paths from P5 to P15.")
