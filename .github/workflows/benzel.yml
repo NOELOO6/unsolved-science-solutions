@@ -1,0 +1,29 @@
+name: Count tribone tilings and rotation orbits
+on:
+  push:
+    paths:
+      - 'solutions/ARXM-30194/bone-transfers/frontier.cpp'
+      - 'solutions/ARXM-30194/bone-transfers/benzel.py'
+      - '.github/workflows/benzel.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  count:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    defaults:
+      run:
+        working-directory: solutions/ARXM-30194/bone-transfers
+    steps:
+      - uses: actions/checkout@v4
+      - run: g++ -O3 -std=c++17 frontier.cpp -o /tmp/benzel
+      - name: Check the published counts and rotation-fixed counts
+        run: |
+          python3 benzel.py
+          python3 benzel.py 4 --fixed --input | /tmp/benzel | tee /tmp/fixed
+          test "$(cat /tmp/fixed)" = 2705219
+          python3 benzel.py 4 --input | /tmp/benzel | tee /tmp/full
+          test "$(cat /tmp/full)" = 7501790059160666750
+      - name: Compute the fifth rotation-fixed count
+        run: python3 benzel.py 5 --fixed --input | /tmp/benzel
