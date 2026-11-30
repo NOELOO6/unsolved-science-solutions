@@ -4,6 +4,7 @@ Proofs for numbered questions from [Unsolved Science](https://unsolvedscience.or
 
 | Source problem | Result | Official submission |
 | --- | --- | --- |
+| [ARXC-30079 · Effective midpoint stumps in Optimal AdaBoost](solutions/ARXC-30079/effective-stumps/) | Sharp one-feature counts and saturation, with polynomial-horizon support lower bounds under label noise. | [PR #1540](https://github.com/Okidoki9903/unsolved-science/pull/1540) |
 | [ARXM-30149 · Polynomial cyclicity of the Hardy semigroup](solutions/ARXM-30149/polynomial-cyclicity/) | Exact finite zero-set test for every polynomial vector, including the boundary of the source family. | [PR #1488](https://github.com/Okidoki9903/unsolved-science/pull/1488) |
 | [ARXC-30139 · Stochastic memoryless planning](solutions/ARXC-30139/memoryless-planning/) | Certified average-reward approximation under a common reset. A two-action fast-mixing construction embeds cubic Max-Cut. | [PR #1386](https://github.com/Okidoki9903/unsolved-science/pull/1386) |
 | [ARXC-30149 · Five-user optimal capture time](solutions/ARXC-30149/five-users/) | A history-dependent protocol cannot outperform Neely’s splitting algorithm with five users. This settles the smallest open case. | [PR #1354](https://github.com/Okidoki9903/unsolved-science/pull/1354) |
