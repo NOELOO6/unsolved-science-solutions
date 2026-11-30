@@ -4,6 +4,7 @@ Proofs for numbered questions from [Unsolved Science](https://unsolvedscience.or
 
 | Source problem | Result | Official submission |
 | --- | --- | --- |
+| [ARXC-30068 · Transcendental breakpoints](solutions/ARXC-30068/algebraic-obstruction/) | Proof of the §3.1 exact-output conjecture for a rational rectangle. Lean checks the derivative and the conditional subfield argument. | [PR #1141](https://github.com/Okidoki9903/unsolved-science/pull/1141) |
 | [ARXC-30173 · Gaussian estimation with unknown mean and covariance](solutions/ARXC-30173/gaussian-risk/) | An explicit forward KL risk bound at every sample size, an exact scalar MAP integral, and the sharp finite-risk threshold for the MLE. | [PR #1066](https://github.com/Okidoki9903/unsolved-science/pull/1066) |
 | [ARXM-30126 · Markov-modulated Poisson arrivals](solutions/ARXM-30126/arrival-crossings/) | Two stationary waiting-time tails can cross arbitrarily often. An exact 32-state example certifies five crossings, and a variability bound characterizes the Poisson equality case. | [PR #1010](https://github.com/Okidoki9903/unsolved-science/pull/1010) |
 | [ARXC-30147 · Continuous graph packing and covering](solutions/ARXC-30147/unit-radius/) | Exact worst-case ratios for both unit-radius relaxations. Complete graphs attain the finite bounds, and an interval construction settles bramble recognition. | [PR #949](https://github.com/Okidoki9903/unsolved-science/pull/949) |
