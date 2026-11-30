@@ -8,6 +8,7 @@ from functools import lru_cache
 from math import comb, factorial
 from pathlib import Path
 from urllib.request import urlopen
+from zipfile import ZipFile
 
 HERE = Path(__file__).resolve().parent
 ARCHIVE = 'https://www3.risc.jku.at/people/mkauers/walks/'
@@ -64,9 +65,16 @@ def polynomial(node):
     raise ValueError('Unsupported polynomial syntax')
 
 
-def read_operator(d, data_dir):
+def read_operator(d, data_dir, primary):
     name = f'rooks{d}-rec.m'
-    raw = (data_dir/name).read_bytes() if data_dir else urlopen(ARCHIVE+name, timeout=45).read()
+    if data_dir:
+        raw = (data_dir/name).read_bytes()
+    elif primary:
+        with urlopen(ARCHIVE+name, timeout=45) as response:
+            raw = response.read()
+    else:
+        with ZipFile(HERE/'operators.zip') as archive:
+            raw = archive.read(name)
     digests = json.loads((HERE/'source-hashes.json').read_text())
     if hashlib.sha256(raw).hexdigest() != digests[name]:
         raise ValueError(f'Unexpected source hash for {name}')
@@ -138,8 +146,8 @@ def transfer(d, n):
     return matrix, (scale*(n+2))**(d-1)
 
 
-def verify(d, data_dir):
-    coeffs = read_operator(d, data_dir)
+def verify(d, data_dir, primary):
+    coeffs = read_operator(d, data_dir, primary)
     degree = max(len(c)-1 for c in coeffs)
     bound = degree + d*(d-1)
     # Cache adjacent n because their products require overlapping matrices.
@@ -162,7 +170,9 @@ def verify(d, data_dir):
 if __name__ == '__main__':
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument('dimensions', type=int, nargs='*', default=[4], choices=range(4,13))
-    parser.add_argument('--data-dir', type=Path, help='use local copies of the hash-pinned author files')
+    sources = parser.add_mutually_exclusive_group()
+    sources.add_argument('--primary', action='store_true', help='fetch the published inputs from the authors')
+    sources.add_argument('--data-dir', type=Path, help='use local copies of the hash-pinned author files')
     args = parser.parse_args()
     for dim in args.dimensions:
-        verify(dim, args.data_dir)
+        verify(dim, args.data_dir, args.primary)
