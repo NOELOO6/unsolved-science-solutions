@@ -39,7 +39,7 @@ theorem large (z : ℝ) (s : List ℝ)
 
 /-- Increasing positive steps make every prefix of a nonexpansive block
 nonexpansive. The ordering assumption only needs to hold across the cut. -/
-theorem prefix (z : ℝ) (hz : 0 ≤ z) (a b : List ℝ)
+theorem bounded_prefix (z : ℝ) (hz : 0 ≤ z) (a b : List ℝ)
     (hpos : ∀ x ∈ a, 0 ≤ x)
     (horder : ∀ x ∈ a, ∀ y ∈ b, x ≤ y)
     (hfull : amp z (a ++ b) ≤ 1) : amp z a ≤ 1 := by
