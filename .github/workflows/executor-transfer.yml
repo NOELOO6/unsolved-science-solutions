@@ -1,0 +1,17 @@
+name: Verify executor transfer intervals
+on:
+  push:
+    paths:
+      - 'solutions/ARXC-30025/executor-transfer/flow.py'
+      - '.github/workflows/executor-transfer.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  exact-intervals:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - run: python3 -m pip install --only-binary=:all: z3-solver==4.15.4.0
+      - run: python3 solutions/ARXC-30025/executor-transfer/flow.py --self-test
