@@ -4,6 +4,7 @@ Proofs for numbered questions from [Unsolved Science](https://unsolvedscience.or
 
 | Source problem | Result | Official submission |
 | --- | --- | --- |
+| [ARXM-30144 · Branching in four dimensions and rectangular minimizers](solutions/ARXM-30144/four-dimensional-branching/) | Arbitrarily large optimal branching degree in fixed dimension four. All rectangular boundary minimizers at and above the inradius. | [PR #1952](https://github.com/Okidoki9903/unsolved-science/pull/1952) |
 | [ARXM-30051 · Robust bistability of stochastic operators](solutions/ARXM-30051/robust-bistability/) | A nine-type strictly non-Volterra operator has two attracting interior states that persist under perturbations. The proof gives the exact noise threshold. | [PR #1808](https://github.com/Okidoki9903/unsolved-science/pull/1808) |
 | [ARXC-30031 · Finite-bit queue priorities](solutions/ARXC-30031/priority-quantization/) | Sharp mean response-time penalty per prediction bit and exact selective-query and threshold planning. | [PR #1772](https://github.com/Okidoki9903/unsolved-science/pull/1772) |
 | [ARXC-30086 · Quantum autoparallel submanifolds](solutions/ARXC-30086/autoparallel-leaves/) | A necessary and sufficient condition at the prescribed state, with an exact finite SLD decision algorithm and higher-bracket obstruction. | [PR #1760](https://github.com/Okidoki9903/unsolved-science/pull/1760) |
