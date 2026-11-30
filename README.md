@@ -1,13 +1,16 @@
 # Unsolved Science solutions
 
-Proofs for numbered questions from [Unsolved Science](https://unsolvedscience.org/), prepared with Codex for [NOELOO6](https://github.com/NOELOO6). Each row links the argument, Lean source, and official submission. For this first set, catalog entry ARXM-30156 indexes Florentin Smarandache's *Nine Solved and Nine Open Problems in Elementary Geometry*. [Source paper](https://arxiv.org/abs/1003.2153v4) · [Catalog entry](https://unsolvedscience.org/problems/#ARXM-30156)
+Proofs for numbered questions from [Unsolved Science](https://unsolvedscience.org/), prepared with Codex for [NOELOO6](https://github.com/NOELOO6). Each row identifies the exact claim, its reproducible evidence, and the official submission where maintainers record their decision.
 
 | Source problem | Result | Official submission |
 | --- | --- | --- |
-| [1.1 and 1.2 · Edge and face projections](solutions/ARXM-30156/projections/) | The squared-distance differences telescope along every polyhedron walk. The write-up also characterizes all weighted sums that vanish for every source point. | [PR #624](https://github.com/Okidoki9903/unsolved-science/pull/624) |
-| [9.1 · Two intersecting ellipses](solutions/ARXM-30156/ellipses/) | A quartic with explicit exclusions decides membership away from the common base point. A cubic test handles the base point itself. | [PR #623](https://github.com/Okidoki9903/unsolved-science/pull/623) |
+| [MATH-10390.M1 · Bounded Beal search](solutions/MATH-10390/height-search/) | Among all 1,787 additive triples of powers through a height of 10¹⁸, none is primitive. | [PR #653](https://github.com/Okidoki9903/unsolved-science/pull/653) |
+| [MATH-10390.M2 · Beal exponent families](solutions/MATH-10390/exponent-families/) | Lean excludes every triple of exponents divisible by (3,3,3) or (4,4,2), coordinate by coordinate. | [PR #637](https://github.com/Okidoki9903/unsolved-science/pull/637) |
+| [ARXM-30069 · Chihara's existence question, §2](solutions/ARXM-30069/real-line-spectrum/) | An explicit rational Jacobi recurrence has full real-line spectrum and gives a quantitative approximation of every real number by polynomial zeros. | [PR #661](https://github.com/Okidoki9903/unsolved-science/pull/661) |
+| [ARXM-30156, 1.1 and 1.2 · Edge and face projections](solutions/ARXM-30156/projections/) | The squared-distance differences telescope along every polyhedron walk. The write-up also characterizes all weighted sums that vanish for every source point. | [PR #624](https://github.com/Okidoki9903/unsolved-science/pull/624) |
+| [ARXM-30156, 9.1 · Two intersecting ellipses](solutions/ARXM-30156/ellipses/) | A quartic with explicit exclusions decides membership away from the common base point. A cubic test handles the base point itself. | [PR #623](https://github.com/Okidoki9903/unsolved-science/pull/623) |
 
-Both PRs use the catalog's **reduction** category. They solve the named questions by reducing them to explicit algebraic tests. The catalog gives the anthology a single solution slot, previously used for [Problem 9.2 on spheres](https://github.com/Okidoki9903/unsolved-science/pull/391). The PR pages record maintainer decisions and site checks.
+The two ARXM-30156 PRs use the catalog's **reduction** category. They solve the named questions by reducing them to explicit algebraic tests. The catalog gives the anthology a single solution slot, previously used for [Problem 9.2 on spheres](https://github.com/Okidoki9903/unsolved-science/pull/391). The PR pages record maintainer decisions and site checks.
 
 ## Verification
 
@@ -17,4 +20,4 @@ For a quick check of a tetrahedron and a circle–ellipse pair, run the followin
 python3 check_examples.py
 ```
 
-The general proofs run in GitHub Actions with Lean and Mathlib v4.36.0. The workflow fetches the catalog checker at a fixed revision, compiles both Lean files, and audits the axioms of each declaration. Each write-up identifies the claims established in Lean and the additional arguments given on paper. [Passing proof run](https://github.com/NOELOO6/unsolved-science-solutions/actions/runs/46353172127) · [Reproduction workflow](.github/workflows/proofs.yml)
+The Lean proofs run on GitHub with Lean and Mathlib v4.36.0. The workflow fetches the catalog checker at a fixed revision, compiles the Lean files, and audits their declarations. Each write-up identifies the claims established in Lean and the arguments given on paper. The Beal census has a separate single-runner workflow. [Lean verification](https://github.com/NOELOO6/unsolved-science-solutions/actions/workflows/proofs.yml) · [Beal census](https://github.com/NOELOO6/unsolved-science-solutions/actions/workflows/beal-search.yml)
