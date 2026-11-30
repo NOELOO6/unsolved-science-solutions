@@ -1,0 +1,17 @@
+name: Decide polynomial cyclicity examples
+on:
+  push:
+    paths:
+      - 'solutions/ARXM-30149/polynomial-cyclicity/decide.py'
+      - '.github/workflows/polynomial-cyclicity.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  exact-examples:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - run: python3 -m pip install --only-binary=:all: z3-solver==4.15.4.0
+      - run: python3 solutions/ARXM-30149/polynomial-cyclicity/decide.py --self-test
