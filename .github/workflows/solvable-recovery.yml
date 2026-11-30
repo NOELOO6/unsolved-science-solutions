@@ -1,0 +1,24 @@
+name: Check solvable-group recovery
+on:
+  push:
+    paths:
+      - 'solutions/ARXP-30061/solvable-recovery/**'
+      - '.github/workflows/solvable-recovery.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - name: Install GAP for finite-field modules
+        run: |
+          sudo apt-get -qq update
+          sudo apt-get install -y --no-install-recommends gap-core gap-libs
+      - name: Check both module providers against held-out products
+        working-directory: solutions/ARXP-30061/solvable-recovery
+        run: |
+          python3 check.py
+          python3 check.py --gap
