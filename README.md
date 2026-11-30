@@ -4,6 +4,7 @@ Proofs for numbered questions from [Unsolved Science](https://unsolvedscience.or
 
 | Source problem | Result | Official submission |
 | --- | --- | --- |
+| [ARXC-30104 · Geodetic Moore-graph subdivisions](solutions/ARXC-30104/petersen-subdivisions/) | Refute the unlabelled Petersen count for every diameter ≥8, enumerate its labelled system, and solve the Hoffman–Singleton and conditional degree-57 equal-cycle systems. | [PR #2124](https://github.com/Okidoki9903/unsolved-science/pull/2124) |
 | [ARXC-30042 · High-dimensional rook-walk recurrences](solutions/ARXC-30042/rook-recurrences/) | Proves all nine published operators in dimensions 4–12 at every nonnegative index with exact polynomial-moment certificates. | [PR #2111](https://github.com/Okidoki9903/unsolved-science/pull/2111) |
 | [ARXM-30063 · Odd inversion distributions and parabolic lengths](solutions/ARXM-30063/residue-inversions/) | The suggested rank-19 counterexample is unimodal. Complete tables through S28, an infinite residue-unimodality family and a parabolic formula. | [PR #2108](https://github.com/Okidoki9903/unsolved-science/pull/2108) |
 | [ARXM-30195 · Laplace–Student regression from five frequencies](solutions/ARXM-30195/laplace-student/) | Independent verification of the signed coefficient fiber, finite-frequency identification, and an arbitrary-dimensional extension. | [PR #2096](https://github.com/Okidoki9903/unsolved-science/pull/2096) |
