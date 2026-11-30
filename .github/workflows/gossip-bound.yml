@@ -1,0 +1,20 @@
+name: Verify private gossip call bounds
+on:
+  push:
+    paths:
+      - 'solutions/ARXC-30010/directed-gossip/history_bound.py'
+      - '.github/workflows/gossip-bound.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  bounds:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - name: Check the published four-agent case and the five- and six-agent bounds
+        run: |
+          for n in 4 5 6; do
+            python3 solutions/ARXC-30010/directed-gossip/history_bound.py "$n"
+          done
