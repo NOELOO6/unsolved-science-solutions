@@ -25,7 +25,6 @@ def children(word):
 def enumerate_interval(low, high):
     # Find *all* deletions above low bottom-up, contracting identical patterns.
     # This is independent of the anchor mask recurrence in the Lean artifact.
-    above = {high}
     levels = [{high}]
     for _ in range(len(high)-len(low)):
         levels.append(set.union(*(children(p) for p in levels[-1])))
