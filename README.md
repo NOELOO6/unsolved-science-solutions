@@ -4,6 +4,8 @@ Proofs for numbered questions from [Unsolved Science](https://unsolvedscience.or
 
 | Source problem | Result | Official submission |
 | --- | --- | --- |
+| [CS-10005.M1 · Classical discrete logarithms](solutions/CS-10005/prime-field-search/) | A uniform deterministic search specification for prime fields, with a proved unique exponent and explicit output tape. | [PR #746](https://github.com/Okidoki9903/unsolved-science/pull/746) |
+| [ASTR-10052.M2 · Late qubits and the Page curve](solutions/ASTR-10052/page-curve/) | Five certified ceilings on the mean Bell overlap with an independent partner, checked against the exact finite Page curve. | [PR #744](https://github.com/Okidoki9903/unsolved-science/pull/744) |
 | [CS-10004.M1 · Classical decision factoring](solutions/CS-10004/decision-language/) | A finite Post–Turing machine formulation with a bit-length cost bound and proved divisor-threshold semantics. | [PR #699](https://github.com/Okidoki9903/unsolved-science/pull/699) |
 | [ASTR-10052.M1 · Black-hole firewall assumptions](solutions/ASTR-10052/amps-assumptions/) | An explicit assumption table for complementarity, islands, and remnants, with three exact entropy witnesses. | [PR #694](https://github.com/Okidoki9903/unsolved-science/pull/694) |
 | [MATH-10390.M1 · Bounded Beal search](solutions/MATH-10390/height-search/) | Among all 1,787 additive triples of powers through a height of 10¹⁸, none is primitive. | [PR #653](https://github.com/Okidoki9903/unsolved-science/pull/653) |
