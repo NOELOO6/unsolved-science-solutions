@@ -1,0 +1,5 @@
+# Instability of planar relative equilibria with equal masses
+
+A relative equilibrium is a configuration of bodies that rotates rigidly under its own Newtonian gravity. The question asks whether every such configuration of equal masses in the plane is unstable. With translations, rotations and the Kepler scaling family removed, **every configuration has an eigenvalue off the imaginary axis for $n=5,6,7$ and for every $n\geq10$.** The earlier general threshold was 24,306. The cases $n=8$ and $n=9$ remain open in this analysis. [Proof and computational details](review.md) · [LeftToSolve proposal #147502](https://github.com/lefttosolve2/open-math-agents/pull/147502)
+
+Two short calculations establish the result. For $n\geq10$, a bound on the pair distances of any centered planar point set contradicts the necessary second-trace condition for stability. For $n=5,6,7$, an interval calculation isolates and distinguishes the 28 classified configurations and evaluates the second and fourth traces. Both calculations use exact rational or outward-rounded integer arithmetic. [Pair-distance checker](geometry.py) · [Configuration and stability checker](verify.py)

@@ -50,6 +50,7 @@ The two ARXM-30156 PRs use the catalog's **reduction** category. They solve the 
 | --- | --- | --- |
 | [Sources in absorbing transport](physics/krylov-solvability-of-steady-transport-with-absorption/) | Complete moment criterion for bounded changes of constant absorption, a sharp spectral-tail transition and an obstruction for spatial gaps at arbitrary absorption. | [Physics proposal #147398](https://github.com/lefttosolve2/open-math-agents/pull/147398) |
 | [Residual entropy of cubic ice](physics/diamond-lattice-ice-residual-entropy/) | Rigorous lower bound of 1.506717705 configurations per molecule in the thermodynamic limit, from an exact sum over interacting loops. | [Physics proposal #146906](https://github.com/lefttosolve2/open-math-agents/pull/146906) |
+| [Planar gravitational equilibria of equal masses](physics/equal-mass-relative-equilibria-linear-instability/) | Spectral instability for every configuration with five, six, seven or at least ten bodies. Two sizes remain open. | [Physics proposal #147502](https://github.com/lefttosolve2/open-math-agents/pull/147502) |
 | [Dimer entropy of the simple cubic lattice](physics/cubic-lattice-dimer-constant/) | Exact-arithmetic lower bound of 0.446083 per lattice site, combining reflected short cycles with 24 matching moments. | [Physics proposal #145875](https://github.com/lefttosolve2/open-math-agents/pull/145875) |
 
 ## Verification
