@@ -104,3 +104,12 @@ if __name__ == "__main__":
         print("vertices, degree, two root indices:",check_graph(adj,i,j,[0,0,0,4,-16,0,0,0]))
         assert prescribe([0,0,0,Fraction(2,3),Fraction(-2,3)])[0] == 1
         print("closed-walk differences at lengths 0 through 7: 0, 0, 0, 4, -16, 0, 0, 0")
+
+    if not args.polynomial:
+        tournaments = [[[(i+s)%7 for s in steps] for i in range(7)]
+                       for steps in ((1,2,4),(1,2,3))]
+        a,b = tournaments
+        joined = [row+list(range(7,14)) for row in a]
+        joined += [[j+7 for j in row]+list(range(7)) for row in b]
+        print("joined tournament vertices, degree and roots:",
+              check_graph(joined,0,7,[0,0,0,0,-4]))
