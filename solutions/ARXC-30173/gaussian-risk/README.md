@@ -48,3 +48,5 @@ $$2R=N\int_0^\infty F(s)H(s)\,ds-1-\log N
 Completing the square gives $F(s)=\mathbb Ee^{-sU}$. Under this tilt the Gaussian $Z$ has mean $2rsB/h(s)$ and variance $1/h(s)$, so $F(s)H(s)=\mathbb E[(1+\hat m^2)e^{-sU}]$. Integrating yields the inverse term by Tonelli. Frullani's identity gives the logarithm: near zero $|e^{-s}-e^{-sU}|/s\le|1-U|$, which is integrable in expectation, and beyond one $U\ge av$ gives an exponentially integrable bound. The formula also handles a biased prior mean.
 
 The Lean file verifies the pooled scatter identity in each scalar projection, the scalar forward-KL majorant, and the supporting tangent for the reciprocal-moment bound. The distributional arguments and integral formula are proved above. [Lean certificate](GaussianPooling.lean)
+
+At $n=1$, a standard normal prior of weight one gives risk approximately 0.19784458 and an upper bound of 0.60615896. A prior of weight two with $b=1.5$ and $v=0.75$ gives 0.82614109 and an upper bound of 1.71144646. A standard-library script evaluates both the direct Gaussian integral and the Laplace formula for these examples. [Numerical cross-check](check_quadrature.py)
