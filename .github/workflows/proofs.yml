@@ -1,0 +1,31 @@
+name: Check geometry proofs
+on:
+  push:
+    paths:
+      - 'solutions/**/*.lean'
+      - '.github/workflows/proofs.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    steps:
+      - uses: actions/checkout@v4
+      - name: Fetch the catalog checker and pinned Lean environment
+        uses: actions/checkout@v4
+        with:
+          repository: Okidoki9903/unsolved-science
+          ref: ca2654af4f14d70a17062d94e6ba922374662f7d
+          path: catalog
+      - name: Install elan
+        run: |
+          curl -fsSL https://raw.githubusercontent.com/leanprover/elan/master/elan-init.sh -o "$RUNNER_TEMP/elan-init.sh"
+          sh "$RUNNER_TEMP/elan-init.sh" -y --default-toolchain none
+          echo "$HOME/.elan/bin" >> "$GITHUB_PATH"
+      - name: Fetch precompiled proof dependencies
+        working-directory: catalog/formal
+        run: lake exe cache get Mathlib.Data.Real.Basic Mathlib.Tactic.FieldSimp Mathlib.Tactic.Linarith Mathlib.Tactic.LinearCombination Mathlib.Tactic.Ring
+      - name: Run the catalog's compiler and axiom audit
+        run: python3 catalog/tools/lean_check.py --require-compile solutions/*/*/*.lean
