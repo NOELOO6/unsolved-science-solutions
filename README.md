@@ -4,6 +4,7 @@ Proofs for numbered questions from [Unsolved Science](https://unsolvedscience.or
 
 | Source problem | Result | Official submission |
 | --- | --- | --- |
+| [ARXM-30148 · Maximal-distance minimizers](solutions/ARXM-30148/tripod-and-triangle/) | Every optimizer for a fixed tripod at every covering radius, and a sharp equilateral-triangle threshold. | [PR #810](https://github.com/Okidoki9903/unsolved-science/pull/810) |
 | [ARXM-30029 · Age-dependent repair model](solutions/ARXM-30029/renewal-inverse/) | An explicit inverse for both transforms in Remark 1, including the missing traveling atom and a finite-time error bound. | [PR #778](https://github.com/Okidoki9903/unsolved-science/pull/778) |
 | [CS-10005.M1 · Classical discrete logarithms](solutions/CS-10005/prime-field-search/) | A uniform deterministic search specification for prime fields, with a proved unique exponent and explicit output tape. | [PR #746](https://github.com/Okidoki9903/unsolved-science/pull/746) |
 | [ASTR-10052.M2 · Late qubits and the Page curve](solutions/ASTR-10052/page-curve/) | Five certified ceilings on the mean Bell overlap with an independent partner, checked against the exact finite Page curve. | [PR #744](https://github.com/Okidoki9903/unsolved-science/pull/744) |
