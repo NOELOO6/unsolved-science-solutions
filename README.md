@@ -4,6 +4,7 @@ Proofs for numbered questions from [Unsolved Science](https://unsolvedscience.or
 
 | Source problem | Result | Official submission |
 | --- | --- | --- |
+| [ARXM-30123 · Partial matchings and cubic haffnians](solutions/ARXM-30123/partial-matching-minima/) | Sharp matching counts through two-thirds density, the cubic haffnian threshold at eight vertices, and a growing uniform-minimizer range. | [PR #2912](https://github.com/Okidoki9903/unsolved-science/pull/2912) |
 | [ARXC-30055 · Sparse spectral symmetry and cycle-sign optima](solutions/ARXC-30055/sparse-signed-graphs/) | Sharp minimum edges at every order, optimal signed odd-cycle cacti, exact book radii and a regular chain-graph switch. | [PR #2902](https://github.com/Okidoki9903/unsolved-science/pull/2902) |
 | [ARXM-30121 · Leading coefficients of pure O-sequences](solutions/ARXM-30121/degree-four-asymptotic/) | Exact asymptotics in degrees 4–6, every squarefree degree, and limiting nonunimodality probabilities in degrees 4 and 5. | [PR #2882](https://github.com/Okidoki9903/unsolved-science/pull/2882) |
 | [ARXM-30045 · Digon-free flag-orbit counts](solutions/ARXM-30045/digon-free-orbits/) | All positive orbit counts in every rank at least three, plus a Euclidean classification for the three classical families in dimension at least five. | [PR #2873](https://github.com/Okidoki9903/unsolved-science/pull/2873) |
