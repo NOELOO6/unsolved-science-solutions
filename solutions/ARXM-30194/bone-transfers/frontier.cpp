@@ -31,6 +31,31 @@ static std::string decimal(Word x) {
     std::reverse(s.begin(),s.end());
     return s;
 }
+// Close uniquely forced placements inside a short forward window. Every
+// legal completion contains each forced placement. Two partial covers
+// then reaching the same mask can have their integer weights combined.
+using Candidates = std::vector<std::vector<Word>>;
+static bool propagate(Word &mask, const Candidates &window) {
+    bool changed;
+    do {
+        changed=false;
+        for (size_t h=0; h<window.size(); ++h) {
+            if ((mask>>h)&1) continue;
+            Word forced=0;
+            bool multiple=false;
+            for (Word tile:window[h]) {
+                if (tile&mask) continue;
+                if (forced) { multiple=true; break; }
+                forced=tile;
+            }
+            if (multiple) continue;
+            if (!forced) return false;
+            mask|=forced;
+            changed=true;
+        }
+    } while (changed);
+    return true;
+}
 int main() {
     int n,m;
     if (!(std::cin >> n >> m) || n < 1 || m < 0) return 1;
@@ -41,17 +66,33 @@ int main() {
             throw std::runtime_error("invalid triple or unsupported span");
         starts[x].push_back(1 | (Word(1)<<(y-x)) | (Word(1)<<(z-x)));
     }
+    std::vector<Candidates> windows(n+1);
+    for (int i=0;i<n;++i) {
+        const int width=std::min(24,n-i);
+        windows[i].resize(width);
+        for (int h=0;h<width;++h) {
+            for (Word raw:starts[i+h]) {
+                if ((raw<<h)>>h!=raw) throw std::runtime_error("window span overflow");
+                Word mask=raw<<h;
+                for (int j=h;j<width;++j)
+                    if ((mask>>j)&1) windows[i][j].push_back(mask);
+            }
+        }
+    }
     Layer current, next;
     current[0]=1;
     size_t peak=1;
     for (int i=0;i<n;++i) {
         next.clear();
+        auto emit = [&](Word state, Word weight) {
+            if (propagate(state,windows[i+1])) add(next,state,weight);
+        };
         for (const auto &[mask, count]:current) {
             if (mask & 1) {
-                add(next,mask>>1,count);
+                emit(mask>>1,count);
             } else {
                 for (Word tile:starts[i]) {
-                    if (!(mask & tile)) add(next,(mask|tile)>>1,count);
+                    if (!(mask & tile)) emit((mask|tile)>>1,count);
                 }
             }
         }
