@@ -14,4 +14,8 @@ jobs:
     steps:
       - uses: actions/checkout@v4
       - name: Compare exact counting methods
-        run: python3 solutions/ARXM-30063/residue-inversions/count.py --large
+        run: python3 solutions/ARXM-30063/residue-inversions/count.py --large --output odd-length.json
+      - uses: actions/upload-artifact@v4
+        with:
+          name: odd-length-distributions
+          path: odd-length.json

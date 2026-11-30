@@ -1,8 +1,10 @@
 """Exact odd-inversion counts. Large runs are opt-in and single-threaded."""
+import json
 from argparse import ArgumentParser
 from functools import cache
 from itertools import combinations, permutations
 from math import factorial
+from pathlib import Path
 
 
 def coefficients(packed, width):
@@ -111,7 +113,10 @@ def report(n, row):
 if __name__ == '__main__':
     parser = ArgumentParser(description=__doc__)
     parser.add_argument('--large', action='store_true', help='extended hosted counts and independent S20 computation')
+    parser.add_argument('--output', type=Path, help='write complete extended coefficient vectors as JSON')
     args = parser.parse_args()
+    if args.output and not args.large:
+        parser.error('--output requires --large')
     for n in range(3, 9):
         assert direct(n, 2) == parity_words(n) == split_values(n)
         if n >= 4:
@@ -124,9 +129,13 @@ if __name__ == '__main__':
     assert known[17:20] == [46229504, 45695886, 46229504]
     report(12, known)
     if args.large:
-        for n in range(18, 25):
+        tables = {}
+        for n in range(12, 29):
             counts = parity_words(n)
+            tables[str(n)] = counts
             report(n, counts)
             if n == 20:
                 assert counts == split_values(n)
                 print('Independent labelled-position decomposition agrees at all S20 degrees.', flush=True)
+        if args.output:
+            args.output.write_text(json.dumps(tables, separators=(',', ':')) + '\n')
