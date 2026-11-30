@@ -4,6 +4,7 @@ Proofs for numbered questions from [Unsolved Science](https://unsolvedscience.or
 
 | Source problem | Result | Official submission |
 | --- | --- | --- |
+| [ARXM-30195 · Laplace–Student regression from five frequencies](solutions/ARXM-30195/laplace-student/) | Independent verification of the signed coefficient fiber, finite-frequency identification, and an arbitrary-dimensional extension. | [PR #2096](https://github.com/Okidoki9903/unsolved-science/pull/2096) |
 | [ARXP-30008 · General orthogonality measure](solutions/ARXP-30008/jacobi-measure/) | Every first-family atom and weight, exact positive-measure range, Stieltjes transform and Fredholm determinant. | [PR #2085](https://github.com/Okidoki9903/unsolved-science/pull/2085) |
 | [ARXP-30008 · Mathieu orthogonality masses](solutions/ARXP-30008/mathieu-measure/) | Exact Chebyshev-slice measure and separate inverse-square support asymptotics for both signs in the positive-alpha region. | [PR #2076](https://github.com/Okidoki9903/unsolved-science/pull/2076) |
 | [ARXP-30031 · Flashing ratchets and nonredundant information rate](solutions/ARXP-30031/feedback-rate/) | Grid-independent Brownian flux and power bounds, with a linear rate bound for optimized power in reflection-symmetric potentials. | [PR #2074](https://github.com/Okidoki9903/unsolved-science/pull/2074) |
