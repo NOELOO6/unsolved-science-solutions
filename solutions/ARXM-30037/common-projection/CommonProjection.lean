@@ -4,13 +4,13 @@ import Mathlib.Tactic.Linarith
 import Mathlib.Tactic.Ring
 import Mathlib.Tactic.FunProp
 
-open scoped RealInnerProductSpace
+open scoped InnerProductSpace
 open Set
 namespace CommonProjection
 
 variable {H : Type*} [NormedAddCommGroup H] [InnerProductSpace ℝ H]
 
-def energy (v p q : H) : ℝ :=
+noncomputable def energy (v p q : H) : ℝ :=
   ⟪p, p⟫_ℝ + ⟪q, q⟫_ℝ + 4 * ⟪p, q⟫_ℝ + 2 * ⟪v, p+q⟫_ℝ
 
 def commonPoint (v p q : H) : H := v + (p+q) + (p+q)
