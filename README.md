@@ -4,6 +4,8 @@ Proofs for numbered questions from [Unsolved Science](https://unsolvedscience.or
 
 | Source problem | Result | Official submission |
 | --- | --- | --- |
+| [CS-10004.M1 · Classical decision factoring](solutions/CS-10004/decision-language/) | A finite Post–Turing machine formulation with a bit-length cost bound and proved divisor-threshold semantics. | [PR #699](https://github.com/Okidoki9903/unsolved-science/pull/699) |
+| [ASTR-10052.M1 · Black-hole firewall assumptions](solutions/ASTR-10052/amps-assumptions/) | An explicit assumption table for complementarity, islands, and remnants, with three exact entropy witnesses. | [PR #694](https://github.com/Okidoki9903/unsolved-science/pull/694) |
 | [MATH-10390.M1 · Bounded Beal search](solutions/MATH-10390/height-search/) | Among all 1,787 additive triples of powers through a height of 10¹⁸, none is primitive. | [PR #653](https://github.com/Okidoki9903/unsolved-science/pull/653) |
 | [MATH-10390.M2 · Beal exponent families](solutions/MATH-10390/exponent-families/) | Lean excludes every triple of exponents divisible by (3,3,3) or (4,4,2), coordinate by coordinate. | [PR #637](https://github.com/Okidoki9903/unsolved-science/pull/637) |
 | [ARXM-30069 · Chihara's existence question, §2](solutions/ARXM-30069/real-line-spectrum/) | An explicit rational Jacobi recurrence has full real-line spectrum and gives a quantitative approximation of every real number by polynomial zeros. | [PR #661](https://github.com/Okidoki9903/unsolved-science/pull/661) |
