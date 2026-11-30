@@ -1,0 +1,17 @@
+name: Count residue inversions
+on:
+  push:
+    paths:
+      - 'solutions/ARXM-30063/residue-inversions/count.py'
+      - '.github/workflows/odd-inversions.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  count:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - name: Compare exact counting methods
+        run: python3 solutions/ARXM-30063/residue-inversions/count.py --large
