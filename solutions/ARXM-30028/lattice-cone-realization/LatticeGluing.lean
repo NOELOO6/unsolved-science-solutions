@@ -52,7 +52,7 @@ theorem threshold_path {V : Type*} (level : V → V → ℕ) (k : ℕ)
     (triangle : ∀ i j m, min (level i j) (level j m) ≤ level i m)
     {i j : V} (path : Walk (fun a b => k ≤ level a b) i j) : k ≤ level i j := by
   induction path with
-  | here v => exact diagonal v
+  | here => exact diagonal _
   | step _ h ih => exact le_trans (le_min ih h) (triangle _ _ _)
 
 /-- The residue of a two-edge path equals the direct residue at every common modulus. -/
