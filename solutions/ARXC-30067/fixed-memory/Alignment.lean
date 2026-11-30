@@ -9,10 +9,10 @@ namespace FixedMemoryAdam
 root-mean-square history. vd is the signed first-moment history. -/
 theorem alignment_loss (a v d e r : ℝ) (hv : |v|≤1)
     (hm : a-v*d≤e) (hd : |d-a|≤r) : a-a*v≤e+r := by
-  have h₁ : v*(d-a) ≤ |v|*|d-a| := by
+  have h₁ : v*(d-a) ≤ |v| * |d-a| := by
     rw [← abs_mul]
     exact le_abs_self _
-  have h₂ : |v|*|d-a| ≤ 1*|d-a| :=
+  have h₂ : |v| * |d-a| ≤ 1 * |d-a| :=
     mul_le_mul_of_nonneg_right hv (abs_nonneg _)
   linarith only [hm, hd, h₁, h₂, show a-a*v=(a-v*d)+v*(d-a) by ring]
 
