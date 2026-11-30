@@ -31,14 +31,15 @@ theorem net_iff_maximal (R : V → V → Prop) (refl : ∀ x, R x x)
     have absent : v ∉ L := fun h => missing ⟨v,h,refl v⟩
     have larger : Separated R (insert v L) := by
       intro a ha b hb hab edge
-      rcases Set.mem_insert_iff.mp ha with rfl | ha
-      · rcases Set.mem_insert_iff.mp hb with rfl | hb
-        · exact hab rfl
-        · exact missing ⟨b,hb,edge⟩
-      · rcases Set.mem_insert_iff.mp hb with rfl | hb
-        · exact missing ⟨a,ha,symm _ _ edge⟩
-        · exact hs a ha b hb hab edge
-    exact absent (hm (insert v L) (Set.subset_insert _ _) larger (Set.mem_insert _ _))
+      rcases Set.mem_insert_iff.mp ha with av | aL
+      · rcases Set.mem_insert_iff.mp hb with bv | bL
+        · exact hab (av.trans bv.symm)
+        · exact missing ⟨b,bL, by simpa only [av] using edge⟩
+      · rcases Set.mem_insert_iff.mp hb with bv | bL
+        · exact missing ⟨a,aL, by simpa only [bv] using symm a b edge⟩
+        · exact hs a aL b bL hab edge
+    have included : L ⊆ insert v L := fun _ h => Set.mem_insert_of_mem _ h
+    exact absent (hm (insert v L) included larger (by simp))
 
 def Face {W L : Type*} (d : W → L → ℝ) (scale : ℝ) (simplex : Set L) : Prop :=
   ∃ w, ∀ l ∈ simplex, d w l ≤ scale
@@ -48,7 +49,9 @@ theorem face_shift {W L : Type*} (d d' : W → L → ℝ) (e a : ℝ)
     (bound : ∀ w l, d' w l ≤ d w l + e) (s : Set L) :
     Face d a s → Face d' (a+e) s := by
   rintro ⟨w,hw⟩
-  exact ⟨w, fun l hl => (bound w l).trans (add_le_add_right (hw l hl) e)⟩
+  refine ⟨w,?_⟩
+  intro l hl
+  linarith [bound w l, hw l hl]
 
 /-- Neighborhood domination transfers all faces of the witness-side dual. -/
 theorem dual_faces {W : Type*} (d : W → V → ℝ) (L M : Set V) (a : ℝ)
@@ -77,10 +80,11 @@ theorem equilateral_faces [Nonempty V] [DecidableEq V] (a : ℝ) (ha : 0 ≤ a) 
   · rintro (large | ⟨w,hw⟩)
     · refine ⟨Classical.choice (inferInstance : Nonempty V), ?_⟩
       intro v _
+      change (if Classical.choice (inferInstance : Nonempty V) = v then (0:ℝ) else 1) ≤ a
       split <;> assumption
     · refine ⟨w,?_⟩
       intro v hv
-      rw [hw v hv, if_pos rfl]
-      exact ha
+      change (if w=v then (0:ℝ) else 1) ≤ a
+      simpa only [hw v hv, if_pos rfl] using ha
 
 end GraphDowker
