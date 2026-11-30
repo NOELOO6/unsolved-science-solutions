@@ -41,7 +41,7 @@ jobs:
           test -n "$solver"
           echo "$solver" > /tmp/solver-path
           python3 benzel.py 4 --fixed --cnf > /tmp/fixed.cnf
-          "$solver" --prob 0 --fast 1 /tmp/fixed.cnf | tee /tmp/result
+          "$solver" --prob 0 --fast /tmp/fixed.cnf | tee /tmp/result
           grep -Eq '^c s exact arb int 2705219$' /tmp/result
       - name: Optional larger instance using deterministic counting
         if: github.event_name == 'workflow_dispatch' && inputs.instance != 'checks'

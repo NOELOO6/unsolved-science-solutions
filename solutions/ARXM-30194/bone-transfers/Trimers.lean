@@ -20,7 +20,7 @@ theorem bridge (inside total crossed : ℕ) (h : 3*inside + crossed = 3*total)
 
 /-- Component counts for the two independent choices in every chamber. -/
 theorem chamber_choices (m : ℕ) : 2^(m+1) = 2^m + 2^m := by
-  rw [pow_succ]
+  rw [Nat.pow_succ]
   omega
 
 /-- For any 3-cycle action, every nonfixed orbit contributes three
