@@ -5,16 +5,22 @@ import Mathlib.Tactic.Positivity
 
 namespace LaplaceStudent
 
-def student (q x : ℝ) : ℝ := 1 + q*x + (q*x)^2/3
+noncomputable def student (q x : ℝ) : ℝ := 1 + q*x + (q*x)^2/3
 def quad (u x : ℝ) : ℝ := 1+u*x^2
 
 /-- Characteristic function sampled on a frequency grid. The frequency step
 is absorbed into the nonnegative Student and Laplace scale parameters. -/
-def response (q u : ℝ) (n : ℕ) : ℝ :=
+noncomputable def response (q u : ℝ) (n : ℕ) : ℝ :=
   Real.exp (-q)^n * student q n / quad u n
 
 private def poly (a b c d x : ℝ) : ℝ := 1+a*x+b*x^2+c*x^3+d*x^4
 private def diff (g : ℕ → ℝ) : ℝ := g 5-5*g 4+10*g 3-10*g 2+5*g 1-g 0
+
+private theorem diff_congr {f g : ℕ → ℝ} (h : ∀ n : ℕ, n ≤ 5 → f n = g n) :
+    diff f = diff g := by
+  unfold diff
+  rw [h 5 (by decide), h 4 (by decide), h 3 (by decide),
+      h 2 (by decide), h 1 (by decide), h 0 (by decide)]
 
 private theorem expand (q u x : ℝ) :
     student q x * quad u x = poly q (q^2/3+u) (q*u) (q^2*u/3) x := by
@@ -66,10 +72,7 @@ private theorem exclude (q u r v : ℝ) (hq : 0 ≤ q) (hu : 0 ≤ u)
       _ = (Real.exp (-r)^n * student r n) * quad u n := eq
       _ = _ := by ring
   have dEq : diff (fun n => k^n * poly q (q^2/3+v) (q*v) (q^2*v/3) n) =
-      diff (fun n => poly r (r^2/3+u) (r*u) (r^2*u/3) n) := by
-    unfold diff
-    rw [localEq 5 (by decide), localEq 4 (by decide), localEq 3 (by decide),
-        localEq 2 (by decide), localEq 1 (by decide), localEq 0 (by decide)]
+      diff (fun n => poly r (r^2/3+u) (r*u) (r^2*u/3) n) := diff_congr localEq
   rw [quartic_zero] at dEq
   have positive := geometric_positive q (q^2/3+v) (q*v) (q^2*v/3) k hq
       (by positivity) (by positivity) (by positivity) hk
