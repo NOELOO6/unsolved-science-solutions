@@ -4,6 +4,7 @@ Proofs for numbered questions from [Unsolved Science](https://unsolvedscience.or
 
 | Source problem | Result | Official submission |
 | --- | --- | --- |
+| [ARXC-30031 · Finite-bit queue priorities](solutions/ARXC-30031/priority-quantization/) | Sharp mean response-time penalty per prediction bit and exact selective-query and threshold planning. | [PR #1772](https://github.com/Okidoki9903/unsolved-science/pull/1772) |
 | [ARXC-30086 · Quantum autoparallel submanifolds](solutions/ARXC-30086/autoparallel-leaves/) | A necessary and sufficient condition at the prescribed state, with an exact finite SLD decision algorithm and higher-bracket obstruction. | [PR #1760](https://github.com/Okidoki9903/unsolved-science/pull/1760) |
 | [ARXC-30049 · Algebraic collisions of graph centrality](solutions/ARXC-30049/algebraic-centrality/) | A regular simple digraph disproves Problem 1 at exactly t=1. Connected simple bipartite graphs have arbitrarily many strict rank reversals. | [PR #1748](https://github.com/Okidoki9903/unsolved-science/pull/1748) |
 | [ARXC-30053 · Minimax learning from partial records](solutions/ARXC-30053/masked-interactions/) | Exact finite-sample minimax excess risk, identifiability, and a certified estimator for interaction probabilities. | [PR #1586](https://github.com/Okidoki9903/unsolved-science/pull/1586) |
