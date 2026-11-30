@@ -49,9 +49,9 @@ def flowerEdge (signs : Array Int) (i j : Nat) : Int :=
 def flowerMinors (signs : Array Int) (direction : Int) : List Int :=
   minors 9 (tabulate 9 fun i j => if i == j then 8 else direction*3*flowerEdge signs i j) 1
 
-/-- Up to permuting the three petals, a nonnegative test at 8/3 singles out one signing. -/
 set_option maxRecDepth 10000 in
 set_option maxHeartbeats 6000000 in
+/-- Up to permuting the petals, testing the spectral radius at 8/3 singles out one signing. -/
 theorem flower_separation :
   (flowerMinors #[-1,-1,-1] 1).all (fun t => 0 < t) = true ∧
   (flowerMinors #[-1,-1,-1] (-1)).all (fun t => 0 < t) = true ∧
