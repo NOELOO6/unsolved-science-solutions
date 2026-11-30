@@ -4,6 +4,7 @@ Proofs for numbered questions from [Unsolved Science](https://unsolvedscience.or
 
 | Source problem | Result | Official submission |
 | --- | --- | --- |
+| [ARXM-30121 · Leading coefficients of pure O-sequences](solutions/ARXM-30121/degree-four-asymptotic/) | Exact asymptotics in degrees 4–6, every squarefree degree, and limiting nonunimodality probabilities in degrees 4 and 5. | [PR #2882](https://github.com/Okidoki9903/unsolved-science/pull/2882) |
 | [ARXM-30045 · Digon-free flag-orbit counts](solutions/ARXM-30045/digon-free-orbits/) | All positive orbit counts in every rank at least three, plus a Euclidean classification for the three classical families in dimension at least five. | [PR #2873](https://github.com/Okidoki9903/unsolved-science/pull/2873) |
 | [ARXM-30043 · Permutation intervals with one occurrence](solutions/ARXM-30043/occurrence-bound/) | Arbitrarily large Möbius values at each fixed occurrence count, and a unique-occurrence interval with μ=1 and homology in two dimensions. | [PR #2867](https://github.com/Okidoki9903/unsolved-science/pull/2867) |
 | [ARXC-30074 · Minimax stopping times](solutions/ARXC-30074/nested-chebyshev/) | Exactly compatible odd horizons, an anytime factor-nine schedule and sharp simultaneous spectral rates on quadratics. | [PR #2852](https://github.com/Okidoki9903/unsolved-science/pull/2852) |
