@@ -4,6 +4,7 @@ Proofs for numbered questions from [Unsolved Science](https://unsolvedscience.or
 
 | Source problem | Result | Official submission |
 | --- | --- | --- |
+| [ARXC-30139 · Stochastic memoryless planning](solutions/ARXC-30139/memoryless-planning/) | Certified average-reward approximation under a common reset. A two-action fast-mixing construction embeds cubic Max-Cut. | [PR #1386](https://github.com/Okidoki9903/unsolved-science/pull/1386) |
 | [ARXC-30149 · Five-user optimal capture time](solutions/ARXC-30149/five-users/) | A history-dependent protocol cannot outperform Neely’s splitting algorithm with five users. This settles the smallest open case. | [PR #1354](https://github.com/Okidoki9903/unsolved-science/pull/1354) |
 | [ARXC-30101 · One-dimensional randomized quadrature](solutions/ARXC-30101/randomized-quadrature/) | Exact expected-budget grid-size optimization and sharp randomized versus worst-realization bounds for Chebyshev residual quadrature. | [PR #1334](https://github.com/Okidoki9903/unsolved-science/pull/1334) |
 | [ARXC-30092 · The real hotel lamp](solutions/ARXC-30092/real-hotel/) | Every exact lamp probability is compatible with all countable draws. One draw per shrinking cell selects a rate-one Poisson point process. | [PR #1276](https://github.com/Okidoki9903/unsolved-science/pull/1276) |
