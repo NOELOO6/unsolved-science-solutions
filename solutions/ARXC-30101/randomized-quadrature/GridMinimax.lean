@@ -1,5 +1,6 @@
 import Mathlib.Data.Real.Basic
 import Mathlib.Algebra.BigOperators.Ring.Finset
+import Mathlib.Algebra.Order.BigOperators.Group.Finset
 import Mathlib.Tactic.FieldSimp
 import Mathlib.Tactic.Linarith
 import Mathlib.Tactic.Ring
@@ -34,7 +35,7 @@ theorem consecutive_tail (n : ℕ) :
     have step : (1 : ℝ)/((n : ℝ)+2)^2 ≤ 1/((n : ℝ)+1) - 1/((n : ℝ)+2) := by
       field_simp [ne_of_gt h, ne_of_gt h']
       <;> nlinarith
-    rw [Finset.sum_range_succ, Nat.cast_succ]
+    rw [Finset.sum_range_succ, Nat.cast_succ, show (n : ℝ)+1+1 = (n : ℝ)+2 by ring]
     linarith
 
 theorem sparse_tail (n : ℕ) (a : ℕ → ℝ)
