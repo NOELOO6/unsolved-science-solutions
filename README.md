@@ -4,6 +4,7 @@ Proofs for numbered questions from [Unsolved Science](https://unsolvedscience.or
 
 | Source problem | Result | Official submission |
 | --- | --- | --- |
+| [ARXM-30063 · Odd inversion distributions and parabolic lengths](solutions/ARXM-30063/residue-inversions/) | The suggested rank-19 counterexample is unimodal. Complete tables through S28, an infinite residue-unimodality family and a parabolic formula. | [PR #2108](https://github.com/Okidoki9903/unsolved-science/pull/2108) |
 | [ARXM-30195 · Laplace–Student regression from five frequencies](solutions/ARXM-30195/laplace-student/) | Independent verification of the signed coefficient fiber, finite-frequency identification, and an arbitrary-dimensional extension. | [PR #2096](https://github.com/Okidoki9903/unsolved-science/pull/2096) |
 | [ARXP-30008 · General orthogonality measure](solutions/ARXP-30008/jacobi-measure/) | Every first-family atom and weight, exact positive-measure range, Stieltjes transform and Fredholm determinant. | [PR #2085](https://github.com/Okidoki9903/unsolved-science/pull/2085) |
 | [ARXP-30008 · Mathieu orthogonality masses](solutions/ARXP-30008/mathieu-measure/) | Exact Chebyshev-slice measure and separate inverse-square support asymptotics for both signs in the positive-alpha region. | [PR #2076](https://github.com/Okidoki9903/unsolved-science/pull/2076) |
