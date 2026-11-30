@@ -1,0 +1,1 @@
+Keep local computation light. Run one proof or example check at a time and reuse precompiled dependencies when available. Use the repository's GitHub Actions workflow for full Lean verification. The standard-library example check is small enough to run directly with `python3 check_examples.py`.
