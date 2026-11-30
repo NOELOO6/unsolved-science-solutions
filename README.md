@@ -4,6 +4,7 @@ Proofs for numbered questions from [Unsolved Science](https://unsolvedscience.or
 
 | Source problem | Result | Official submission |
 | --- | --- | --- |
+| [ARXM-30043 · Permutation intervals with one occurrence](solutions/ARXM-30043/occurrence-bound/) | Arbitrarily large Möbius values at each fixed occurrence count, and a unique-occurrence interval with μ=1 and homology in two dimensions. | [PR #2867](https://github.com/Okidoki9903/unsolved-science/pull/2867) |
 | [ARXC-30074 · Minimax stopping times](solutions/ARXC-30074/nested-chebyshev/) | Exactly compatible odd horizons, an anytime factor-nine schedule and sharp simultaneous spectral rates on quadratics. | [PR #2852](https://github.com/Okidoki9903/unsolved-science/pull/2852) |
 | [ARXM-30137 · Homogeneous colorings of generalized Petersen graphs](solutions/ARXM-30137/homogeneous-petersen/) | Exact minimum palette for all circumferences at steps 1–4, fixed-step decision algorithms, and the strong coloring polynomial of a bridged obstruction. | [PR #2686](https://github.com/Okidoki9903/unsolved-science/pull/2686) |
 | [ARXM-30155 · Deciding convergence and forcing harmonic divergence](solutions/ARXM-30155/positive-series/) | Sharp complexity on regularly varying rational terms and completely monotone moments, with an exact forcing criterion for arbitrary costs. | [PR #2609](https://github.com/Okidoki9903/unsolved-science/pull/2609) |
