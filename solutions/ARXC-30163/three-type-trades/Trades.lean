@@ -123,7 +123,6 @@ theorem invariant_trade_lower (A M : ℤ) (pairs : List (Row × Row))
     have hw := (sides p hp).1
     have hl := (other p hp).1
     have hz := touch p hp
-    dsimp at hz
     omega
   have count := ones pairs (fun p => p.1.b)
     (fun p hp => (sides p hp).2 (eqs p hp).1)
