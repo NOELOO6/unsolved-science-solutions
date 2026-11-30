@@ -4,6 +4,7 @@ Proofs for numbered questions from [Unsolved Science](https://unsolvedscience.or
 
 | Source problem | Result | Official submission |
 | --- | --- | --- |
+| [ARXC-30147 · Continuous graph packing and covering](solutions/ARXC-30147/unit-radius/) | Exact worst-case ratios for both unit-radius relaxations. Complete graphs attain the finite bounds, and an interval construction settles bramble recognition. | [PR #949](https://github.com/Okidoki9903/unsolved-science/pull/949) |
 | [ARXM-30062 · Hilbert-space greedy approximation](solutions/ARXM-30062/relaxation-schedules/) | All universally convergent convex schedules, a sharper schedule with error at most 1/√m, and a matching obstruction on the exponent. | [PR #918](https://github.com/Okidoki9903/unsolved-science/pull/918) |
 | [ARXM-30167 · Transport and Krylov approximation](solutions/ARXM-30167/transport-krylov/) | A weighted moment gives a positive approximation-error floor for every nonzero smooth compactly supported datum. A transformed bandlimited class converges geometrically. | [PR #884](https://github.com/Okidoki9903/unsolved-science/pull/884) |
 | [ARXM-30166 · Variable-gap Cantor sets](solutions/ARXM-30166/variable-gaps/) | Closed endpoints for centered gaps and a complete classification of feasible asymmetric placements, including exactly when an interval survives. | [PR #861](https://github.com/Okidoki9903/unsolved-science/pull/861) |
