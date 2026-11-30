@@ -85,6 +85,7 @@ theorem equilateral_faces [Nonempty V] [DecidableEq V] (a : ℝ) (ha : 0 ≤ a) 
     · refine ⟨w,?_⟩
       intro v hv
       change (if w=v then (0:ℝ) else 1) ≤ a
-      simpa only [hw v hv, if_pos rfl] using ha
+      rw [if_pos (hw v hv).symm]
+      exact ha
 
 end GraphDowker

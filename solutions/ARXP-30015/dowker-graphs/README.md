@@ -1,6 +1,6 @@
 # Landmark size, genus recovery and stability on finite weighted graphs
 
-This note treats §1 of *Seven open problems in applied combinatorics*. Distances are shortest-path distances **on the finite vertex set**, and the Dowker complex uses Definition 1.4. Its simplex test is the existence of a common vertex witness within radius $a$. We take connected finite simple graphs with positive edge lengths, and persistence over a field. The original §2 circuit-counting result for this same catalog entry is in the companion folder. [Source, Problems 1.1–1.4](https://arxiv.org/abs/2303.11464) · [Landmark selection background](https://arxiv.org/abs/2009.13071) · [Circuit counting](../parity-collisions/)
+This note treats §1 of *Seven open problems in applied combinatorics*. Distances are shortest-path distances **on the finite vertex set**, and the Dowker complex uses Definition 1.4. Its simplex test is the existence of a common vertex witness within radius $a$. We take connected finite simple graphs with positive edge lengths, and persistence over a field. The original §2 circuit-counting result for this same catalog entry is in the companion folder. [Source, Problems 1.1–1.4](https://arxiv.org/abs/2303.11464) · [Landmark selection background](https://arxiv.org/abs/2009.13071) · [Circuit counting](https://github.com/NOELOO6/unsolved-science-solutions/tree/main/solutions/ARXP-30015/parity-collisions)
 
 ## Exact bounds on the number of landmarks
 
