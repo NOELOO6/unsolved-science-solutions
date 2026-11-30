@@ -79,6 +79,8 @@ def verify_small():
             good = allowed(points, n, n)
             assert good == [h for h in range(n, 2*n) if direct(points, h)]
             assert good[0] < 2*n-2
+            if n >= 5:
+                assert set(good).intersection(2*n-k for k in (3, 4, 5))
         print(f"field order {q}, all {len(arrays)} distinct small arrays passed")
     # General rectangles can have vertical pairs and repeated rows.
     count = 0
