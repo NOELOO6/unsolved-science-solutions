@@ -74,7 +74,7 @@ theorem path_gap (p : ℕ → ℝ) (base : (4:ℝ) * 3^2 < 9*p 3)
     change 4*((k:ℝ)+1+3)^2 < 9*p (k+3+1)
     linarith
 
-/-- The order-fifteen graph of Mandal–Mehatari, in their four-block order. -/
+/-- The order-fifteen graph from Mandal’s Corollary 3.7, in its four-block order. -/
 def part (i : Nat) : Nat := if i<1 then 0 else if i<6 then 1 else if i<11 then 2 else 3
 
 def originalEdge (i j : Nat) : Bool :=
