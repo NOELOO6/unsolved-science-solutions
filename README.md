@@ -4,6 +4,7 @@ Proofs for numbered questions from [Unsolved Science](https://unsolvedscience.or
 
 | Source problem | Result | Official submission |
 | --- | --- | --- |
+| [ARXC-30101 · One-dimensional randomized quadrature](solutions/ARXC-30101/randomized-quadrature/) | Exact expected-budget grid-size optimization and sharp randomized versus worst-realization bounds for Chebyshev residual quadrature. | [PR #1334](https://github.com/Okidoki9903/unsolved-science/pull/1334) |
 | [ARXC-30092 · The real hotel lamp](solutions/ARXC-30092/real-hotel/) | Every exact lamp probability is compatible with all countable draws. One draw per shrinking cell selects a rate-one Poisson point process. | [PR #1276](https://github.com/Okidoki9903/unsolved-science/pull/1276) |
 | [ARXM-30187 · Limits of rearranged series](solutions/ARXM-30187/block-rearrangements/) | Reduces the general problem to vanishing block mass on at least one sign and determines all unrestricted limits for the square-block example. | [PR #1209](https://github.com/Okidoki9903/unsolved-science/pull/1209) |
 | [ARXC-30068 · Transcendental breakpoints](solutions/ARXC-30068/algebraic-obstruction/) | Proof of the §3.1 exact-output conjecture for a rational rectangle. Lean checks the derivative and the conditional subfield argument. | [PR #1141](https://github.com/Okidoki9903/unsolved-science/pull/1141) |
