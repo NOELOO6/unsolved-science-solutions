@@ -31,4 +31,13 @@ theorem polynomial_flux (s : ℝ) :
     (1-s)^2 * ((1+(1-s)^2)*160*(1-s)*(1-3*s)) =
     (1+(1-s)^2) * (16*((-4*(1-s)^3)*(6*s-1)+6*(1-s)^4)) := by ring
 
+/-- In the planar elliptic example div(A grad y) cancels identically.
+The second displayed residual expands div(A grad (xy+phi(x))). -/
+theorem elliptic_plane (x y phix phixx b bx : ℝ) (h : phixx = -2*b) :
+    bx-bx=0 ∧ (phixx + bx*x + b) + (b-bx*x)=0 := by
+  constructor
+  · ring
+  · rw [h]
+    ring
+
 end HeatSnapshots
