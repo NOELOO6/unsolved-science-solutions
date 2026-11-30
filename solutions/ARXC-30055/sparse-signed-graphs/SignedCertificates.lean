@@ -1,4 +1,5 @@
 import Mathlib.Data.List.Basic
+import Mathlib.Data.Real.Basic
 import Mathlib.Tactic.Linarith
 import Mathlib.Tactic.Ring
 
@@ -35,6 +36,43 @@ theorem four_triangle_separation :
       [13,144,1472,15536,82368,682384,5646592,56346096,198963648] ∧
     minors 9 (shifted #[1,1,-1,-1] (-1)) 1 =
       [13,144,972,9036,10368,-91116,-2121408,-25300404,-269036352] := by decide
+
+/-- Central triangle 012, with one additional triangle attached at each vertex. -/
+def flowerEdge (signs : Array Int) (i j : Nat) : Int :=
+  let a := min i j
+  let b := max i j
+  if a == b then 0 else if b < 3 then 1 else
+    let hub := (b-3)/2
+    if a == hub then (if (b-3)%2 == 0 then 1 else signs[hub]!)
+    else if a == b-1 && (b-3)%2 == 1 then 1 else 0
+
+def flowerMinors (signs : Array Int) (direction : Int) : List Int :=
+  minors 9 (tabulate 9 fun i j => if i == j then 8 else direction*3*flowerEdge signs i j) 1
+
+/-- Up to permuting the three petals, a nonnegative test at 8/3 singles out one signing. -/
+set_option maxRecDepth 10000 in
+set_option maxHeartbeats 6000000 in
+theorem flower_separation :
+  (flowerMinors #[-1,-1,-1] 1).all (fun t => 0 < t) = true ∧
+  (flowerMinors #[-1,-1,-1] (-1)).all (fun t => 0 < t) = true ∧
+  (flowerMinors #[1,-1,-1] (-1)).any (fun t => t < 0) = true ∧
+  (flowerMinors #[1,1,-1] (-1)).any (fun t => t < 0) = true ∧
+  (flowerMinors #[1,1,1] (-1)).any (fun t => t < 0) = true := by decide
+
+/-- Exponential growth beats the quadratic bound for the path-polynomial gap. -/
+theorem path_gap (p : ℕ → ℝ) (base : (4:ℝ) * 3^2 < 9*p 3)
+    (growth : ∀ n : ℕ, 3 ≤ n → 2*p n ≤ p (n+1)) :
+    ∀ k : ℕ, 4*((k:ℝ)+3)^2 < 9*p (k+3) := by
+  intro k
+  induction k with
+  | zero => simpa using base
+  | succ k ih =>
+    have hp := growth (k+3) (by omega)
+    have hk : (0:ℝ) ≤ k := Nat.cast_nonneg k
+    push_cast
+    have step : 4*((k:ℝ)+1+3)^2 < 8*((k:ℝ)+3)^2 := by nlinarith [sq_nonneg (k:ℝ)]
+    change 4*((k:ℝ)+1+3)^2 < 9*p (k+3+1)
+    linarith
 
 /-- The order-fifteen graph of Mandal–Mehatari, in their four-block order. -/
 def part (i : Nat) : Nat := if i<1 then 0 else if i<6 then 1 else if i<11 then 2 else 3
