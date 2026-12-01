@@ -19,6 +19,7 @@ Full resolutions of open problems with self-contained scientific papers and repr
 
 | Source problem | Result | Official submission |
 | --- | --- | --- |
+| [ARXM-30144 · Unbounded Gilbert–Steiner branching degree in three dimensions](solutions/ARXM-30144/three-dimensional-branching/) | Calibrated optimal stars of arbitrary degree $N + 2$ in $\mathbb{R}^3$ ($\Omega((1-p)^{-1/2})$ growth), completing the $d = 2$ vs. $d \ge 3$ classification. | [PR #3718](https://github.com/Okidoki9903/unsolved-science/pull/3718) |
 | [FORM-21605 · Ordinary and logarithmic strong limit points coincide](solutions/FORM-21605/ratio-atoms/) | A sparse-prime power criterion and moving-window transfer for every fixed positive shift. | [PR #3427](https://github.com/Okidoki9903/unsolved-science/pull/3427) |
 | [FORM-21193 · Corrected raw moments of Pillai’s gcd sum](solutions/FORM-21193/pillai-moments/) | The dyadic obstruction, corrected integer polynomial and reciprocal critical-window law. | [PR #3426](https://github.com/Okidoki9903/unsolved-science/pull/3426) |
 | [FORM-20332 · Sharp thresholds for Picard convergence](solutions/FORM-20332/picard-rate-boundary/) | Exact dependence on the prescribed step caps, Lipschitz bound and fixed-point metric. | [PR #3423](https://github.com/Okidoki9903/unsolved-science/pull/3423) |
