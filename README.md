@@ -4,6 +4,7 @@ Proofs for numbered questions from [Unsolved Science](https://unsolvedscience.or
 
 | Source problem | Result | Official submission |
 | --- | --- | --- |
+| [ARXP-30069 · Stationary laws for the planar FA-1f model](solutions/ARXP-30069/planar-stationary-laws/) | Classifies all stationary laws without spatial invariance and proves linear finite-seed vacancy-count growth in one dimension. | [PR #3066](https://github.com/Okidoki9903/unsolved-science/pull/3066) |
 | [ARXM-30094 · Zero-level tiling without uniform density](solutions/ARXM-30094/zero-level-nonuniform-density/) | Constructs a single Schwartz tile for patterns with densities 1 and 3, including an example with no symmetric density. | [PR #3057](https://github.com/Okidoki9903/unsolved-science/pull/3057) |
 | [ARXM-30090 · Two-level SPS congruence orders](solutions/ARXM-30090/two-level-congruences/) | Classifies two-level orders, refutes a proposed decomposition with a 13-element lattice, and gives a patch obstruction in arbitrary depth. | [PR #3056](https://github.com/Okidoki9903/unsolved-science/pull/3056) |
 | [ARXM-30025 · Typical scale and sparse survivors for divisor barriers](solutions/ARXM-30025/divisor-barrier-scale/) | Determines the typical backward excess and every maximizing distance, and reduces the all-integer question to an explicit sparse set. | [PR #3047](https://github.com/Okidoki9903/unsolved-science/pull/3047) |
