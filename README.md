@@ -4,6 +4,7 @@ Proofs for numbered questions from [Unsolved Science](https://unsolvedscience.or
 
 | Source problem | Result | Official submission |
 | --- | --- | --- |
+| [FORM-20629 · Directional subgradient escape and Hessian limits](solutions/FORM-20629/directional-subgradients/) | Norm lower limits are empty on every nonzero ray of one convex Hilbert example. The perturbation and Hessian questions have explicit answers. | [PR #3365](https://github.com/Okidoki9903/unsolved-science/pull/3365) |
 | [FORM-21862 · Walling’s middle sum across all quadratic orders](solutions/FORM-21862/conductor-middle-sum/) | All prime and content cases, the dyadic admission rule, multiplicities and the fixed-discriminant characteristic polynomial. | [PR #3360](https://github.com/Okidoki9903/unsolved-science/pull/3360) |
 | [FORM-20822 · Existence and sharp order of optimal measurable stratifications](solutions/FORM-20822/measurable-strata/) | All finite power losses attain an unrestricted minimum. A rational nonconvex partition beats the optimal convex bisection. | [PR #3357](https://github.com/Okidoki9903/unsolved-science/pull/3357) |
 | [FORM-21871 · Recurrence and return probabilities for layered walks](solutions/FORM-21871/layered-walk/) | Exact recurrence for arbitrary layers, even-time return constants, and a characterization of the vertical parity bound. | [PR #3349](https://github.com/Okidoki9903/unsolved-science/pull/3349) |
