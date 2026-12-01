@@ -19,7 +19,7 @@ theorem real_factors {a n t k i : ℝ} (left : n+a ≤ t) (right : t < 0)
     (hk : 0 ≤ k) (hi : k+i ≤ n) : a+t+i ≤ 0 ∧ a-t+k+i ≤ 0 := by
   constructor <;> linarith
 
-def oddFactor (a k : ℝ) : ℝ := (2*k+1)*((a+k)^2+k*(3*k+2)/5)
+noncomputable def oddFactor (a k : ℝ) : ℝ := (2*k+1)*((a+k)^2+k*(3*k+2)/5)
 
 theorem leading_step (a k : ℝ) :
     (2*k-1)*oddFactor a k =

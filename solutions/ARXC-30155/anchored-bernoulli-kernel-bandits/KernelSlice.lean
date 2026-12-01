@@ -29,7 +29,7 @@ theorem example_challenger (j : ℝ) :
 theorem tangent_budget (v : ℝ) (hv : (1:ℝ)/2 < v) :
     (1:ℝ)/2 < ((1:ℝ)/2)^2+v^2 := by nlinarith [sq_nonneg (v-1/2)]
 
-def likelihood {I : Type*} (p : I → ℝ) : List I → ℝ
+noncomputable def likelihood {I : Type*} (p : I → ℝ) : List I → ℝ
   | [] => 1
   | i :: rest => p i * likelihood p rest
 
