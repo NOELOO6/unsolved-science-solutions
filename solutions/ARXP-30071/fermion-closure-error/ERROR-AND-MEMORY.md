@@ -1,0 +1,22 @@
+# A controlled hop with exact time-resolved error
+
+Use the notation of the classification theorem. Here $1\le k<\min(N,m-N)$ and $\|H\|=\|O\|=1$. The derivative observable $i[H,O]$ has distance exactly one from $A_{k,\mathrm{sa}}$. For the lower bound use its invisible determinant entry of modulus one. For the upper bound use $B=0$ and $\|X(R-R^*)\|\le1$: $R$ is a partial isometry with orthogonal initial and final spaces, while $X$ is a hop of norm one.
+
+There is also a closed formula at every time. Put $W=(P\cup Q)^c$, $w=m-2k$, $r=N-k$, so $1\le r\le w-1$. The initial and final spaces of $R$ identify with two copies of $\Lambda^r\mathbb C^W$ by wedging first with the ordered determinant on $Q$ or $P$. These identifications make $R$ the identity between the copies, up to a common harmless phase. They reduce $H$, which acts as zero on the initial space and as the hop $X_W$ on the final space; the orthogonal complement is invariant. Thus the sole off-diagonal block of $O(t)=e^{itH}Oe^{-itH}$ and its adjoint are $e^{itX_W}$ and $e^{-itX_W}$ in these coordinates.
+
+Every $k$-body observable has initial-to-final compression equal to a scalar multiple of the identity. Indeed each contributing monomial must remove all $k$ indices of $Q$ and insert all $k$ indices of $P$, exhausting its order and leaving the spectator determinant unchanged. Conversely $cR+\bar cR^*$ realizes any such compression and vanishes on the remaining subspaces. Compression bounds the full norm below, and this explicit approximation attains the cross-block norm on the entire space. Consequently the distance is the radius of the smallest complex disk containing the spectrum of $e^{itX_W}$.
+
+In single-orbital coordinates $(p+q)/\sqrt2,(p-q)/\sqrt2$, and the $w-2$ untouched modes, the one-particle energies are $1,-1,0,\ldots,0$. Exterior energies are the sums over chosen orbitals. Both signs occur for all allowed $r$. Zero occurs by selecting both distinguished orbitals if $r\ge2$, or selecting neither if $r\le w-2$. Its only absence is $w=2,r=1$. The conjugate symmetry of the phases permits a real center by averaging a center with its conjugate. For just $e^{\pm it}$ the center is $\cos t$. If $1$ is also present and $\cos t\ge0$, that same center covers $1$ since $(1-\cos t)^2\le\sin^2t$. If $\cos t<0$, every real center $x\le0$ has distance at least one from $1$, and every $x\ge0$ has squared distance $1-2x\cos t+x^2\ge1$ from $e^{it}$. Center zero attains one. The sharp worst-case error therefore is
+$$d(O(t))=\begin{cases}
+|\sin t| & (m,N)=(2k+2,k+1)\ \text{or}\ \cos t\ge0,\\
+1 & \text{otherwise.}
+\end{cases}$$
+In the smallest sector the error returns to zero at $t=\pi$; with one more spectator mode it can stay at one throughout half a period. The witness states realizing the information loss may depend on the observable and the horizon.
+
+## Smallest linear augmentation for exact visible dynamics
+
+Let $T(O)=i[H,O]$ on the real space of Hermitian matrices and define
+$$V_* = \sum_{j=0}^{D^2-1}T^j A_{k,\mathrm{sa}}.$$
+A basis of $V_*$ gives a closed linear system for the expectations; invariance follows from Cayley–Hamilton. Suppose instead one measures a real space $B$ of Hermitian operators containing $I$, then allows arbitrary postprocessing at every time. All visible trajectories are determined precisely when $B\supseteq V_*$. Necessity follows by the indistinguishable-state argument in the main theorem applied to $e^{tT}O$ for each time in an interval starting at zero. Differentiating within the closed space $B$ gives every $T^jO$. Sufficiency follows from invariance. Including $I$ fixes the affine convention; one may omit its already known expectation from the measurement count.
+
+For explicit counting, complexify the spaces, and let $P_\Delta$ retain only matrix entries of energy gap $E_a-E_b=\Delta$ in an energy eigenbasis (energy multiplicities allowed). Each $P_\Delta$ is a polynomial in the Liouvillian by interpolation on its distinct eigenvalues. The complexification of $V_*$ is the direct sum of $P_\Delta A_k$. Hence its real dimension is $\sum_\Delta \dim_{\mathbb C}P_\Delta A_k$. With simple energies and nonrepeated nonzero gaps, if the visible matrices have some nonzero entry at each ordered off-diagonal pair, this reduces to $D(D-1)+\dim_{\mathbb C}P_0A_k$. This counts initial linear expectation coordinates and allows their later use by any nonlinear algorithm.
