@@ -4,6 +4,7 @@ Proofs for numbered questions from [Unsolved Science](https://unsolvedscience.or
 
 | Source problem | Result | Official submission |
 | --- | --- | --- |
+| [FORM-20328 · Equienergetic trees on arbitrary hosts](solutions/FORM-20328/equienergetic-limbs/) | Subcubic pairs at every order from 107, many distinct spectra in typical trees, and an exact decision algorithm. | [PR #3319](https://github.com/Okidoki9903/unsolved-science/pull/3319) |
 | [FORM-21039 · Characteristic heights of Bohemian matrices](solutions/FORM-21039/height-spectrum/) | Order-four spectrum, sharp low-height cutoff and proof of the Fibonacci peak conjecture with its oscillation law. | [PR #3309](https://github.com/Okidoki9903/unsolved-science/pull/3309) |
 | [FORM-21232 · Sharp defective-coloring sums](solutions/FORM-21232/defective-coloring-offset/) | A bounded graph determines the exact tail for each defect. The star attains the sharp bound at every order for sufficiently large odd girth. | [PR #3308](https://github.com/Okidoki9903/unsolved-science/pull/3308) |
 | [ARXM-30156 · Maximum concurrence in a circumscribed polygon](solutions/ARXM-30156/concurrent-polygon-lines/) | The sharp maximum is n for even n and n−2 for odd n. Pairing the ordered contacts identifies every maximizing point. | [PR #3298](https://github.com/Okidoki9903/unsolved-science/pull/3298) |
