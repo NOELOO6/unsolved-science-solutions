@@ -4,6 +4,7 @@ Proofs for numbered questions from [Unsolved Science](https://unsolvedscience.or
 
 | Source problem | Result | Official submission |
 | --- | --- | --- |
+| [ARXP-30018 · Poisson Euclidean Hessian spectra](solutions/ARXP-30018/poisson-spectral-tails/) | Sharp signed support, logarithmic spectral-tail constants and finite-volume extremes for tensor interactions. | [PR #3225](https://github.com/Okidoki9903/unsolved-science/pull/3225) |
 | [ARXP-30043 · Heisenberg spin densities](solutions/ARXP-30043/heisenberg-density-fibers/) | Full field ambiguity classification on signable graphs and exact exchange energies for every dimer density. | [PR #3220](https://github.com/Okidoki9903/unsolved-science/pull/3220) |
 | [ARXC-30124 · Homogeneous ellipsoid cuts](solutions/ARXC-30124/homogeneous-ellipsoid-cuts/) | Single-log spherical query bound up to the equator and a Hermitian projective-space reduction. | [PR #3216](https://github.com/Okidoki9903/unsolved-science/pull/3216) |
 | [ARXM-30033 · Gibbs sweeps and the functional CLT](solutions/ARXM-30033/gibbs-variance-and-functional-clt/) | Sharp covariance budget for genuine Gibbs sweeps and necessary and sufficient Poisson endpoint tests. | [PR #3205](https://github.com/Okidoki9903/unsolved-science/pull/3205) |
