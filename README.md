@@ -1,6 +1,6 @@
 # Verified Problem Solutions
 
-Proofs, counterexamples, and formal reductions for **143 open problems** across mathematics, theoretical computer science, and physics. Each entry links to a self-contained write-up, reproducible verification artifacts (Lean 4 formalizations and/or exact-arithmetic scripts), and the archived submission record.
+Proofs, counterexamples, and formal reductions for **144 open problems** across mathematics, theoretical computer science, and physics. Each entry links to a self-contained write-up, reproducible verification artifacts (Lean 4 formalizations and/or exact-arithmetic scripts), and the archived submission record.
 
 ## Selected Highlights
 
@@ -19,6 +19,7 @@ Full resolutions of open problems with self-contained scientific papers and repr
 
 | Source problem | Result | Official submission |
 | --- | --- | --- |
+| [FORM-20622 · Strict fixed points of multivalued quasi-contractions in JS-metric spaces](solutions/FORM-20622/js-strict-fixed-points/) | Resolves Pourrazi et al. Problems 3 and 4 via exact sharp constraints (finite distance + uniform vanishing-pair shift continuity $(a_4^u)$), with non-metric model and necessity counterexamples. | [PR #3745](https://github.com/Okidoki9903/unsolved-science/pull/3745) |
 | [ARXC-30149 · Universal 3-cohort absorption and exact $N = 7$ capture optimality](solutions/ARXC-30149/general-capture/) | Proves exact full-genie value $z_3$ for all $(3, n_1, \dots, n_m)$ ($N \ge 3$), exact $V_{\mathrm{real}}(2,5)=2$, and global $N=7$ optimality ($z_7$), reducing Neely’s conjecture to $N \ge 8$. | [PR #3743](https://github.com/Okidoki9903/unsolved-science/pull/3743) |
 | [FORM-21822 · Chatterjea contractions in $M$-metric spaces](solutions/FORM-21822/m-metric-chatterjea/) | Affirmative resolution of Asadi–Karapınar–Salimi Theorem 3.3 across the entire sharp range $k \in [0, 1/2)$ (even under weak completeness), with sharpness at $k = 1/2$ and separation at $k = 4/9$. | [PR #3739](https://github.com/Okidoki9903/unsolved-science/pull/3739) |
 | [FORM-20492 · Contractions on complete $F$-symmetric spaces](solutions/FORM-20492/f-symmetric-contractions/) | Affirmative resolution of Berinde–Choban Problem 2 (and nonlinear Matkowski contractions on $F$+$H$-distance spaces), with strict separation from local $b$-metric spaces. | [PR #3724](https://github.com/Okidoki9903/unsolved-science/pull/3724) |
