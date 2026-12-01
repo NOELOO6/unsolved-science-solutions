@@ -4,6 +4,7 @@ Proofs for numbered questions from [Unsolved Science](https://unsolvedscience.or
 
 | Source problem | Result | Official submission |
 | --- | --- | --- |
+| [FORM-21616 · Sharp failure of the Smarandache–Russo prime-root conjecture](solutions/FORM-21616/prime-root-gap/) | Every fixed prime pair eventually violates the bound. For orders at least 111 the unique largest gap is 3 to 5, with a certified cutoff at 25,920. | [PR #3321](https://github.com/Okidoki9903/unsolved-science/pull/3321) |
 | [FORM-21036 · Metric dimension under landmark failures](solutions/FORM-21036/landmark-erasure/) | Optimal tree allocations, exact grid compression, cube bounds and a sharp confidence cutoff. | [PR #3320](https://github.com/Okidoki9903/unsolved-science/pull/3320) |
 | [FORM-20328 · Equienergetic trees on arbitrary hosts](solutions/FORM-20328/equienergetic-limbs/) | Subcubic pairs at every order from 107, many distinct spectra in typical trees, and an exact decision algorithm. | [PR #3319](https://github.com/Okidoki9903/unsolved-science/pull/3319) |
 | [FORM-21039 · Characteristic heights of Bohemian matrices](solutions/FORM-21039/height-spectrum/) | Order-four spectrum, sharp low-height cutoff and proof of the Fibonacci peak conjecture with its oscillation law. | [PR #3309](https://github.com/Okidoki9903/unsolved-science/pull/3309) |
