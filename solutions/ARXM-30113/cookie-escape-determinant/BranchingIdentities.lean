@@ -8,7 +8,9 @@ namespace CookieReturn
 
 theorem iterate_step (t : ℝ) (ht : 0 < t) :
     1/(2-(1-1/t))=1-1/(t+1) := by
-  field_simp <;> ring
+  have hp : 0 < 1/t := one_div_pos.mpr ht
+  apply (div_eq_iff (show 2-(1-1/t) ≠ 0 by linarith)).2
+  field_simp [ne_of_gt ht, show t+1 ≠ 0 by linarith] <;> ring
 
 theorem summed_geometric_coordinate (t : ℝ) (ht : 0 < t) :
     (1-1/t)/(1-(1-1/t))=t-1 := by
