@@ -4,6 +4,7 @@ Proofs for numbered questions from [Unsolved Science](https://unsolvedscience.or
 
 | Source problem | Result | Official submission |
 | --- | --- | --- |
+| [ARXM-30156 · Maximum concurrence in a circumscribed polygon](solutions/ARXM-30156/concurrent-polygon-lines/) | The sharp maximum is n for even n and n−2 for odd n. Pairing the ordered contacts identifies every maximizing point. | [PR #3298](https://github.com/Okidoki9903/unsolved-science/pull/3298) |
 | [ARXC-30140 · Minimum coordinate support for code intersections](solutions/ARXC-30140/minimum-permutation-support/) | Exact optimal support and swap costs over any field. Increasing the intersection by one is NP-complete for binary lines. | [PR #3294](https://github.com/Okidoki9903/unsolved-science/pull/3294) |
 | [ARXC-30009 · Budgeted active sensing](solutions/ARXC-30009/budgeted-sensing-identifiability/) | Exact adaptive identifiability horizons and minimax risk for noisy parity sensors. A frozen learned policy attains 0.355% full-state error within nine reads. | [PR #3245](https://github.com/Okidoki9903/unsolved-science/pull/3245) |
 | [ARXM-30191 · Soliton collisions on metric graphs](solutions/ARXM-30191/soliton-collision-channels/) | All edgewise bright traveling pulses, the NP-complete free-port recognition problem, and all invariant amplitude subspaces on Kirchhoff stars. | [PR #3241](https://github.com/Okidoki9903/unsolved-science/pull/3241) |
