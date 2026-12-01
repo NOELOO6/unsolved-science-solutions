@@ -1,6 +1,6 @@
 import Mathlib.Data.Finset.Card
 import Mathlib.Data.Finset.Union
-import Mathlib.Tactic
+import Lean.Elab.Tactic.Omega
 
 namespace NearSpanningBook
 
