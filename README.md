@@ -4,6 +4,7 @@ Proofs for numbered questions from [Unsolved Science](https://unsolvedscience.or
 
 | Source problem | Result | Official submission |
 | --- | --- | --- |
+| [FORM-20112 · Order and metric realizations of Bessaga operators](solutions/FORM-20112/ordered-picard-realizations/) | Classifies closed linear orders, bounded contracting metrics and prescribed cuts in Rus’s Problem 7. | [PR #3392](https://github.com/Okidoki9903/unsolved-science/pull/3392) |
 | [FORM-20881 · Dense and escaping mixed triangle branches](solutions/FORM-20881/mixed-triangle-dynamics/) | All two-corner branches escape fully. Three corners generate a dense semigroup, and mixed words exhibit all three orbit behaviors. | [PR #3383](https://github.com/Okidoki9903/unsolved-science/pull/3383) |
 | [FORM-20878 · Exact returns in mixed tetrahedron subdivisions](solutions/FORM-20878/mixed-face-returns/) | A six-step identity settles the mixed-word conjecture at every ratio. Exact Sturm counts classify all 28 alternating pairs. | [PR #3381](https://github.com/Okidoki9903/unsolved-science/pull/3381) |
 | [FORM-21821 · Sharp matrix modulus determinant inequality](solutions/FORM-21821/positive-modulus-powers/) | Complete two-exponent classification, a positive-definite rational counterexample in the minimal dimension, and new parameters for the related eigenvalue inequality. | [PR #3377](https://github.com/Okidoki9903/unsolved-science/pull/3377) |
