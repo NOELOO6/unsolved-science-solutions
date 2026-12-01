@@ -4,6 +4,7 @@ Proofs for numbered questions from [Unsolved Science](https://unsolvedscience.or
 
 | Source problem | Result | Official submission |
 | --- | --- | --- |
+| [ARXC-30147 · Continuous bramble recognition](solutions/ARXC-30147/continuous-bramble-recognition/) | Every edge admits nondegenerate interval brambles of every finite order. Gives the recognition algorithm and sharp finite-scale formula. | [PR #3111](https://github.com/Okidoki9903/unsolved-science/pull/3111) |
 | [ARXC-30003 · Greedy extension dimensions](solutions/ARXC-30003/greedy-extension-dimensions/) | Determines the exact dimension spectrum on Eulerian extension trajectories, including the logarithmic extremum along globally shortest reset words. | [PR #3101](https://github.com/Okidoki9903/unsolved-science/pull/3101) |
 | [ARXM-30113 · Cookie-walk nonreturn probabilities](solutions/ARXM-30113/cookie-escape-determinant/) | Finite determinants compute transient escape, stationary mass and ballistic speed for bounded i.i.d. cookie stacks. | [PR #3091](https://github.com/Okidoki9903/unsolved-science/pull/3091) |
 | [ARXC-30075 · Distinct spectral product](solutions/ARXC-30075/distinct-spectrum-product/) | Proves divisibility by the field order for every invertible power exponent, via an integer graph projection and an independent projective moment count. | [PR #3086](https://github.com/Okidoki9903/unsolved-science/pull/3086) |
