@@ -4,6 +4,7 @@ Proofs for numbered questions from [Unsolved Science](https://unsolvedscience.or
 
 | Source problem | Result | Official submission |
 | --- | --- | --- |
+| [FORM-21862 · Walling’s middle sum across all quadratic orders](solutions/FORM-21862/conductor-middle-sum/) | All prime and content cases, the dyadic admission rule, multiplicities and the fixed-discriminant characteristic polynomial. | [PR #3360](https://github.com/Okidoki9903/unsolved-science/pull/3360) |
 | [FORM-20822 · Existence and sharp order of optimal measurable stratifications](solutions/FORM-20822/measurable-strata/) | All finite power losses attain an unrestricted minimum. A rational nonconvex partition beats the optimal convex bisection. | [PR #3357](https://github.com/Okidoki9903/unsolved-science/pull/3357) |
 | [FORM-21871 · Recurrence and return probabilities for layered walks](solutions/FORM-21871/layered-walk/) | Exact recurrence for arbitrary layers, even-time return constants, and a characterization of the vertical parity bound. | [PR #3349](https://github.com/Okidoki9903/unsolved-science/pull/3349) |
 | [FORM-21183 · Which repunits contain a Poulet number?](solutions/FORM-21183/repunit-indices/) | All positive lengths except 1, 2, 3, 4 and 6, with a sharp width criterion for prescribed congruences. | [PR #3343](https://github.com/Okidoki9903/unsolved-science/pull/3343) |
