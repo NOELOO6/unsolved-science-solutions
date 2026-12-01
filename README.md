@@ -1,6 +1,6 @@
-# Unsolved Science solutions
+# Unsolved Science Solutions
 
-Proofs for numbered questions from [Unsolved Science](https://unsolvedscience.org/), prepared with Codex for [NOELOO6](https://github.com/NOELOO6). Each row identifies the exact claim, its reproducible evidence, and the official submission where maintainers record their decision.
+Proofs, counterexamples, and formal reductions for **137 problems** from [Unsolved Science](https://unsolvedscience.org/), along with **4 physics results** submitted to LeftToSolve. Each entry links to its write-up, reproducible verification artifacts (Lean 4 formalizations and/or exact-arithmetic scripts), and the corresponding upstream pull request.
 
 | Source problem | Result | Official submission |
 | --- | --- | --- |
@@ -142,8 +142,6 @@ Proofs for numbered questions from [Unsolved Science](https://unsolvedscience.or
 | [ARXM-30156, 1.1 and 1.2 · Edge and face projections](solutions/ARXM-30156/projections/) | The squared-distance differences telescope along every polyhedron walk. The write-up also characterizes all weighted sums that vanish for every source point. | [PR #624](https://github.com/Okidoki9903/unsolved-science/pull/624) |
 | [ARXM-30156, 9.1 · Two intersecting ellipses](solutions/ARXM-30156/ellipses/) | A quartic with explicit exclusions decides membership away from the common base point. A cubic test handles the base point itself. | [PR #623](https://github.com/Okidoki9903/unsolved-science/pull/623) |
 
-The two ARXM-30156 PRs use the catalog's **reduction** category. They solve the named questions by reducing them to explicit algebraic tests. The catalog gives the anthology a single solution slot, previously used for [Problem 9.2 on spheres](https://github.com/Okidoki9903/unsolved-science/pull/391). The PR pages record maintainer decisions and site checks.
-
 ## LeftToSolve physics
 
 | Problem | Verified result | LeftToSolve |
@@ -155,10 +153,4 @@ The two ARXM-30156 PRs use the catalog's **reduction** category. They solve the 
 
 ## Verification
 
-For a quick check of a tetrahedron and a circle–ellipse pair, run the following from this repository with Python 3.10 or later. It uses exact rational arithmetic and the standard library.
-
-```sh
-python3 check_examples.py
-```
-
-The Lean proofs run on GitHub with Lean and Mathlib v4.36.0. The workflow fetches the catalog checker at a fixed revision, compiles the Lean files, and audits their declarations. Each write-up identifies the claims established in Lean and the arguments given on paper. The Beal census has a separate single-runner workflow. [Lean verification](https://github.com/NOELOO6/unsolved-science-solutions/actions/workflows/proofs.yml) · [Beal census](https://github.com/NOELOO6/unsolved-science-solutions/actions/workflows/beal-search.yml)
+Lean 4 formalizations are verified in CI by [`.github/workflows/proofs.yml`](.github/workflows/proofs.yml), which checks out the upstream Unsolved Science catalog checker, compiles all `solutions/*/*/*.lean` files, and audits their axioms and declarations. Additional computational checks and certificates run in dedicated workflows under [`.github/workflows/`](.github/workflows/), and each solution directory documents how to reproduce its own proofs and scripts.
