@@ -48,7 +48,7 @@ def allFour (n : ℕ) : Bool :=
   switchAt x leftC rightC (x*(x^2-3)) 1 &&
   switchAt x leftW rightW (x^3*(x^2-4)) (x^4-3*x^2+1)
 
-/-- All cross-products have degree at most 35. Forty integer evaluations
+/- All cross-products have degree at most 35. Forty integer evaluations
     certify each polynomial identity by interpolation. -/
 set_option maxRecDepth 8192 in
 set_option maxHeartbeats 2000000 in
