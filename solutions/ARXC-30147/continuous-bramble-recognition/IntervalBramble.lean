@@ -1,6 +1,8 @@
 import Mathlib.Data.Real.Basic
 import Mathlib.Data.Fintype.Card
-import Mathlib.Tactic
+import Mathlib.Tactic.FieldSimp
+import Mathlib.Tactic.Linarith
+import Mathlib.Tactic.Positivity
 
 namespace IntervalBramble
 
