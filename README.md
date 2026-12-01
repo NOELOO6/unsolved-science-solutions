@@ -4,6 +4,7 @@ Proofs for numbered questions from [Unsolved Science](https://unsolvedscience.or
 
 | Source problem | Result | Official submission |
 | --- | --- | --- |
+| [FORM-21238 · Exact sum-label capacities of disjoint odd cycles](solutions/FORM-21238/odd-cycle-sum-labels/) | Sharp formulas for mixtures of triangles and pentagons and a finite packing characterization for every odd cycle length. | [PR #3372](https://github.com/Okidoki9903/unsolved-science/pull/3372) |
 | [FORM-20330 · Sharp squared tours and matchings in a disk](solutions/FORM-20330/disk-tours-matchings/) | A rational triangle refutes the proposed tour bound. The sharp convex-position constants are 9 for tours and 4 for even matchings. | [PR #3368](https://github.com/Okidoki9903/unsolved-science/pull/3368) |
 | [FORM-20629 · Directional subgradient escape and Hessian limits](solutions/FORM-20629/directional-subgradients/) | Norm lower limits are empty on every nonzero ray of one convex Hilbert example. The perturbation and Hessian questions have explicit answers. | [PR #3365](https://github.com/Okidoki9903/unsolved-science/pull/3365) |
 | [FORM-21862 · Walling’s middle sum across all quadratic orders](solutions/FORM-21862/conductor-middle-sum/) | All prime and content cases, the dyadic admission rule, multiplicities and the fixed-discriminant characteristic polynomial. | [PR #3360](https://github.com/Okidoki9903/unsolved-science/pull/3360) |
