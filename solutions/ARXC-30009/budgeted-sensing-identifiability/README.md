@@ -26,4 +26,4 @@ For $n$ specimens the equal-prior minimum sign error is exactly the binomial upp
 
 Run `python3 benchmark.py` and `python3 check.py` in this directory (Python standard library). The learner receives a four-read acquisition interface, three designated noisy reference settings, and anonymous sensor indices. It fits its lookup from unlabelled training specimens. Held-out scoring begins only after the resulting encoder and policy have been frozen. [Design, guarantees and baselines](BENCHMARK.md)
 
-The Lean file proves the majority-error identities used for the transfer guarantee. The Python checker enumerates short adaptive-experiment observables and compares likelihood-based Bayes errors with the binomial optimum.
+The Lean files prove Walsh recovery at every finite horizon, the equality of adaptive leaf probabilities to fixed-word cylinder probabilities, and the majority-error identities used for the transfer guarantee. The Python checker enumerates short adaptive-experiment observables and compares likelihood-based Bayes errors with the binomial optimum.
