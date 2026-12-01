@@ -4,6 +4,7 @@ Proofs for numbered questions from [Unsolved Science](https://unsolvedscience.or
 
 | Source problem | Result | Official submission |
 | --- | --- | --- |
+| [ARXM-30189 · Canonical patch frequencies](solutions/ARXM-30189/canonical-square-frequencies/) | Exact punctured-grid gap formula, almost-everywhere oscillation and computable Liouville examples. | [PR #3182](https://github.com/Okidoki9903/unsolved-science/pull/3182) |
 | [ARXM-30147 · Brownian-sheet slices](solutions/ARXM-30147/brownian-sheet-slice-multiplicity/) | Dimension-dependent finiteness of zeros and double pairs, and full-dimensional exceptional slice sets. | [PR #3181](https://github.com/Okidoki9903/unsolved-science/pull/3181) |
 | [ARXC-30083 · Acyclic join constraints](solutions/ARXC-30083/acyclic-join-constraints/) | Four-attribute counterexample, exact source-component bounds and NP-completeness. | [PR #3180](https://github.com/Okidoki9903/unsolved-science/pull/3180) |
 | [ARXM-30167 · Krylov approximation with variable absorption](solutions/ARXM-30167/fixed-kernel-krylov-test/) | A fixed-kernel criterion gives two-sided error bounds for every smooth datum and every uniformly absorbing coefficient; solvable sources are comeagre and failures are dense. | [PR #3166](https://github.com/Okidoki9903/unsolved-science/pull/3166) |
