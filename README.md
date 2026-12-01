@@ -4,6 +4,7 @@ Proofs for numbered questions from [Unsolved Science](https://unsolvedscience.or
 
 | Source problem | Result | Official submission |
 | --- | --- | --- |
+| [FORM-21193 · Corrected raw moments of Pillai’s gcd sum](solutions/FORM-21193/pillai-moments/) | The dyadic obstruction, corrected integer polynomial and reciprocal critical-window law. | [PR #3426](https://github.com/Okidoki9903/unsolved-science/pull/3426) |
 | [FORM-20332 · Sharp thresholds for Picard convergence](solutions/FORM-20332/picard-rate-boundary/) | Exact dependence on the prescribed step caps, Lipschitz bound and fixed-point metric. | [PR #3423](https://github.com/Okidoki9903/unsolved-science/pull/3423) |
 | [FORM-21939 · Exact sporadic bus-blocking analysis](solutions/FORM-21939/fair-bus-blocking/) | Incomparable grant policies, finite dense-time reachability and a two-matching formula for their joint wait. | [PR #3420](https://github.com/Okidoki9903/unsolved-science/pull/3420) |
 | [FORM-20473 · Inverse Mostar fibres at fixed rank](solutions/FORM-20473/mostar-fibres/) | Effective semilinear descriptions, eventual counts and the tetracyclic diameter-two spectrum. | [PR #3418](https://github.com/Okidoki9903/unsolved-science/pull/3418) |
