@@ -4,6 +4,7 @@ Proofs for numbered questions from [Unsolved Science](https://unsolvedscience.or
 
 | Source problem | Result | Official submission |
 | --- | --- | --- |
+| [ARXM-30039 · Stationary regimes and total variation in two-server queues](solutions/ARXM-30039/mixing-queues/) | A mixing shortest-queue input realizes continuum many stationary queue-count laws. A seven-symbol FCFS input has maximal total-variation separation and arbitrarily slow Wasserstein convergence. | [PR #3027](https://github.com/Okidoki9903/unsolved-science/pull/3027) |
 | [ARXC-30137 · Adaptation to unknown moment order in one-bit mean estimation](solutions/ARXC-30137/unknown-moment-adaptation/) | Characterizes the countable sets of subcritical moment orders that one estimator can serve at their known-order rates, even allowing interaction in the lower bound. | [PR #3021](https://github.com/Okidoki9903/unsolved-science/pull/3021) |
 | [ARXP-30061 · Polynomial-time reconstruction of solvable group tables](solutions/ARXP-30061/solvable-recovery/) | Recovers all solvable group isotopes at the sharp random sample order and the maximal solvable quotient of arbitrary finite groups. | [PR #3004](https://github.com/Okidoki9903/unsolved-science/pull/3004) |
 | [ARXM-30028 · Reconstructing lattice polytopes from vertex cones](solutions/ARXM-30028/lattice-cone-realization/) | Complete simplex and triangular-face reconstruction, exact two-face compatibility and minimum index, and all inverse planar cosine counts. | [PR #2991](https://github.com/Okidoki9903/unsolved-science/pull/2991) |
