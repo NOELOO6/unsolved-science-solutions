@@ -12,7 +12,9 @@ def directedCones : Prop :=
   ∀ x y z, R x y → R x z → ∃ t, R y t ∧ R z t
 def terminal (t : α) : Prop := ∀ v, R t v → R v t
 
-variable (refl : ∀ x, R x x) (trans : ∀ {x y z}, R x y → R y z → R x z)
+variable (relRefl : ∀ x, R x x) (relTrans : ∀ {x y z}, R x y → R y z → R x z)
+
+include relRefl relTrans
 
 /-- The existential fixed-point implication holds for all inputs precisely
 when all cones are directed; the contraposition constructs a fixed witness. -/
@@ -26,19 +28,19 @@ theorem upperImpLower :
       intro w
       constructor
       · rintro ⟨a,hwa,ha⟩
-        obtain ⟨b,hab,hyb⟩ := ha a (refl a)
-        exact ⟨b,trans hwa hab,hyb⟩
+        obtain ⟨b,hab,hyb⟩ := ha a (relRefl a)
+        exact ⟨b,relTrans hwa hab,hyb⟩
       · rintro ⟨a,hwa,hya⟩
-        exact ⟨a,hwa,fun b hab => ⟨b,refl b,trans hya hab⟩⟩
-    have hx : X x := ⟨y,hxy,refl y⟩
+        exact ⟨a,hwa,fun b hab => ⟨b,relRefl b,relTrans hya hab⟩⟩
+    have hx : X x := ⟨y,hxy,relRefl y⟩
     obtain ⟨b,hzb,c,hbc,hyc⟩ := (hyp X fixed x).2 hx z hxz
-    exact ⟨c,hyc,trans hzb hbc⟩
+    exact ⟨c,hyc,relTrans hzb hbc⟩
   · intro directed X fixed x
     constructor
     · intro low
-      obtain ⟨y,hxy,hy⟩ := low x (refl x)
+      obtain ⟨y,hxy,hy⟩ := low x (relRefl x)
       obtain ⟨z,hyz,hz⟩ := (fixed y).2 hy
-      exact (fixed x).1 ⟨z,trans hxy hyz,hz⟩
+      exact (fixed x).1 ⟨z,relTrans hxy hyz,hz⟩
     · intro hx y hxy
       obtain ⟨z,hxz,hz⟩ := (fixed x).2 hx
       obtain ⟨t,hzt,hyt⟩ := directed x z y hxz hxy
@@ -53,8 +55,12 @@ theorem dual (X : α → Prop) (x : α) :
     obtain ⟨z,hyz,hz⟩ := h y hxy
     exact hz (full z hyz)
   · intro h y hxy
-    by_contra! hno
-    exact h ⟨y,hxy,fun z hz => by simpa using hno z hz⟩
+    by_contra hno
+    apply h
+    refine ⟨y,hxy,?_⟩
+    intro z hz
+    by_contra hn
+    exact hno ⟨z,hz,hn⟩
 
 /-- Cofinal terminal classes suffice; in a finite preorder they always exist. -/
 theorem upperProfile (cofinal : ∀ x, ∃ t, R x t ∧ terminal R t)
@@ -63,7 +69,7 @@ theorem upperProfile (cofinal : ∀ x, ∃ t, R x t ∧ terminal R t)
   constructor
   · rintro ⟨y,hxy,hy⟩
     obtain ⟨t,hyt,ht⟩ := cofinal y
-    exact ⟨t,trans hxy hyt,ht,fun v htv => hy v (trans hyt htv)⟩
+    exact ⟨t,relTrans hxy hyt,ht,fun v htv => hy v (relTrans hyt htv)⟩
   · rintro ⟨t,hxt,_,ht⟩
     exact ⟨t,hxt,ht⟩
 
@@ -74,22 +80,22 @@ theorem lowerProfile (cofinal : ∀ x, ∃ t, R x t ∧ terminal R t)
   · intro h t ht _; exact h t ht
   · intro h y hxy
     obtain ⟨t,hyt,ht⟩ := cofinal y
-    obtain ⟨v,htv,hv⟩ := h t (trans hxy hyt) ht
-    exact ⟨v,trans hyt htv,hv⟩
+    obtain ⟨v,htv,hv⟩ := h t (relTrans hxy hyt) ht
+    exact ⟨v,relTrans hyt htv,hv⟩
 
 /-- A nonterminal singleton has two equal, empty approximations. -/
 theorem defectSingleton (x y : α) (hxy : R x y) (hyx : ¬R y x) (w : α) :
     ¬upper R (· = x) w ∧ ¬lower R (· = x) w := by
   constructor
   · rintro ⟨a,_,ha⟩
-    have he := ha a (refl a)
+    have he := ha a (relRefl a)
     subst a
     have ey := ha y hxy
-    exact hyx (by rw [ey]; exact refl x)
+    exact hyx (by rw [ey]; exact relRefl x)
   · intro h
-    obtain ⟨a,hwa,hax⟩ := h w (refl w)
+    obtain ⟨a,hwa,hax⟩ := h w (relRefl w)
     have hwx : R w x := by simpa only [hax] using hwa
-    obtain ⟨b,hyb,hbx⟩ := h y (trans hwx hxy)
+    obtain ⟨b,hyb,hbx⟩ := h y (relTrans hwx hxy)
     exact hyx (by simpa only [hbx] using hyb)
 
 end CoverProfiles
