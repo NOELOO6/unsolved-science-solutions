@@ -21,7 +21,10 @@ theorem path_drop (f : ℕ → ℝ) (n : ℕ) :
     (f n-f 0)^2 ≤ (n:ℝ) * ∑ i ∈ Finset.range n, (f (i+1)-f i)^2 := by
   have H := Finset.sum_mul_sq_le_sq_mul_sq (Finset.range n)
     (fun _ => (1:ℝ)) (fun i => f (i+1)-f i)
-  simpa [telescopes] using H
+  have ones : (∑ _i ∈ Finset.range n, (1:ℝ)^2) = (n:ℝ) := by simp
+  simp only [one_mul] at H
+  rw [ones, telescopes f n] at H
+  exact H
 
 /-- A unit-voltage profile on sites reaching the threshold has energy at
     least 1/(4r). We allow different shunt strengths at every site. -/
