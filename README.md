@@ -4,6 +4,7 @@ Proofs for numbered questions from [Unsolved Science](https://unsolvedscience.or
 
 | Source problem | Result | Official submission |
 | --- | --- | --- |
+| [FORM-20881 · Dense and escaping mixed triangle branches](solutions/FORM-20881/mixed-triangle-dynamics/) | All two-corner branches escape fully. Three corners generate a dense semigroup, and mixed words exhibit all three orbit behaviors. | [PR #3383](https://github.com/Okidoki9903/unsolved-science/pull/3383) |
 | [FORM-20878 · Exact returns in mixed tetrahedron subdivisions](solutions/FORM-20878/mixed-face-returns/) | A six-step identity settles the mixed-word conjecture at every ratio. Exact Sturm counts classify all 28 alternating pairs. | [PR #3381](https://github.com/Okidoki9903/unsolved-science/pull/3381) |
 | [FORM-21821 · Sharp matrix modulus determinant inequality](solutions/FORM-21821/positive-modulus-powers/) | Complete two-exponent classification, a positive-definite rational counterexample in the minimal dimension, and new parameters for the related eigenvalue inequality. | [PR #3377](https://github.com/Okidoki9903/unsolved-science/pull/3377) |
 | [FORM-21238 · Exact sum-label capacities of disjoint odd cycles](solutions/FORM-21238/odd-cycle-sum-labels/) | Sharp formulas for mixtures of triangles and pentagons and a finite packing characterization for every odd cycle length. | [PR #3372](https://github.com/Okidoki9903/unsolved-science/pull/3372) |
