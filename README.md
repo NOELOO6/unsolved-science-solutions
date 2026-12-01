@@ -4,6 +4,7 @@ Proofs for numbered questions from [Unsolved Science](https://unsolvedscience.or
 
 | Source problem | Result | Official submission |
 | --- | --- | --- |
+| [ARXM-30051 · Periodic limits of bistochastic quadratic maps](solutions/ARXM-30051/bistochastic-periodic-limits/) | Reduces every interior or boundary orbit to a finite Markov-class computation, with geometric error and sharp interior period. | [PR #3137](https://github.com/Okidoki9903/unsolved-science/pull/3137) |
 | [ARXC-30155 · Bernoulli kernel bandits](solutions/ARXC-30155/anchored-bernoulli-kernel-bandits/) | A kernel-aware logarithmic policy and an exact bounded-versus-logarithmic regret criterion for two arms, including tangency. | [PR #3135](https://github.com/Okidoki9903/unsolved-science/pull/3135) |
 | [ARXM-30069 · Zudilin polynomial zeros](solutions/ARXM-30069/zudilin-zero-distribution/) | Real nonpositive zeros for every real parameter, strict interlacing off the exceptional integers, and cubic fixed-rank limits for positive parameters. | [PR #3129](https://github.com/Okidoki9903/unsolved-science/pull/3129) |
 | [ARXC-30147 · Continuous bramble recognition](solutions/ARXC-30147/continuous-bramble-recognition/) | Every edge admits nondegenerate interval brambles of every finite order. Gives the recognition algorithm and sharp finite-scale formula. | [PR #3111](https://github.com/Okidoki9903/unsolved-science/pull/3111) |
