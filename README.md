@@ -4,6 +4,7 @@ Proofs for numbered questions from [Unsolved Science](https://unsolvedscience.or
 
 | Source problem | Result | Official submission |
 | --- | --- | --- |
+| [ARXM-30177 · Local multigrid weights](solutions/ARXM-30177/local-bootstrap-weights/) | Sharp weight contrast, Gaussian two-level rule and exact Dirichlet convergence threshold. | [PR #3192](https://github.com/Okidoki9903/unsolved-science/pull/3192) |
 | [ARXC-30097 · Online kernel confidence widths](solutions/ARXC-30097/finite-direction-confidence/) | Isospectral one-dimensional kernels have polynomially different sharp widths; finite-direction dichotomy and exact stopping benchmark. | [PR #3186](https://github.com/Okidoki9903/unsolved-science/pull/3186) |
 | [ARXP-30071 · Fermion hierarchy closure](solutions/ARXP-30071/fermion-closure-error/) | Fixed-sector classification, physical scalar minimax update and exact controlled-hop error at all times. | [PR #3185](https://github.com/Okidoki9903/unsolved-science/pull/3185) |
 | [ARXM-30189 · Canonical patch frequencies](solutions/ARXM-30189/canonical-square-frequencies/) | Exact punctured-grid gap formula, almost-everywhere oscillation and computable Liouville examples. | [PR #3182](https://github.com/Okidoki9903/unsolved-science/pull/3182) |
