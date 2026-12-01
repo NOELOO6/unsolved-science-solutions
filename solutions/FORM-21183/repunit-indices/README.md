@@ -65,7 +65,7 @@ Necessity follows from $N-1=bR_{p-1}(b)$, since the second factor is coprime to 
 
 ## Verification and prior work
 
-The Lean file proves the exact multiplicative order and Fermat criterion at all widths and lengths at least two, repunit divisibility under divisibility of lengths, and the index-nine certificate. The written proofs establish the strong-test classification, all-index divisor theorem, progressions and least width. Running the included Python checker directly verifies 1,080 orders and Fermat tests, the strong tests on odd values of length at least three, finite exceptions, the first composite and even indices above two, and divisor witnesses for lengths through 200.
+The Lean file proves the exact multiplicative order and Fermat criterion at all widths and lengths at least two, repunit divisibility under divisibility of lengths, and the three composite-index seed certificates. The written proofs establish the strong-test classification, all-index divisor theorem, progressions and least width. Running the included Python checker directly verifies 1,080 orders and Fermat tests, the strong tests on odd values of length at least three, finite exceptions, the first composite and even indices above two, and divisor witnesses for lengths through 200.
 
 The previously accepted catalog submission covers different conjectures, numbered 21–24.
 
