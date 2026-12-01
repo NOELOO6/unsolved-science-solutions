@@ -1,0 +1,53 @@
+# The exact vector-coordinate SoS degree for the mutually unbiased bases counting bound
+
+For every $d\ge2$ and $m>d+1$, the first sum-of-squares (SoS) degree refuting $m$ proposed mutually unbiased bases of $\mathbb C^d$ is **eight**. This holds for both vector-coordinate systems in Randomstrasse101 Problem 23. With seven bases in dimension six, the same lower bound rules out refutations through degree seven. The counting obstruction at degree eight applies when $m>d+1$.
+
+Sarkar answered the stated degree-four question for both systems using independent Haar bases and proved a degree-four counting bound in centered *projector* coordinates. We extend the Haar construction to quadratic matrix-localizer tests, determine the first detecting vector degree and prove that degree-eight matrix feasibility forces all the degree-eight overlap equalities. [Randomstrasse101, Entry 11](https://arxiv.org/html/2603.29571v1) · [Sarkar, §§3–9](https://arxiv.org/html/2606.13903v1) · [Different, noncommutative hierarchy of Gribling and Polak](https://quantum-journal.org/papers/q-2024-04-30-1318/)
+
+## Formulations and test degree
+
+The variables are the real and imaginary parts of $m$ square matrices $U$. In both systems the column equations $U^*U=I$ are imposed entrywise. For each column $x$ of one matrix and $y$ of another put $c=x^*y$ and $\tau=1/\sqrt d$. The equality system imposes $|c|^2=\tau^2$. The alternative uses the Hermitian matrix inequality
+$$ H(c)=\begin{pmatrix}\tau&c\\\bar c&\tau\end{pmatrix}\succeq0. $$
+The degree budget bounds each square, equality multiple and matrix-localizer term separately. Complex polynomials abbreviate real-coordinate polynomials. A normalized moment functional is nonnegative on the allowed squares and localizers and vanishes on the allowed equality multiples.
+
+## Lower bound from independent Haar bases
+
+Evaluate polynomials at independent Haar-distributed $U(d)$ matrices. This gives positivity and all column equations. The quartic residual $|c|^2-1/d$ has conditional expectation zero given either full matrix, since a column of the other is uniform on the sphere. Its expectation against every polynomial of degree at most three vanishes. Indeed, odd monomials average to zero by simultaneous negation. Among degree-two monomials those invariant under the independent scalar phases of all bases depend on just one basis. The remaining monomials average to zero by the phases. This proves equality feasibility through degree seven.
+
+For the matrix tests let $L$ be the complex space of coordinate polynomials of degree at most two, restricted to the product of the unitary groups and normed in $L^2$. Let $P_L$ denote orthogonal projection. The crucial estimate, with its exact constant, is
+$$ \|P_L (c\,\cdot)|_L\|=1/\sqrt d. $$
+It implies positivity of every matrix test of degrees six and seven by Cauchy–Schwarz and $2ab\le a^2+b^2$.
+
+### Decomposition by independent scalar phases
+
+Write $U,V$ for the two distinguished bases and $x=Ue_a$, $y=Ve_b$. Each monomial has an integer charge for each basis, counting unconjugated entries minus conjugated ones. Independent phases make different charges orthogonal. Multiplication by $c$ shifts charge by $s=(-1,1)$ at $U,V$. Projection preserves charge, so it suffices to bound each block. A nonzero charge has $\ell^1$ norm one or two. In degree at most two its monomials use exactly the bases with nonzero charges. If both input and output charges are nonzero, at least one of the two spaces omits $U$ or $V$. Indeed, having both charges nonzero at both of those positions on both sides would require four entries $r_U,r_V,r_U-1,r_V+1$ all in $\{-1,1\}$, which is impossible. On the side omitting a distinguished basis, conditioning on all the other bases gives $\|c f\|_2=\|f\|_2/\sqrt d$. Using the adjoint for the output side proves the required bound.
+
+It remains to examine input charge zero and, by adjoint symmetry, output charge zero. A zero-charge input is the orthogonal sum of a constant and centered quadratic functions of individual full bases. Extra bases have zero projection after multiplication by $c$. The constant maps to $c$ of norm $1/\sqrt d$, orthogonal to the images of all centered single-basis functions since $\mathbb E(|c|^2\mid U)=\mathbb E(|c|^2\mid V)=1/d$. This already gives the lower bound on the operator norm.
+
+### The two centered single-basis blocks
+
+The output sector of charge $s$ has orthonormal basis $d\,\bar U_{ip} V_{jr}$, using Haar entry orthogonality and independence. For a centered quadratic $f(U)$, the coefficient of $P_L(cf)$ at these indices is
+$$ \mathbf1_{r=b}\,\mathbb E[U_{ip}\bar U_{ja} f(U)]. $$
+For $f(V)$ the coefficients instead vanish unless $p=a$, and are conjugate-coordinate versions of the same expression. We detail the resulting bounds to include $d=2$.
+
+Let $E_{pa}$ be a matrix unit, $A_p=E_{pa}-\delta_{pa}I/d$, and $D=d^2-1$. The arrays sampled by the preceding formula are the entries of $UA_pU^*$, since $f$ is centered. The $A_p$ are pairwise Hilbert–Schmidt orthogonal, of squared norm one for $p\ne a$ and $1-1/d$ for $p=a$. Matrix-coefficient orthogonality gives, for each fixed $p$, an analysis operator into the $(i,j)$ arrays whose squared norm is at most $\|A_p\|_{HS}^2/D$. Moreover its adjoint images for different $p$ are orthogonal.
+
+Here is a derivation. Conjugation on complex traceless matrices is an irreducible unitary representation. An invariant subspace with an off-diagonal entry contains its matrix unit by averaging against a diagonal-torus character, then contains every off-diagonal unit by permutations and every traceless diagonal difference by two-coordinate rotations. A nonzero traceless diagonal matrix acquires an off-diagonal entry after such a rotation. Averaging a rank-one operator between two representation vectors therefore gives its trace times $I/D$, by Schur's lemma. It follows that the functions $\langle B,UAU^*\rangle_{HS}$ have covariance equal to the product of the two corresponding Hilbert–Schmidt inner products divided by $D$, for traceless test matrices and coefficient vectors. Taking adjoints yields the asserted orthogonality and operator norm. A general test matrix is first projected onto its traceless part, a contraction. Conjugation or transposition of the coordinate arrays preserves these bounds.
+
+For the combined centered operator $T$ from the direct sum of the $U$ and $V$ inputs, $TT^*$ is the sum of the two individual products. Both are block diagonal in the pair of output column labels $(p,r)$ by the preceding orthogonality. The nonshared sectors have squared norm at most $1/D$. In the shared sector $(a,b)$ the sum has norm at most $2(1-1/d)/D=2/[d(d+1)]$. Both bounds are at most $1/d$ for $d\ge2$. This finishes the zero-charge case and proves the exact quadratic multiplier estimate. Consequently even an arbitrary number of proposed bases passes both vector-coordinate relaxations through degree seven.
+
+## A degree-eight equality certificate
+
+For each column $v$ define $w=v\otimes v$ in the symmetric tensor square of dimension $s=d(d+1)/2$ and let $G=\sum_v ww^*$. The polynomial $s\operatorname{tr}(G^2)-(\operatorname{tr}G)^2$ is a degree-eight sum of squares. In an orthonormal basis it is the sum of $(G_{ii}-G_{jj})^2$ over $i<j$ plus $2s\sum_{i<j}|G_{ij}|^2$. Modulo the column and cross equations, $\operatorname{tr}G=md$ and
+$$ \operatorname{tr}(G^2)=\sum_{u,v}|u^*v|^4=md+m(m-1). $$
+Each reduction uses only products of total degree at most eight, by factoring a difference of squares and using the stated equalities. The SoS therefore equals the negative constant $m d(d-1)(d+1-m)/2$ when $m>d+1$, modulo the truncated equality ideal. Dividing by the absolute value of this constant yields a degree-eight refutation. This is the symmetric-tensor frame-potential proof of the counting bound with its polynomial degrees tracked.
+
+## Conversion of the matrix constraints at degree eight
+
+Let $E$ be any feasible normalized degree-eight moment functional for the matrix formulation. Fix a column $x$ and another full matrix $V$. Set $c_j=x^*Ve_j$ and $g_j=\tau^2-|c_j|^2$. First $E[(\sum_jg_j)|f|^2]=0$ for every affine $f$. In detail, $R=VV^*-I$ satisfies $\sum_{ij}|R_{ij}|^2=\operatorname{tr}((V^*V-I)^2)$ identically, since the matrices are square. The right side has zero expectation by the defining column equations. Positivity gives $E|R_{ij}|^2=0$ termwise. Cauchy–Schwarz for the ordinary moment matrix gives $E[R_{ij} h]=0$ for every polynomial $h$ of degree at most four. Now $\sum_jg_j=1-x^*x-x^*Rx$ and the coefficient of each $R_{ij}$ after multiplication by $|f|^2$ has degree at most four.
+
+Write $a_j=(\tau,-\bar c_j)^T$. Since $H(c_j)a_j=(g_j,0)^T$, the localizer value at $f a_j$ is $\tau E[|f|^2g_j]\ge0$. Summing gives zero by the preceding paragraph, so each value is zero. Applying localizer Cauchy–Schwarz to $f a_j$ and $(h,0)^T$, where $h$ is any cubic or lower-degree polynomial, gives $E[\bar f h g_j]=0$. Both test vectors have degree at most three. Products of affine and cubic polynomials span all polynomials of degree at most four. Thus $E$ obeys all degree-eight equality constraints, and the degree-eight counting obstruction applies.
+
+For completeness, infeasibility of normalized moments implies an actual degree-eight SoS refutation here. Let $C$ be the finite-dimensional cone of the allowed squares and matrix-localizer terms plus the truncated column ideal. The column equations give $\sum_i X_i^2=md$ for all real scalar coordinates. For a monomial $a$ of degree $k\le4$, $(md)^k-a^2\in C$ by expanding $(\sum X_i^2)^k$ and retaining all the other squares. For monomials $a,b$ of degree at most four, adding $(a\pm b)^2$ yields a constant plus or minus $ab$ in $C$. Since all monomials through degree eight are of this form, $1$ is an interior point of $C$. If $-1$ belonged to the closure of $C$, adding $\varepsilon\,1$ for $0<\varepsilon<1$ would put $-(1-\varepsilon)$ in the interior, and then $-1\in C$. Otherwise convex separation produces a nonzero functional nonnegative on $C$, strictly positive on $1$ by interiority. Normalizing gives feasible moments, already excluded when $m>d+1$. This proves the claimed certificate degree for the matrix formulation as well.
+
+The [Lean certificate](MubDegree.lean) checks the charge exclusion, channel inequalities, frame-defect polynomial and localizer multiplication. The [exact finite checker](check.py) enumerates charge transitions, checks the adjoint covariance on the 24 qubit Clifford rotations, and verifies the frame identities in finite dimensions. The general representation and truncated-cone arguments are proved above.
