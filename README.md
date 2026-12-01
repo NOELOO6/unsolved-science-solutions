@@ -4,6 +4,7 @@ Proofs for numbered questions from [Unsolved Science](https://unsolvedscience.or
 
 | Source problem | Result | Official submission |
 | --- | --- | --- |
+| [FORM-21605 · Ordinary and logarithmic strong limit points coincide](solutions/FORM-21605/ratio-atoms/) | A sparse-prime power criterion and moving-window transfer for every fixed positive shift. | [PR #3427](https://github.com/Okidoki9903/unsolved-science/pull/3427) |
 | [FORM-21193 · Corrected raw moments of Pillai’s gcd sum](solutions/FORM-21193/pillai-moments/) | The dyadic obstruction, corrected integer polynomial and reciprocal critical-window law. | [PR #3426](https://github.com/Okidoki9903/unsolved-science/pull/3426) |
 | [FORM-20332 · Sharp thresholds for Picard convergence](solutions/FORM-20332/picard-rate-boundary/) | Exact dependence on the prescribed step caps, Lipschitz bound and fixed-point metric. | [PR #3423](https://github.com/Okidoki9903/unsolved-science/pull/3423) |
 | [FORM-21939 · Exact sporadic bus-blocking analysis](solutions/FORM-21939/fair-bus-blocking/) | Incomparable grant policies, finite dense-time reachability and a two-matching formula for their joint wait. | [PR #3420](https://github.com/Okidoki9903/unsolved-science/pull/3420) |
