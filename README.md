@@ -4,6 +4,7 @@ Proofs for numbered questions from [Unsolved Science](https://unsolvedscience.or
 
 | Source problem | Result | Official submission |
 | --- | --- | --- |
+| [ARXM-30094 · Zero-level tiling without uniform density](solutions/ARXM-30094/zero-level-nonuniform-density/) | Constructs a single Schwartz tile for patterns with densities 1 and 3, including an example with no symmetric density. | [PR #3057](https://github.com/Okidoki9903/unsolved-science/pull/3057) |
 | [ARXM-30090 · Two-level SPS congruence orders](solutions/ARXM-30090/two-level-congruences/) | Classifies two-level orders, refutes a proposed decomposition with a 13-element lattice, and gives a patch obstruction in arbitrary depth. | [PR #3056](https://github.com/Okidoki9903/unsolved-science/pull/3056) |
 | [ARXM-30025 · Typical scale and sparse survivors for divisor barriers](solutions/ARXM-30025/divisor-barrier-scale/) | Determines the typical backward excess and every maximizing distance, and reduces the all-integer question to an explicit sparse set. | [PR #3047](https://github.com/Okidoki9903/unsolved-science/pull/3047) |
 | [ARXM-30188 · Sharp Hermite–Hadamard and Simpson constants](solutions/ARXM-30188/curvature-constants/) | Sharpens the concave-curvature coefficient to 3/16 and the Simpson error coefficient to 4/2187, with certified optimal weights at every polynomial degree. | [PR #3040](https://github.com/Okidoki9903/unsolved-science/pull/3040) |
