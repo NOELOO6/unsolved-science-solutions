@@ -20,8 +20,10 @@ theorem binomial_defect (t : ℝ) (ht : 0 ≤ t) :
 theorem exact_reproduction_factor (z : ℝ) (hz : z < 1) :
     (1+(3-6*1+(1:ℝ)^2)*z+(3*1^2-2*1)*z^2) /
       (4*(1+(1^2-2*1)*z)) = (1-z)/4 := by
-  have hd : 1 + ((1:ℝ)^2-2*1)*z ≠ 0 := by norm_num; linarith
-  field_simp [hd]
-  <;> ring
+  have hd : 4*(1+((1:ℝ)^2-2*1)*z) ≠ 0 := by
+    intro h
+    nlinarith
+  apply (div_eq_div_iff hd (by norm_num : (4:ℝ) ≠ 0)).2
+  ring
 
 end BootstrapWeights
