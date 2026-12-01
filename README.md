@@ -4,6 +4,7 @@ Proofs for numbered questions from [Unsolved Science](https://unsolvedscience.or
 
 | Source problem | Result | Official submission |
 | --- | --- | --- |
+| [ARXM-30162 · Zero-sum matching multiplicities](solutions/ARXM-30162/zero-sum-multiplicity/) | Sharp threshold densities for all even matchings and specified spanning sunflower families. | [PR #3203](https://github.com/Okidoki9903/unsolved-science/pull/3203) |
 | [ARXM-30001 · Singular horizontal paths](solutions/ARXM-30001/singular-transitivity-symmetries/) | Compact indecomposable counterexample to singular-transitivity rigidity, with sharp three-segment reachability. | [PR #3194](https://github.com/Okidoki9903/unsolved-science/pull/3194) |
 | [ARXM-30177 · Local multigrid weights](solutions/ARXM-30177/local-bootstrap-weights/) | Sharp weight contrast, Gaussian two-level rule and exact Dirichlet convergence threshold. | [PR #3192](https://github.com/Okidoki9903/unsolved-science/pull/3192) |
 | [ARXC-30097 · Online kernel confidence widths](solutions/ARXC-30097/finite-direction-confidence/) | Isospectral one-dimensional kernels have polynomially different sharp widths; finite-direction dichotomy and exact stopping benchmark. | [PR #3186](https://github.com/Okidoki9903/unsolved-science/pull/3186) |
