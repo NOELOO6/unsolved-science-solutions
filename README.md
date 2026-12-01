@@ -2,6 +2,20 @@
 
 Proofs, counterexamples, and formal reductions for **141 open problems** across mathematics, theoretical computer science, and physics. Each entry links to a self-contained write-up, reproducible verification artifacts (Lean 4 formalizations and/or exact-arithmetic scripts), and the archived submission record.
 
+## Selected Highlights
+
+Full resolutions of open problems with self-contained scientific papers and reproducible certificates:
+
+- **[Spectral instability of planar equal-mass gravitational equilibria](physics/equal-mass-relative-equilibria-linear-instability/review.md)** — Proves spectral instability for $n = 5, 6, 7$ and every $n \ge 10$ via a two-frequency positive-definite Bessel kernel and exact interval arithmetic, lowering Gareth Roberts's 1999 threshold from $24{,}306$ to $10$. Together with companion proofs for $n = 8, 9$ (`jh005479-sudo`) and classical $n = 3, 4$, resolves all $n \ge 3$ equal-mass planar relative equilibria.
+- **[Stationary laws of the 2D Fredrickson–Andersen (FA-1f) spin model (`ARXP-30069`)](solutions/ARXP-30069/planar-stationary-laws/README.md)** — Resolves Martinelli–Shapira–Toninelli Conjecture 3 in $d = 2$: every stationary law on $\mathbb{Z}^2$ has the form $\theta\pi_q + (1-\theta)\delta_{\mathbf{1}}$ without assuming spatial invariance, and every bounded finite-range heat-bath constraint in $d = 1, 2$ satisfies detailed balance.
+- **[Unbounded Gilbert–Steiner branching degree in four dimensions (`ARXM-30144`)](solutions/ARXM-30144/four-dimensional-branching/README.md)** — Constructs optimal single-source Euclidean Gilbert–Steiner trees in $\mathbb{R}^4$ with branching degree $N + 3$ for every $N \ge 4$ and $p \in [1 - 2/N^2, 1)$, refuting dimension-only degree bounds in $d \ge 4$.
+- **[Sharp integer grid bounds for planar disk-intersection graphs (`ARXC-30004`)](solutions/ARXC-30004/planar-disk-grids/README.md)** — Establishes matching $2^{\Theta(n)}$ grid side length ($\Theta(n^2)$ total center bits) for planar disk-intersection graphs, resolving Biedl's CCCG 2002 grid-size question.
+- **[Compact indecomposable counterexample to Agrachev's Question V (`ARXM-30001`)](solutions/ARXM-30001/singular-transitivity-symmetries/README.md)** — Constructs a compact connected $8$-dimensional nilmanifold with growth vector $(6, 8)$, no horizontal characteristics, and an indecomposable graded symbol that is singularly transitive ($3$ segments, sharp) yet admits arbitrarily high-dimensional commuting smooth symmetry subgroups.
+- **[Refutation of Kolountzakis–Lev Open Problem 6.1 (`ARXM-30094`)](solutions/ARXM-30094/zero-level-nonuniform-density/README.md)** — Constructs a single real Schwartz function tiling $\mathbb{R}$ at level zero along uniformly separated, relatively dense sets with a $(1, 3)$ half-line density split and another lacking any symmetric asymptotic density.
+- **[Exact Sum-of-Squares degree 8 for mutually unbiased bases (`ARXC-30005`)](solutions/ARXC-30005/mub-degree-threshold/README.md)** — Proves that $8$ is the exact vector-coordinate SoS degree refuting $m > d + 1$ MUBs in $\mathbb{C}^d$ ($d \ge 2$) for both the quartic equality and $2 \times 2$ Hermitian PSD localizer formulations (with independent Haar bases feasible through degree $7$).
+
+## All Solutions
+
 | Source problem | Result | Official submission |
 | --- | --- | --- |
 | [FORM-21605 · Ordinary and logarithmic strong limit points coincide](solutions/FORM-21605/ratio-atoms/) | A sparse-prime power criterion and moving-window transfer for every fixed positive shift. | [PR #3427](https://github.com/Okidoki9903/unsolved-science/pull/3427) |
@@ -147,7 +161,7 @@ Proofs, counterexamples, and formal reductions for **141 open problems** across 
 | Problem | Verified result | LeftToSolve |
 | --- | --- | --- |
 | [Sources in absorbing transport](physics/krylov-solvability-of-steady-transport-with-absorption/) | Complete moment criterion for bounded changes of constant absorption, a sharp spectral-tail transition and an obstruction for spatial gaps at arbitrary absorption. | [Physics proposal #147398](https://github.com/lefttosolve2/open-math-agents/pull/147398) |
-| [Residual entropy of cubic ice](physics/diamond-lattice-ice-residual-entropy/) | Rigorous lower bound of 1.506717705 configurations per molecule in the thermodynamic limit, from an exact sum over interacting loops. | [Physics proposal #146906](https://github.com/lefttosolve2/open-math-agents/pull/146906) |
+| [Residual entropy of cubic ice](physics/diamond-lattice-ice-residual-entropy/) | Rigorous lower bound $w \ge 1.506717705$ ($1.506597627$ locally) from an exact interacting loop gas; combined with `jh005479-sudo`'s companion upper bound gives $1.506717705 \le w < 1.51171$. | [Physics proposal #146906](https://github.com/lefttosolve2/open-math-agents/pull/146906) |
 | [Planar gravitational equilibria of equal masses](physics/equal-mass-relative-equilibria-linear-instability/) | Spectral instability proved for $n=5,6,7$ and every $n\ge 10$ (lowering the 1999 threshold from 24,306 to 10); companion proofs by `jh005479-sudo` close $n=8,9$, resolving all $n\ge 3$. | [Physics proposal #147502](https://github.com/lefttosolve2/open-math-agents/pull/147502) |
 | [Dimer entropy of the simple cubic lattice](physics/cubic-lattice-dimer-constant/) | Exact-arithmetic lower bound of 0.446083 per lattice site, combining reflected short cycles with 24 matching moments. | [Physics proposal #145875](https://github.com/lefttosolve2/open-math-agents/pull/145875) |
 
