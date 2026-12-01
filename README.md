@@ -1,6 +1,6 @@
-# Unsolved Science Solutions
+# Verified Problem Solutions
 
-Proofs, counterexamples, and formal reductions for **137 problems** from [Unsolved Science](https://unsolvedscience.org/), along with **4 physics results** submitted to LeftToSolve. Each entry links to its write-up, reproducible verification artifacts (Lean 4 formalizations and/or exact-arithmetic scripts), and the corresponding upstream pull request.
+Proofs, counterexamples, and formal reductions for **141 open problems** across mathematics, theoretical computer science, and physics. Each entry links to a self-contained write-up, reproducible verification artifacts (Lean 4 formalizations and/or exact-arithmetic scripts), and the archived submission record.
 
 | Source problem | Result | Official submission |
 | --- | --- | --- |
