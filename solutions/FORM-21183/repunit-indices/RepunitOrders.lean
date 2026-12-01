@@ -93,15 +93,26 @@ private theorem repeat_period {d e : ℕ} (f : ℕ) (hd : 1 < d)
     simpa only [Nat.ModEq, Nat.mod_eq_of_lt hd] using h
   simpa only [Nat.ModEq, ← pow_mul, one_pow, Nat.mod_eq_of_lt hd] using H.pow f
 
+set_option maxRecDepth 8192
+
 /-- Seed certificates for all composite minimal indices of the divisor theorem. -/
 theorem nine_seed : 1387 ∣ rep 4 9 ∧ 1387 = 19*73 ∧ 2^1386 % 1387 = 1 := by
-  exact ⟨by decide, by decide, repeat_period (e := 18) 77 (by decide) (by decide)⟩
+  refine ⟨by decide, by decide, ?_⟩
+  have H := @repeat_period 1387 18 77 (by decide) (by decide)
+  norm_num only [Nat.reduceMul] at H
+  exact H
 
 theorem eight_seed : 4369 ∣ rep 4 8 ∧ 4369 = 17*257 ∧ 2^4368 % 4369 = 1 := by
-  exact ⟨by decide, by decide, repeat_period (e := 16) 273 (by decide) (by decide)⟩
+  refine ⟨by decide, by decide, ?_⟩
+  have H := @repeat_period 4369 16 273 (by decide) (by decide)
+  norm_num only [Nat.reduceMul] at H
+  exact H
 
 theorem twelve_seed : 1105 ∣ rep 4 12 ∧ 1105 = 5*13*17 ∧ 2^1104 % 1105 = 1 := by
-  exact ⟨by decide, by decide, repeat_period (e := 24) 46 (by decide) (by decide)⟩
+  refine ⟨by decide, by decide, ?_⟩
+  have H := @repeat_period 1105 24 46 (by decide) (by decide)
+  norm_num only [Nat.reduceMul] at H
+  exact H
 
 theorem nine_multiples (m : ℕ) (hm : 9 ∣ m) : 1387 ∣ rep 4 m :=
   dvd_trans nine_seed.1 (rep_divides hm 4)
