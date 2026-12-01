@@ -4,6 +4,8 @@ Proofs for numbered questions from [Unsolved Science](https://unsolvedscience.or
 
 | Source problem | Result | Official submission |
 | --- | --- | --- |
+| [ARXM-30113 · Cookie-walk nonreturn probabilities](solutions/ARXM-30113/cookie-escape-determinant/) | Finite determinants compute transient escape, stationary mass and ballistic speed for bounded i.i.d. cookie stacks. | [PR #3091](https://github.com/Okidoki9903/unsolved-science/pull/3091) |
+| [ARXC-30075 · Distinct spectral product](solutions/ARXC-30075/distinct-spectrum-product/) | Proves divisibility by the field order for every invertible power exponent, via an integer graph projection and an independent projective moment count. | [PR #3086](https://github.com/Okidoki9903/unsolved-science/pull/3086) |
 | [ARXC-30099 · Fixed-budget two-arm oracle classification](solutions/ARXC-30099/two-arm-oracle-rigidity/) | For full exponential families sharing a maximal mean domain, a uniformly attainable static oracle exists exactly in the Gaussian case. | [PR #3076](https://github.com/Okidoki9903/unsolved-science/pull/3076) |
 | [ARXM-30158 · Reconstructing an open rectangle from its survival curve](solutions/ARXM-30158/rectangular-escape-inversion/) | Derives the oscillating third-order tail and recovers the height and reflecting interval lengths. | [PR #3074](https://github.com/Okidoki9903/unsolved-science/pull/3074) |
 | [ARXP-30069 · Stationary laws for the planar FA-1f model](solutions/ARXP-30069/planar-stationary-laws/) | Classifies all stationary laws without spatial invariance and proves linear finite-seed vacancy-count growth in one dimension. | [PR #3066](https://github.com/Okidoki9903/unsolved-science/pull/3066) |
