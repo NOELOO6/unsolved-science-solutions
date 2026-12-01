@@ -4,6 +4,7 @@ Proofs for numbered questions from [Unsolved Science](https://unsolvedscience.or
 
 | Source problem | Result | Official submission |
 | --- | --- | --- |
+| [ARXC-30137 · Adaptation to unknown moment order in one-bit mean estimation](solutions/ARXC-30137/unknown-moment-adaptation/) | Characterizes the countable sets of subcritical moment orders that one estimator can serve at their known-order rates, even allowing interaction in the lower bound. | [PR #3021](https://github.com/Okidoki9903/unsolved-science/pull/3021) |
 | [ARXP-30061 · Polynomial-time reconstruction of solvable group tables](solutions/ARXP-30061/solvable-recovery/) | Recovers all solvable group isotopes at the sharp random sample order and the maximal solvable quotient of arbitrary finite groups. | [PR #3004](https://github.com/Okidoki9903/unsolved-science/pull/3004) |
 | [ARXM-30028 · Reconstructing lattice polytopes from vertex cones](solutions/ARXM-30028/lattice-cone-realization/) | Complete simplex and triangular-face reconstruction, exact two-face compatibility and minimum index, and all inverse planar cosine counts. | [PR #2991](https://github.com/Okidoki9903/unsolved-science/pull/2991) |
 | [ARXM-30198 · Open sphere projections and crystallographic stabilizers](solutions/ARXM-30198/open-projections/) | Exactly two extra coordinates suffice for every sphere of dimension at least two. Sharp weighted stabilizer bounds for two crystallographic classes. | [PR #2932](https://github.com/Okidoki9903/unsolved-science/pull/2932) |
