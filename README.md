@@ -4,6 +4,7 @@ Proofs for numbered questions from [Unsolved Science](https://unsolvedscience.or
 
 | Source problem | Result | Official submission |
 | --- | --- | --- |
+| [ARXM-30033 · Gibbs sweeps and the functional CLT](solutions/ARXM-30033/gibbs-variance-and-functional-clt/) | Sharp covariance budget for genuine Gibbs sweeps and necessary and sufficient Poisson endpoint tests. | [PR #3205](https://github.com/Okidoki9903/unsolved-science/pull/3205) |
 | [ARXM-30162 · Zero-sum matching multiplicities](solutions/ARXM-30162/zero-sum-multiplicity/) | Sharp threshold densities for all even matchings and specified spanning sunflower families. | [PR #3203](https://github.com/Okidoki9903/unsolved-science/pull/3203) |
 | [ARXM-30001 · Singular horizontal paths](solutions/ARXM-30001/singular-transitivity-symmetries/) | Compact indecomposable counterexample to singular-transitivity rigidity, with sharp three-segment reachability. | [PR #3194](https://github.com/Okidoki9903/unsolved-science/pull/3194) |
 | [ARXM-30177 · Local multigrid weights](solutions/ARXM-30177/local-bootstrap-weights/) | Sharp weight contrast, Gaussian two-level rule and exact Dirichlet convergence threshold. | [PR #3192](https://github.com/Okidoki9903/unsolved-science/pull/3192) |
