@@ -4,6 +4,7 @@ Proofs for numbered questions from [Unsolved Science](https://unsolvedscience.or
 
 | Source problem | Result | Official submission |
 | --- | --- | --- |
+| [ARXM-30191 · Soliton collisions on metric graphs](solutions/ARXM-30191/soliton-collision-channels/) | All edgewise bright traveling pulses, the NP-complete free-port recognition problem, and all invariant amplitude subspaces on Kirchhoff stars. | [PR #3241](https://github.com/Okidoki9903/unsolved-science/pull/3241) |
 | [ARXM-30153 · Finite tests for loose dilations](solutions/ARXM-30153/finite-dilation-criterion/) | Exact finite matrix and scalar separation tests characterize loose semigroup dilations, with sharp positive isometric dilation constant. | [PR #3236](https://github.com/Okidoki9903/unsolved-science/pull/3236) |
 | [ARXP-30018 · Poisson Euclidean Hessian spectra](solutions/ARXP-30018/poisson-spectral-tails/) | Sharp signed support, logarithmic spectral-tail constants and finite-volume extremes for tensor interactions. | [PR #3225](https://github.com/Okidoki9903/unsolved-science/pull/3225) |
 | [ARXP-30043 · Heisenberg spin densities](solutions/ARXP-30043/heisenberg-density-fibers/) | Full field ambiguity classification on signable graphs and exact exchange energies for every dimer density. | [PR #3220](https://github.com/Okidoki9903/unsolved-science/pull/3220) |
