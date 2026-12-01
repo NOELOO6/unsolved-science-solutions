@@ -4,6 +4,7 @@ Proofs for numbered questions from [Unsolved Science](https://unsolvedscience.or
 
 | Source problem | Result | Official submission |
 | --- | --- | --- |
+| [FORM-21871 · Recurrence and return probabilities for layered walks](solutions/FORM-21871/layered-walk/) | Exact recurrence for arbitrary layers, even-time return constants, and a characterization of the vertical parity bound. | [PR #3349](https://github.com/Okidoki9903/unsolved-science/pull/3349) |
 | [FORM-21183 · Which repunits contain a Poulet number?](solutions/FORM-21183/repunit-indices/) | All positive lengths except 1, 2, 3, 4 and 6, with a sharp width criterion for prescribed congruences. | [PR #3343](https://github.com/Okidoki9903/unsolved-science/pull/3343) |
 | [MATH-10262 · Counting cliques and independent sets from representing words](solutions/MATH-10262/word-counting/) | Polynomial clique counts and a sharp change in independent-set counting complexity between two and three permutations. | [PR #3328](https://github.com/Okidoki9903/unsolved-science/pull/3328) |
 | [FORM-21827 · Sharp smooth and cusp rates for the two Chernoff heat stencils](solutions/FORM-21827/heat-stencil-rates/) | The cusp exponent is min(r,(1+α)/2). Periodic cusps have explicit oscillations, and exp(−x⁴) has true second-order convergence for the second stencil. | [PR #3326](https://github.com/Okidoki9903/unsolved-science/pull/3326) |
