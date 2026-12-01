@@ -39,7 +39,7 @@ theorem orthocenterMatching (a b c : Point) :
   dsimp
   ring
 
-def quad (A B r : ℝ) : ℝ := (A+B)*(9-r^2)/2 + (A-B)*r*(r+3)
+noncomputable def quad (A B r : ℝ) : ℝ := (A+B)*(9-r^2)/2 + (A-B)*r*(r+3)
 
 /-- Nonnegative square certifying the round-ellipse regime. -/
 theorem ellipseSquare (A B r : ℝ) :
