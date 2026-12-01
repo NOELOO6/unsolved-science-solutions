@@ -1,0 +1,38 @@
+# Iterating critical hits on a common slice
+
+Fix a compact slice interval $J=[a,b]\subset(0,\infty)$, $a<b$. The two fields needed on a fresh Brownian sheet $W$ are
+$$
+ X(s,t)=h(s)+W(s,t),\quad t\in[1,2],\quad d=2,
+$$
+and
+$$
+ X(s,u,v)=W(s,v)-W(s,u),\quad (u,v)\in[1,2]\times[3,4],\quad d=4 .
+$$
+Here $h$ is any fixed continuous vector function with $\|h\|_\infty\le1$; the second case has zero drift. Write $D$ for the time box and $k=\dim D$, so $d=2k$. We use the integration variables $z,z'\in D$.
+
+**One-block lemma.** Let $F\subset J$ be compact and carry a probability measure $\mu$ of finite $\alpha$-energy $I_\alpha(\mu)=\iint |s-s'|^{-\alpha}d\mu(s)d\mu(s')$ with $0<\alpha<1$. For any $0<\beta<\alpha$ there is $p=p(J,\alpha,\beta,I_\alpha(\mu))>0$, uniform in $h$, such that the compact set
+$$F'=F\cap\{s:\exists z\in D,\ X(s,z)=0\}$$
+supports a probability measure of finite $\beta$-energy with probability at least $p$.
+
+For each spatial coordinate the centered variables at $(s,z),(s',z')$ are integrals of white noise over rectangles $A=[0,s]\times I$ and $A'=[0,s']\times I'$. The intervals are $I=[0,t]$ or $[u,v]$. Their overlap always has length at least one. With $o=|A\cap A'|$, $e=|A\setminus A'|$, $f=|A'\setminus A|$, the determinant of their pair covariance is $o(e+f)+ef$. We have $o\ge a$ and
+$$e+f\ge |s-s'|+a\|z-z'\|_1.$$
+Indeed the strip between $s,s'$ has time length at least one, and on the common slice interval the symmetric difference of the two overlapping time intervals has length $\|z-z'\|_1$. Thus the joint Gaussian density of the two $d$-vectors is bounded everywhere by $C_J(|s-s'|+\|z-z'\|_1)^{-d/2}$. The one-point variance is bounded above and separated from zero. The one-point density on the unit ball has a positive uniform lower bound for all allowed $h$.
+
+Use the unit-mass mollifier $p_\epsilon=1_{|x|\le\epsilon}/|B(0,\epsilon)|$ and random positive measures
+$$M_\epsilon(ds)=\mu(ds)\int_D p_\epsilon(X(s,z))\,dz.$$
+Their expected mass is bounded below for $0<\epsilon\le1$. Their second mass moments are uniformly bounded. More precisely $\mathbb E I_\beta(M_\epsilon)\le C(1+I_\alpha(\mu))$. To see this, integrate the pair density bound against the two unit-mass mollifiers and then over the time boxes. Polar integration in $k$ dimensions bounds the time integral by
+$$C\int_0^{C'} \frac{r^{k-1}}{(|s-s'|+r)^k}\,dr
+\le C''(1+\log^+(1/|s-s'|)).$$
+After multiplication by $|s-s'|^{-\beta}$ the integrand is bounded by $C(1+|s-s'|^{-\alpha})$ on $J^2$. The diagonal is $\mu^{\otimes2}$-null. The same calculation without the energy weight bounds the second mass moment.
+
+Paley–Zygmund and Markov therefore give constants $c,K,p>0$ such that with probability at least $p$, $M_\epsilon(F)\ge c$ and $I_\beta(M_\epsilon)\le K$. These constants are independent of $\epsilon,h$. The event that these two inequalities hold along an infinite subsequence of $\epsilon=2^{-j}$ has probability at least $p$ by the limsup inequality for events. The energy bound gives a mass upper bound because $F$ is bounded. Compactness gives a weak limit along a further subsequence, of mass at least $c$, with energy at most $K$ by lower semicontinuity. For any compact set of slice coordinates disjoint from $F'$, continuity and compactness give a strictly positive gap between zero and the field on its product with $D$, after restricting to $F$. Thus the weak limit is supported on $F'$. Normalize it to a probability measure. This proves the lemma.
+
+**Repeated trials.** Start with any deterministic compact $F_0\subset J$ of positive Hausdorff dimension and a finite $\alpha_0$-energy probability on it for some $0<\alpha_0<1$. Fix a decreasing sequence $\alpha_j\downarrow\alpha_0/2$ with strict decreases. At stage $j$ the current compact target $F_j$ and its finite $\alpha_j$-energy probability are known from past blocks. Try fresh blocks until the lemma gives a compact hit projection $F_{j+1}\subset F_j$ supporting finite $\alpha_{j+1}$-energy.
+
+For the origin-hitting problem let $T$ be the integer end time of the last attempt. Choose an integer $L\ge1$ from the past so that $\sup_{s\in J}|B(s,T)|/\sqrt L\le1$. Conditional on the entire field up to $T$, the increment $(B(s,T+L t)-B(s,T))/\sqrt L$ is a fresh standard sheet in $(s,t)$. This follows from independent white-noise time strips, Brownian scaling and the countably valued past choice of $T,L$. Test $t\in[1,2]$, then set the new end time to $T+2L$. The normalized starting function meets the drift condition. For double points use the increments between $T+u$ and $T+v$ in a fresh time block of length four; the old sheet cancels exactly. Start the next attempt after $T+4$. The integer times are stopping times for the filtration of complete time strips.
+
+During unsuccessful retries the target and its measure are fixed. Every attempt conditionally succeeds with probability at least the same positive $p$ depending on this past target, even though its drift may vary. By iterated conditional expectation the probability of failing the next $l$ trials is at most $(1-p)^l$ conditionally on the stage's initial history. Thus each stage finishes in finite time almost surely. For measurability, at success one can choose an energy-minimizing measure on $F_{j+1}$. On the compact space of Borel probabilities on $J$, the support condition on a compact target has closed graph and energy is lower semicontinuous (use bounded continuous truncations). The event that there is a feasible measure of energy at most an integer $K$ is measurable by compact projection, and a measurable selector is available on these compact fibers. Equivalently select the first allowed $K$ and use a fixed countable basis of probability balls to choose nested feasible compact subsets of diameters tending to zero. The hit projection is random compact by continuity on compact parameter boxes. All choices use only the completed blocks.
+
+Almost surely every one of the countably many stages therefore succeeds. The decreasing nonempty compact sets have a common $s$ and that slice has a zero or an off-diagonal double pair in each successful block. The times of these hits tend to infinity. In particular for **each fixed** compact set $F_0$ of positive dimension the exceptional set $S$ of these slices meets $F_0$ almost surely.
+
+**Dimension of the exceptional slice coordinates.** Inside any slice interval with nonempty interior choose a short, regular two-branch Cantor set $K$ of prescribed small dimension $e>0$. Each of its translates $K+x$ in the interval has positive Hausdorff dimension. The preceding assertion and Fubini show that, almost surely, $(S\cap J)-K$ contains almost every translation in an interval of positive length. The events involved are universally measurable: hits in a time block are projections of compact zero sets, and unbounded sequences of such hits are described by countable intersections and unions of these block events. Thus the difference set has Hausdorff dimension one. On the other hand $\dim_H(E-K)\le\dim_H E+e$ for every $E\subset\mathbb R$. To verify it, cover $E$ by intervals of radii $r_i$ and $K$ by $O(r_i^{-e})$ intervals of that radius for each $i$, and add the covers. Therefore $\dim_H(S\cap J)\ge1-e$. Send $e$ to zero through a sequence and intersect the events for countably many rational subintervals. This gives dimension one on every positive interval. These full-dimensional sets still have Lebesgue measure zero: at a fixed positive $s$ a planar Brownian motion does not revisit the origin, and four-dimensional Brownian motion has no double points. [Khoshnevisan, introduction and §5](https://arxiv.org/html/math/0510518v1)
