@@ -4,6 +4,7 @@ Proofs for numbered questions from [Unsolved Science](https://unsolvedscience.or
 
 | Source problem | Result | Official submission |
 | --- | --- | --- |
+| [FORM-21914 · Permuted-square attractors](solutions/FORM-21914/permuted-square/) | Proves decimal convergence to 18, classifies square cycles in every base, and corrects the higher-power predictions. | [PR #3399](https://github.com/Okidoki9903/unsolved-science/pull/3399) |
 | [FORM-20085 · Near-spanning generalized books](solutions/FORM-20085/near-spanning-books/) | Classifies all extremizers with zero or one spare vertex and gives a bounded complement search at each fixed surplus. | [PR #3397](https://github.com/Okidoki9903/unsolved-science/pull/3397) |
 | [FORM-20112 · Order and metric realizations of Bessaga operators](solutions/FORM-20112/ordered-picard-realizations/) | Classifies closed linear orders, bounded contracting metrics and prescribed cuts in Rus’s Problem 7. | [PR #3392](https://github.com/Okidoki9903/unsolved-science/pull/3392) |
 | [FORM-20881 · Dense and escaping mixed triangle branches](solutions/FORM-20881/mixed-triangle-dynamics/) | All two-corner branches escape fully. Three corners generate a dense semigroup, and mixed words exhibit all three orbit behaviors. | [PR #3383](https://github.com/Okidoki9903/unsolved-science/pull/3383) |
