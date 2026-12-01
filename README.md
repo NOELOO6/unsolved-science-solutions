@@ -4,6 +4,7 @@ Proofs for numbered questions from [Unsolved Science](https://unsolvedscience.or
 
 | Source problem | Result | Official submission |
 | --- | --- | --- |
+| [MATH-10262 · Counting cliques and independent sets from representing words](solutions/MATH-10262/word-counting/) | Polynomial clique counts and a sharp change in independent-set counting complexity between two and three permutations. | [PR #3328](https://github.com/Okidoki9903/unsolved-science/pull/3328) |
 | [FORM-21827 · Sharp smooth and cusp rates for the two Chernoff heat stencils](solutions/FORM-21827/heat-stencil-rates/) | The cusp exponent is min(r,(1+α)/2). Periodic cusps have explicit oscillations, and exp(−x⁴) has true second-order convergence for the second stencil. | [PR #3326](https://github.com/Okidoki9903/unsolved-science/pull/3326) |
 | [FORM-21616 · Sharp failure of the Smarandache–Russo prime-root conjecture](solutions/FORM-21616/prime-root-gap/) | Every fixed prime pair eventually violates the bound. For orders at least 111 the unique largest gap is 3 to 5, with a certified cutoff at 25,920. | [PR #3321](https://github.com/Okidoki9903/unsolved-science/pull/3321) |
 | [FORM-21036 · Metric dimension under landmark failures](solutions/FORM-21036/landmark-erasure/) | Optimal tree allocations, exact grid compression, cube bounds and a sharp confidence cutoff. | [PR #3320](https://github.com/Okidoki9903/unsolved-science/pull/3320) |
