@@ -62,6 +62,6 @@ def fits (forward : Bool) : Prop :=
   (∀ i j k : Grid, RepeatPair (A i) (A j) (A k) (B i) (B j) (B k))
 
 theorem four_after_either_deletion (forward : Bool) : fits forward := by
-  cases forward <;> unfold fits RepeatPair data <;> decide
+  cases forward <;> simp [fits, data, RepeatPair, Grid, Prod.forall, Bool.forall_bool]
 
 end AcyclicJoin
