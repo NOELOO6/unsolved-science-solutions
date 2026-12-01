@@ -4,6 +4,7 @@ Proofs for numbered questions from [Unsolved Science](https://unsolvedscience.or
 
 | Source problem | Result | Official submission |
 | --- | --- | --- |
+| [FORM-21039 · Characteristic heights of Bohemian matrices](solutions/FORM-21039/height-spectrum/) | Order-four spectrum, sharp low-height cutoff and proof of the Fibonacci peak conjecture with its oscillation law. | [PR #3309](https://github.com/Okidoki9903/unsolved-science/pull/3309) |
 | [FORM-21232 · Sharp defective-coloring sums](solutions/FORM-21232/defective-coloring-offset/) | A bounded graph determines the exact tail for each defect. The star attains the sharp bound at every order for sufficiently large odd girth. | [PR #3308](https://github.com/Okidoki9903/unsolved-science/pull/3308) |
 | [ARXM-30156 · Maximum concurrence in a circumscribed polygon](solutions/ARXM-30156/concurrent-polygon-lines/) | The sharp maximum is n for even n and n−2 for odd n. Pairing the ordered contacts identifies every maximizing point. | [PR #3298](https://github.com/Okidoki9903/unsolved-science/pull/3298) |
 | [ARXC-30140 · Minimum coordinate support for code intersections](solutions/ARXC-30140/minimum-permutation-support/) | Exact optimal support and swap costs over any field. Increasing the intersection by one is NP-complete for binary lines. | [PR #3294](https://github.com/Okidoki9903/unsolved-science/pull/3294) |
