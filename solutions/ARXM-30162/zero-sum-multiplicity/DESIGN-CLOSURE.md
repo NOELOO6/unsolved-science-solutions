@@ -31,3 +31,11 @@ Order nine uses a noncyclic certificate. In the following row indexed by $w$, ea
 | 8 | 47, 56 |
 
 At each point its four rooted triangles partition the eight other points into four pairs. Every triangle entry occurs twice overall. This proves admissibility of order nine and completes the ten orders. PBD composition proves the assertion for one-core stars, and the group lift of the main manuscript gives it for arbitrary $q$ with $d=2q$.
+
+## Every petal-to-core ratio for four or six edges
+
+For $q\mid d$ the fraction $q/n$ is sharp for **all** even edge counts through ten, at every ratio $h=d/q$. The cases $\ell=2,8,10$ and odd $h$ already follow from the cyclic theorem. For $\ell=4,6$ and even $h$ we extend two finite starters by a repeatable insertion of a consecutive interval.
+
+At $m=2$, begin at $h=4$, $v=17$, with distances $S=\{1,4\}$ and the pairs $(2,15),(3,7),(5,6),(8,9),(10,14),(11,12)$. Insert $t$ intervals of length eight just before position 8, shifting old positions at least 8 up by $8t$ and increasing the modulus by $8t$. The pair $(2,15)$ still has cyclic distance four across zero. Every other pair lies wholly to one side of the insertion, so keeps its distance. In each new interval use, in coordinates starting at zero, $(0,4),(1,5),(2,3),(6,7)$. This adds two occurrences of each distance and covers each new position once. The excluded positions remain exactly $0,\pm1,\pm4$ under the new modulus. This gives a starter for $h=4+2t$, and $h=2$ was supplied by the nine-point construction.
+
+At $m=3$, begin at $h=2$, $v=13$, with $S=\{1,2,4\}$ and $(3,5),(6,10),(7,8)$. Insert intervals of length twelve just before position 6. All old pairs are internal to one side and every neighbor $\pm s$ remains in its correct position. Pair each new interval by $(0,4),(1,5),(2,3),(6,8),(7,9),(10,11)$. This supplies two of each required distance and gives every $h=2+2t$. Translating the matchings and applying the group lift prove the claim at arbitrary $q\mid d$.

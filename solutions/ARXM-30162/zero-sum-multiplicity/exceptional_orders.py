@@ -38,3 +38,24 @@ for m,pairs in matchings.items():
     assert sorted(min(y-x,n-y+x) for x,y in pairs) == sorted(steps)
     total += audit(n, [((w+x)%n,(w+y)%n,w) for w in range(n) for x,y in pairs])
 print('All four direct exceptional orders verified;', total, 'rooted triangle incidences')
+
+def inserted_starter(m, start_h, steps, pairs, seam, filler, copies):
+    width = 4*m
+    h = start_h + 2*copies
+    n = 2*m*h + 1
+    def move(x):
+        return x + (width*copies if x>=seam else 0)
+    new = [(move(x),move(y)) for x,y in pairs]
+    for j in range(copies):
+        new.extend((seam+j*width+x,seam+j*width+y) for x,y in filler)
+    from collections import Counter
+    expected = set(range(1,n)) - set(steps) - {n-s for s in steps}
+    assert sorted(x for pair in new for x in pair)==sorted(expected)
+    assert Counter(min(y-x,n-y+x) for x,y in new)=={s:h-1 for s in steps}
+
+for copies in range(24):
+    inserted_starter(2,4,(1,4),((2,15),(3,7),(5,6),(8,9),(10,14),(11,12)),8,
+                     ((0,4),(1,5),(2,3),(6,7)),copies)
+    inserted_starter(3,2,(1,2,4),((3,5),(6,10),(7,8)),6,
+                     ((0,4),(1,5),(2,3),(6,8),(7,9),(10,11)),copies)
+print('48 seam insertions checked')
