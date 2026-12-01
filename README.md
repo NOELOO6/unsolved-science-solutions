@@ -4,6 +4,7 @@ Proofs for numbered questions from [Unsolved Science](https://unsolvedscience.or
 
 | Source problem | Result | Official submission |
 | --- | --- | --- |
+| [FORM-21179 · Absorption and domination in de Bruijn digraphs](solutions/FORM-21179/debruijn-absorption/) | Decides equality for all parameters and gives closed formulas and a uniform divisibility obstruction. | [PR #3400](https://github.com/Okidoki9903/unsolved-science/pull/3400) |
 | [FORM-21914 · Permuted-square attractors](solutions/FORM-21914/permuted-square/) | Proves decimal convergence to 18, classifies square cycles in every base, and corrects the higher-power predictions. | [PR #3399](https://github.com/Okidoki9903/unsolved-science/pull/3399) |
 | [FORM-20085 · Near-spanning generalized books](solutions/FORM-20085/near-spanning-books/) | Classifies all extremizers with zero or one spare vertex and gives a bounded complement search at each fixed surplus. | [PR #3397](https://github.com/Okidoki9903/unsolved-science/pull/3397) |
 | [FORM-20112 · Order and metric realizations of Bessaga operators](solutions/FORM-20112/ordered-picard-realizations/) | Classifies closed linear orders, bounded contracting metrics and prescribed cuts in Rus’s Problem 7. | [PR #3392](https://github.com/Okidoki9903/unsolved-science/pull/3392) |
