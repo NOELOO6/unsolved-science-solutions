@@ -4,6 +4,7 @@ Proofs for numbered questions from [Unsolved Science](https://unsolvedscience.or
 
 | Source problem | Result | Official submission |
 | --- | --- | --- |
+| [ARXC-30083 · Acyclic join constraints](solutions/ARXC-30083/acyclic-join-constraints/) | Four-attribute counterexample, exact source-component bounds and NP-completeness. | [PR #3180](https://github.com/Okidoki9903/unsolved-science/pull/3180) |
 | [ARXM-30167 · Krylov approximation with variable absorption](solutions/ARXM-30167/fixed-kernel-krylov-test/) | A fixed-kernel criterion gives two-sided error bounds for every smooth datum and every uniformly absorbing coefficient; solvable sources are comeagre and failures are dense. | [PR #3166](https://github.com/Okidoki9903/unsolved-science/pull/3166) |
 | [ARXM-30138 · Weighted normalized Cauchy jumps](solutions/ARXM-30138/weighted-cauchy-jump/) | The scalar multiplier gives the exact weighted operator and essential norms, including all finite strong-type thresholds. | [PR #3150](https://github.com/Okidoki9903/unsolved-science/pull/3150) |
 | [ARXM-30051 · Periodic limits of bistochastic quadratic maps](solutions/ARXM-30051/bistochastic-periodic-limits/) | Reduces every interior or boundary orbit to a finite Markov-class computation, with geometric error and sharp interior period. | [PR #3137](https://github.com/Okidoki9903/unsolved-science/pull/3137) |
