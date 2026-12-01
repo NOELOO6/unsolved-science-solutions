@@ -25,4 +25,21 @@ theorem stop_or_pad {n : ℕ} (score : Fin (n+1) → ℝ) (w : ℝ) :
     (∃ i : Fin (n+1), w < score i) ↔ ¬ (∀ i : Fin (n+1), score i ≤ w) := by
   simp
 
+/-- Paired mixed bumps and separate axial bumps have equal integrated covariance forms. -/
+theorem equal_covariance (a b : ℝ) : (a+b)^2+(a-b)^2 = 2*a^2+2*b^2 := by ring
+
+/-- Elimination aligns pilot noise while the second sample remains centered. -/
+theorem eliminate_score (z P Q s : ℝ) :
+    s*Q - s*(z/(1+2*z))*(P+Q) =
+      -(z/(1+2*z))*(s*P) + s*(1-z/(1+2*z))*Q := by ring
+
+theorem pilot_coefficient (z : ℝ) (hz : 1 ≤ z) (hu : z ≤ 2) :
+    (1:ℝ)/3 ≤ z/(1+2*z) ∧ z/(1+2*z) ≤ (2:ℝ)/5 := by
+  have hd : 0 < 1+2*z := by linarith
+  constructor
+  · apply (le_div_iff₀ hd).2
+    linarith
+  · apply (div_le_iff₀ hd).2
+    linarith
+
 end RidgePadding
