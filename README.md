@@ -4,6 +4,7 @@ Proofs for numbered questions from [Unsolved Science](https://unsolvedscience.or
 
 | Source problem | Result | Official submission |
 | --- | --- | --- |
+| [FORM-21903 · Covariance under thinning](solutions/FORM-21903/thinning-growth/) | Classifies scale-running weights under covariance and constructs a marked model for each intermediate link exponent. | [PR #3408](https://github.com/Okidoki9903/unsolved-science/pull/3408) |
 | [FORM-21190 · Separator composition of belief functions](solutions/FORM-21190/separator-composition/) | Sparse focal tests decide properness and equality and give a convergent class for iterative fitting. | [PR #3407](https://github.com/Okidoki9903/unsolved-science/pull/3407) |
 | [FORM-21147 · Sensor capacity and majority error](solutions/FORM-21147/scaling-sensor-capacity/) | An explicit one-bit code gives the error exponent and resolves the growing-capacity transition. | [PR #3405](https://github.com/Okidoki9903/unsolved-science/pull/3405) |
 | [FORM-21213 · Cover definability](solutions/FORM-21213/cover-definability/) | Classifies when all three neighborhood definability predicates agree. | [PR #3404](https://github.com/Okidoki9903/unsolved-science/pull/3404) |
