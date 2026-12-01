@@ -4,6 +4,7 @@ Proofs for numbered questions from [Unsolved Science](https://unsolvedscience.or
 
 | Source problem | Result | Official submission |
 | --- | --- | --- |
+| [ARXM-30025 · Typical scale and sparse survivors for divisor barriers](solutions/ARXM-30025/divisor-barrier-scale/) | Determines the typical backward excess and every maximizing distance, and reduces the all-integer question to an explicit sparse set. | [PR #3047](https://github.com/Okidoki9903/unsolved-science/pull/3047) |
 | [ARXM-30188 · Sharp Hermite–Hadamard and Simpson constants](solutions/ARXM-30188/curvature-constants/) | Sharpens the concave-curvature coefficient to 3/16 and the Simpson error coefficient to 4/2187, with certified optimal weights at every polynomial degree. | [PR #3040](https://github.com/Okidoki9903/unsolved-science/pull/3040) |
 | [ARXC-30005 · Exact SoS degree for the mutually unbiased bases counting bound](solutions/ARXC-30005/mub-degree-threshold/) | Both vector-coordinate formulations first detect excess basis counts at degree eight. Seven proposed bases in dimension six pass through degree seven. | [PR #3033](https://github.com/Okidoki9903/unsolved-science/pull/3033) |
 | [ARXM-30039 · Stationary regimes and total variation in two-server queues](solutions/ARXM-30039/mixing-queues/) | A mixing shortest-queue input realizes continuum many stationary queue-count laws. A seven-symbol FCFS input has maximal total-variation separation and arbitrarily slow Wasserstein convergence. | [PR #3027](https://github.com/Okidoki9903/unsolved-science/pull/3027) |
