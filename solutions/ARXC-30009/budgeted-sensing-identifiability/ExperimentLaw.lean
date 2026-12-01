@@ -1,10 +1,10 @@
-import Mathlib.Data.Rat.Basic
+import Mathlib.Data.Real.Basic
 import Mathlib.Tactic.Linarith
 
 namespace BudgetedExperiments
 
 /-- Select the Fourier moment of a fixed-word outcome table by its Boolean mask. -/
-def coefficient : List Bool → (List Bool → ℚ) → ℚ
+def coefficient : List Bool → (List Bool → ℝ) → ℝ
   | [], p => p []
   | take :: rest, p =>
     coefficient rest (fun ys => p (false :: ys)) +
@@ -12,7 +12,7 @@ def coefficient : List Bool → (List Bool → ℚ) → ℚ
        else coefficient rest (fun ys => p (true :: ys)))
 
 /-- All noise moments at one horizon determine every output cylinder at that horizon. -/
-theorem recover_word (ys : List Bool) (p q : List Bool → ℚ)
+theorem recover_word (ys : List Bool) (p q : List Bool → ℝ)
     (h : ∀ mask : List Bool, mask.length = ys.length →
       coefficient mask p = coefficient mask q) : p ys = q ys := by
   induction ys generalizing p q with
@@ -42,21 +42,21 @@ def actionsOnLeaf (schedule : List (A × Bool) → A) (history : List (A × Bool
     let step := (schedule history, y)
     step :: actionsOnLeaf schedule (step :: history) ys
 
-def openMass (kernel : List (A × Bool) → A → Bool → ℚ)
-    (history : List (A × Bool)) : List (A × Bool) → ℚ
+def openMass (kernel : List (A × Bool) → A → Bool → ℝ)
+    (history : List (A × Bool)) : List (A × Bool) → ℝ
   | [] => 1
   | step :: steps =>
     kernel history step.1 step.2 * openMass kernel (step :: history) steps
 
-def adaptiveMass (kernel : List (A × Bool) → A → Bool → ℚ)
-    (schedule : List (A × Bool) → A) (history : List (A × Bool)) : List Bool → ℚ
+def adaptiveMass (kernel : List (A × Bool) → A → Bool → ℝ)
+    (schedule : List (A × Bool) → A) (history : List (A × Bool)) : List Bool → ℝ
   | [] => 1
   | y :: ys =>
     let a := schedule history
     kernel history a y * adaptiveMass kernel schedule ((a,y) :: history) ys
 
 /-- The probability of a given adaptive leaf is exactly its fixed-word cylinder mass. -/
-theorem adaptive_cylinder (kernel : List (A × Bool) → A → Bool → ℚ)
+theorem adaptive_cylinder (kernel : List (A × Bool) → A → Bool → ℝ)
     (schedule : List (A × Bool) → A) (history : List (A × Bool)) (ys : List Bool) :
     adaptiveMass kernel schedule history ys =
     openMass kernel history (actionsOnLeaf schedule history ys) := by
