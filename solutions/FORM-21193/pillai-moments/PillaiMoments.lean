@@ -1,3 +1,4 @@
+import Mathlib.Algebra.Order.BigOperators.Group.Finset
 import Mathlib.Algebra.BigOperators.Ring.Finset
 import Mathlib.Data.Real.Basic
 import Mathlib.Tactic.LinearCombination
@@ -18,8 +19,8 @@ theorem dyadicBlock (m k : ℕ) :
     _ ≤ _ := by
       apply Finset.sum_le_sum
       intro j hj
-      apply Nat.pow_le_pow_left
-      exact le_trans (by omega) (lower (m+j+1))
+      have h : m ≤ m+j+1 := by omega
+      exact Nat.pow_le_pow_left (h.trans (lower (m+j+1))) k
 
 /-- The weighted partial summation step, for arbitrary prefix values and
 weights, with both boundary terms retained. -/
