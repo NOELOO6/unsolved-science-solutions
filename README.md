@@ -4,6 +4,7 @@ Proofs for numbered questions from [Unsolved Science](https://unsolvedscience.or
 
 | Source problem | Result | Official submission |
 | --- | --- | --- |
+| [ARXP-30071 · Fermion hierarchy closure](solutions/ARXP-30071/fermion-closure-error/) | Fixed-sector classification, physical scalar minimax update and exact controlled-hop error at all times. | [PR #3185](https://github.com/Okidoki9903/unsolved-science/pull/3185) |
 | [ARXM-30189 · Canonical patch frequencies](solutions/ARXM-30189/canonical-square-frequencies/) | Exact punctured-grid gap formula, almost-everywhere oscillation and computable Liouville examples. | [PR #3182](https://github.com/Okidoki9903/unsolved-science/pull/3182) |
 | [ARXM-30147 · Brownian-sheet slices](solutions/ARXM-30147/brownian-sheet-slice-multiplicity/) | Dimension-dependent finiteness of zeros and double pairs, and full-dimensional exceptional slice sets. | [PR #3181](https://github.com/Okidoki9903/unsolved-science/pull/3181) |
 | [ARXC-30083 · Acyclic join constraints](solutions/ARXC-30083/acyclic-join-constraints/) | Four-attribute counterexample, exact source-component bounds and NP-completeness. | [PR #3180](https://github.com/Okidoki9903/unsolved-science/pull/3180) |
