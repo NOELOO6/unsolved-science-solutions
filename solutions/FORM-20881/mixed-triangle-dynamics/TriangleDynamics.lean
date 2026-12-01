@@ -56,7 +56,12 @@ theorem parallelPowers (u : ℝ) :
 
 theorem modularMove (h : ℝ) (hh : h^2=1) :
     mul (mul (upper h) (lower (-h))) (upper h) = flip h := by
-  ext <;> simp [upper,lower,mul,flip] <;> nlinarith [congrArg (fun x : ℝ => h*x) hh]
+  have hz : (h-1)*(h+1) = 0 := by nlinarith
+  have hc : h = 1 ∨ h = -1 := by
+    rcases mul_eq_zero.mp hz with hp | hm
+    · exact Or.inl (by linarith)
+    · exact Or.inr (by linarith)
+  rcases hc with rfl | rfl <;> ext <;> norm_num [upper,lower,mul,flip]
 
 theorem invertDilation (k : ℝ) :
     mul (mul (flip 1) (A k)) (flip (-1)) = ⟨1,0,0,k⟩ := by
