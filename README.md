@@ -4,6 +4,7 @@ Proofs for numbered questions from [Unsolved Science](https://unsolvedscience.or
 
 | Source problem | Result | Official submission |
 | --- | --- | --- |
+| [FORM-21147 · Sensor capacity and majority error](solutions/FORM-21147/scaling-sensor-capacity/) | An explicit one-bit code gives the error exponent and resolves the growing-capacity transition. | [PR #3405](https://github.com/Okidoki9903/unsolved-science/pull/3405) |
 | [FORM-21213 · Cover definability](solutions/FORM-21213/cover-definability/) | Classifies when all three neighborhood definability predicates agree. | [PR #3404](https://github.com/Okidoki9903/unsolved-science/pull/3404) |
 | [FORM-21179 · Absorption and domination in de Bruijn digraphs](solutions/FORM-21179/debruijn-absorption/) | Decides equality for all parameters and gives closed formulas and a uniform divisibility obstruction. | [PR #3400](https://github.com/Okidoki9903/unsolved-science/pull/3400) |
 | [FORM-21914 · Permuted-square attractors](solutions/FORM-21914/permuted-square/) | Proves decimal convergence to 18, classifies square cycles in every base, and corrects the higher-power predictions. | [PR #3399](https://github.com/Okidoki9903/unsolved-science/pull/3399) |
