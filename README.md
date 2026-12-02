@@ -1,6 +1,6 @@
 # Verified Problem Solutions
 
-Proofs, counterexamples, and formal reductions for **164 open problems** across mathematics, theoretical computer science, and physics. Each entry links to a self-contained write-up, reproducible verification artifacts (Lean 4 formalizations and/or exact-arithmetic scripts), and the archived submission record.
+Proofs, counterexamples, and formal reductions for **165 open problems** across mathematics, theoretical computer science, and physics. Each entry links to a self-contained write-up, reproducible verification artifacts (Lean 4 formalizations and/or exact-arithmetic scripts), and the archived submission record.
 
 ## Selected Highlights
 
@@ -19,6 +19,7 @@ Full resolutions of open problems with self-contained scientific papers and repr
 
 | Source problem | Result | Official submission |
 | --- | --- | --- |
+| [PHYS-20269 · GPI vs. balanced outcomes and status-graph aggregation (Volchenkov 2026)](solutions/PHYS-20269/exchange-status-orders/) | Resolves Sec. 3.4 (matching invariance, path/K_{a,b} dichotomy) and Sec. 3.5 (PGM reversals & overlap defect); Lean 4 verified | [PR #3843](https://github.com/Okidoki9903/unsolved-science/pull/3843) |
 | [FORM-21828 · Yang–Chen–Shi / Rabago product-type difference system classification](solutions/FORM-21828/product-difference-classification/) | Exact iff periodicity criterion via multiplicative invariants; refutes Rabago Thm 1(i),(iii); Lean 4 verified | [PR #3841](https://github.com/Okidoki9903/unsolved-science/pull/3841) |
 | [FORM-21810 · Weak-* continuity of autocorrelation (Terauds 2013 Conjecture 4.1)](solutions/FORM-21810/autocorrelation-weak-star-disproof/) | Disproves Conjecture 4.1 and proves Def. 4.2 ill-defined for all d≥1, with Besicovitch B¹ repair; Lean 4 verified | [PR #3835](https://github.com/Okidoki9903/unsolved-science/pull/3835) |
 | [FORM-21169 · Condition (P)-covers of cyclic acts over infinite inverse monoids (Mahmoudi–Renshaw OP 2)](solutions/FORM-21169/polycyclic-inverse-monoid-p-cover-counterexample/) | Refutes Open Problem 2 via the polycyclic inverse monoid P₂ (infinite family of cyclic acts without (P)-covers); Lean 4 verified | [PR #3827](https://github.com/Okidoki9903/unsolved-science/pull/3827) |
