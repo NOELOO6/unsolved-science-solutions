@@ -1,6 +1,6 @@
 # Verified Problem Solutions
 
-Proofs, counterexamples, and formal reductions for **170 open problems** across mathematics, theoretical computer science, and physics. Each entry links to a self-contained write-up, reproducible verification artifacts (Lean 4 formalizations and/or exact-arithmetic scripts), and the archived submission record.
+Proofs, counterexamples, and formal reductions for **171 open problems** across mathematics, theoretical computer science, and physics. Each entry links to a self-contained write-up, reproducible verification artifacts (Lean 4 formalizations and/or exact-arithmetic scripts), and the archived submission record.
 
 ## Selected Highlights
 
@@ -19,6 +19,7 @@ Full resolutions of open problems with self-contained scientific papers and repr
 
 | Source problem | Result | Official submission |
 | --- | --- | --- |
+| [FORM-20696 · Ridge, lasso, and elastic-net mixtures of multiple regression equations (Yeleyko & Yarova 2025)](solutions/FORM-20696/regularized-regression-mixtures/) | Unified KKT theory, commutativity/non-commutativity witnesses, grouping bound, MSE window & example audit; Lean 4 verified | [PR #3962](https://github.com/Okidoki9903/unsolved-science/pull/3962) |
 | [FORM-21707 · Disproof of De Koninck–Kátai (2015) additive discrepancy conjecture for all bases q ≥ 2](solutions/FORM-21707/normal-number-additive-discrepancy-counterexample/) | Proves existence of irrational q-normal α and additive h with D ≥ 1 − 1/q for all N ≥ 1; Lean 4 verified | [PR #3960](https://github.com/Okidoki9903/unsolved-science/pull/3960) |
 | [FORM-21082 · Signed dense communities spectral bounds and tractable families (Ordozgoiti 2021)](solutions/FORM-21082/signed-graph-spectral-bounds/) | Deterministic OPT ≥ λ₁/√n bound, three o(√n) criteria, star-graph tightness, and balanced/-Kₙ families; Lean 4 verified | [PR #3958](https://github.com/Okidoki9903/unsolved-science/pull/3958) |
 | [FORM-20144 · Center-radius total order and Moore vs. gH/Bertoluzza interval metrics (Afzal et al. 2024)](solutions/FORM-20144/interval-order-metric-comparison/) | Resolves both open problems: total-order trapezoidal lift, universal d_M = d_{gH,∞} = d_{cr,1}, and sharp metric constants; Lean 4 verified | [PR #3957](https://github.com/Okidoki9903/unsolved-science/pull/3957) |
