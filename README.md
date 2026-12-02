@@ -1,6 +1,6 @@
 # Verified Problem Solutions
 
-Proofs, counterexamples, and formal reductions for **177 open problems** across mathematics, theoretical computer science, and physics. Each entry links to a self-contained write-up, reproducible verification artifacts (Lean 4 formalizations and/or exact-arithmetic scripts), and the archived submission record.
+Proofs, counterexamples, and formal reductions for **178 open problems** across mathematics, theoretical computer science, and physics. Each entry links to a self-contained write-up, reproducible verification artifacts (Lean 4 formalizations and/or exact-arithmetic scripts), and the archived submission record.
 
 ## Selected Highlights
 
@@ -19,6 +19,7 @@ Full resolutions of open problems with self-contained scientific papers and repr
 
 | Source problem | Result | Official submission |
 | --- | --- | --- |
+| [FORM-21552 · Free Knots: Minimality Non-Uniqueness, Non-Commutativity & Non-Invertibility (Fenn et al. 2014)](solutions/FORM-21552/free-knots-minimality-noncommutativity/) | Resolves Problems 51 (8-crossing & infinite 8+6r minimal pairs), 47(c) (rank-2 free submonoid & non-commutativity), and 47(a) (no inverse for bracket-detected long knots) in Lean 4.36 | [PR #3978](https://github.com/Okidoki9903/unsolved-science/pull/3978) |
 | [FORM-21098 · Stochastic Bounding Box #W[1]-Hardness & Non-FPT (Cabello MFCS 2020 §2)](solutions/FORM-21098/stochastic-bounding-box-w1-hardness/) | Proves #W[1]-hardness and decision non-FPT parameterized by dimension d (including constant p=1/2) via exact Multicolored k-Clique reduction (Lean 4.36) | [PR #3971](https://github.com/Okidoki9903/unsolved-science/pull/3971) |
 | [FORM-20446 · Bounded L-Index Logarithmic Derivative Counterexample (Skaskiv 2018 Problems 5 & 6)](solutions/FORM-20446/bounded-l-index-logarithmic-derivative-counterexample/) | Simultaneously refutes Problem 5 (Conjecture 2) and answers Problem 6 affirmatively via Jacobi theta product & strip weight L in Q (Lean 4.36) | [PR #3969](https://github.com/Okidoki9903/unsolved-science/pull/3969) |
 | [FORM-20408 · Hypercube 2-Subcube Turán Density Refutation (Baber–Talbot Q1.2)](solutions/FORM-20408/hypercube-2-subcube-turan-refutation/) | Refutes Question 1.2 of Baber & Talbot (arXiv:2310.18163 §1) for all $m \ge 7$ via explicit two-interval modular family: $\pi_2(3m+2) \ge 1 - \frac{1}{2abc} > 1 - \frac{1}{(m+1)^3}$ for all $m \ge 1$ (Lean 4.36) | Archived (§6 already merged on upstream main) |
