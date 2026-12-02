@@ -1,6 +1,6 @@
 # Verified Problem Solutions
 
-Proofs, counterexamples, and formal reductions for **175 open problems** across mathematics, theoretical computer science, and physics. Each entry links to a self-contained write-up, reproducible verification artifacts (Lean 4 formalizations and/or exact-arithmetic scripts), and the archived submission record.
+Proofs, counterexamples, and formal reductions for **176 open problems** across mathematics, theoretical computer science, and physics. Each entry links to a self-contained write-up, reproducible verification artifacts (Lean 4 formalizations and/or exact-arithmetic scripts), and the archived submission record.
 
 ## Selected Highlights
 
@@ -19,6 +19,7 @@ Full resolutions of open problems with self-contained scientific papers and repr
 
 | Source problem | Result | Official submission |
 | --- | --- | --- |
+| [FORM-20446 · Bounded L-Index Logarithmic Derivative Counterexample (Skaskiv 2018 Problems 5 & 6)](solutions/FORM-20446/bounded-l-index-logarithmic-derivative-counterexample/) | Simultaneously refutes Problem 5 (Conjecture 2) and answers Problem 6 affirmatively via Jacobi theta product & strip weight L in Q (Lean 4.36) | [PR #3969](https://github.com/Okidoki9903/unsolved-science/pull/3969) |
 | [FORM-20408 · Hypercube 2-Subcube Turán Density Refutation (Baber–Talbot Q1.2)](solutions/FORM-20408/hypercube-2-subcube-turan-refutation/) | Refutes Question 1.2 of Baber & Talbot (arXiv:2310.18163 §1) for all $m \ge 7$ via explicit two-interval modular family: $\pi_2(3m+2) \ge 1 - \frac{1}{2abc} > 1 - \frac{1}{(m+1)^3}$ for all $m \ge 1$ (Lean 4.36) | Archived (§6 already merged on upstream main) |
 | [ARXM-30109 · Paraparticle Algebras: Gradings, Braidings, R-Matrices & Bosonization (Kanakoglou 2012)](solutions/ARXM-30109/paraparticle-gradings-braidings/) | Exact iff grading/braiding classification (all 6 algebras), 2-rank obstruction, Yang-Jing uniqueness, Scheunert R-matrices, Radford-Majid bosonization & graded multinomial/Fock norms (Lean 4) | [PR #3967](https://github.com/Okidoki9903/unsolved-science/pull/3967) |
 | [FORM-20445 · n-Refined Neutrosophic Matrices & AH-Linear Transformations (Abobala 2021)](solutions/FORM-20445/n-refined-neutrosophic-matrices/) | Complete resolution of all 4 open questions (AH-linear classification, matrix bijection, eigenpair algorithm, diagonalization) + refutation of Thms 27 & 55(a) (Lean 4) | [PR #3966](https://github.com/Okidoki9903/unsolved-science/pull/3966) |
