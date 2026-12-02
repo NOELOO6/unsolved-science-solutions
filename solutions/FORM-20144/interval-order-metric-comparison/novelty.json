@@ -1,0 +1,27 @@
+{
+  "class": "new_result",
+  "searched": [
+    "mathlib",
+    "arxiv",
+    "openalex",
+    "unsolved-science-catalog"
+  ],
+  "claim_delta": "Provides the first machine-checked Lean 4 resolution of both open problems in Afzal et al. (2024, Mathematics 12(3):382): lifts weighted (h1,h2)-Godunova-Levin trapezoidal Theorem 8 to compact intervals under Bhunia-Samanta center-radius total order (proving inclusion-order failure and necessity of radius bounds), proves the universal triple identity d_M = d_{gH,inf} = d_{cr,1}, and establishes the sharp equivalence hierarchy across Moore, gH, Bertoluzza, and endpoint interval metrics.",
+  "prior_art": [
+    {
+      "source": "openalex",
+      "ref": "10.3390/math12030382",
+      "relation": "related"
+    },
+    {
+      "source": "other",
+      "ref": "Stefanini (2010), Fuzzy Sets and Systems 161(11):1564-1584",
+      "relation": "related"
+    },
+    {
+      "source": "other",
+      "ref": "Bhunia & Samanta (2014), Comput. Ind. Eng. 74:169-178",
+      "relation": "related"
+    }
+  ]
+}

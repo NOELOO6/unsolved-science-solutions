@@ -1,0 +1,8 @@
+{
+  "what": "Lifts a weighted interval trapezoidal bound from inclusion order to the center-radius total order and compares the Moore, generalized Hukuhara, and Bertoluzza interval metrics with sharp exact constants.",
+  "why_it_matters": "Researchers using interval analysis and numerical integration gain a verified total-order error bound plus exact proof that the Moore and supremum gH metrics coincide identically while the Bertoluzza metric is strictly smaller whenever radii differ.",
+  "honest_size": "brick",
+  "honest_size_reason": "Settles both open problems in Afzal et al. (2024) in Lean 4 with exact sharp equivalence constants and counterexamples for continuous interval weights.",
+  "if_scaled": "If extended to singular endpoint weights and higher-dimensional interval boxes, these formal bounds could help verify certified numerical quadrature and interval optimization routines.",
+  "limits": "Formalizes continuous (h1,h2)-Godunova-Levin weight functions on compact real intervals rather than improper singular weights or multi-dimensional interval domains."
+}
