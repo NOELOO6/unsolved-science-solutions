@@ -1,6 +1,6 @@
 # Verified Problem Solutions
 
-Proofs, counterexamples, and formal reductions for **153 open problems** across mathematics, theoretical computer science, and physics. Each entry links to a self-contained write-up, reproducible verification artifacts (Lean 4 formalizations and/or exact-arithmetic scripts), and the archived submission record.
+Proofs, counterexamples, and formal reductions for **154 open problems** across mathematics, theoretical computer science, and physics. Each entry links to a self-contained write-up, reproducible verification artifacts (Lean 4 formalizations and/or exact-arithmetic scripts), and the archived submission record.
 
 ## Selected Highlights
 
@@ -19,6 +19,7 @@ Full resolutions of open problems with self-contained scientific papers and repr
 
 | Source problem | Result | Official submission |
 | --- | --- | --- |
+| [FORM-20275 · Sharp C^1 linearization counterexamples in Hilbert spaces](solutions/FORM-20275/sharp-c1-linearization-counterexamples/) | Resolves Problem 1 (exact r=0 and two-band spectra) and the r=0 refinement of Problem 4; Lean 4 verified | [PR #3785](https://github.com/Okidoki9903/unsolved-science/pull/3785) |
 | [FORM-21877 · All 25 open problems in neutrosophic algebraic structures](solutions/FORM-21877/neutrosophic-algebraic-structures/) | Möbius isomorphism R_n(I) ≃ R^(n+1) resolves OP 1-25; Lean 4 verified | [PR #3778](https://github.com/Okidoki9903/unsolved-science/pull/3778) |
 | [PHYS-20921 · Relaxed fading thresholds for asymptotic p-stability of stochastic delay systems](solutions/PHYS-20921/relaxed-fading-p-stability/) | Replaces the integrability condition with the sharp net-drift divergence condition; Lean 4 verified | [PR #3775](https://github.com/Okidoki9903/unsolved-science/pull/3775) |
 | [FORM-21756 · Projection factorization criterion for dual quaternion and Clifford polynomials](solutions/FORM-21756/projection-factorization-criterion/) | Resolves Li–Scharler–Schröcker §6.5 (Eq. 11): twisted noncommutative Sylvester lemma, constructive Bézout–Euclidean unique lifting for $D_\alpha[\varepsilon][t]$ and $C\ell_{(p,q,1)}[t]$, and exact iff pairwise-coprime norm criterion for $\mathbb{DH}[t]$ and $\mathbb{DS}[t]$. | [PR #3766](https://github.com/Okidoki9903/unsolved-science/pull/3766) |
