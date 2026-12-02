@@ -1,0 +1,9 @@
+{
+  "class": "new_result",
+  "searched": ["mathlib", "arxiv", "openalex", "unsolved-science-catalog"],
+  "claim_delta": "Yeleyko and Yarova (2025) only treat least-squares mixtures and leave ridge, lasso and elastic-net mixtures open. We prove KKT optimality and uniqueness for lambda2 > 0, exact ridge commutativity on a shared design, explicit non-commutativity witnesses for lasso, elastic net and mixed-scale ridge, a mixture grouping bound, a ridge-beats-OLS MSE window, and audit the paper's example.",
+  "prior_art": [
+    {"source": "openalex", "ref": "https://doi.org/10.30970/ms.63.2.221-224", "relation": "related"},
+    {"source": "other", "ref": "Zou and Hastie 2005, JRSS-B 67(2), elastic net grouping effect", "relation": "related"}
+  ]
+}

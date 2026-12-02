@@ -1,0 +1,8 @@
+{
+  "what": "A checked math theory of how ridge, lasso and elastic-net fits behave when you blend per-regime regression models into one mixture, plus a check of the paper's worked example.",
+  "why_it_matters": "People who fit one model per regime and then average them now know exactly when averaging commutes with the fit, when it does not, and when a ridge blend has lower error than plain least squares.",
+  "honest_size": "brick",
+  "honest_size_reason": "Settles the stated open question at the level of exact finite-dimensional theory; it is not new statistics asymptotics.",
+  "if_scaled": "If extended to random designs, the same KKT and grouping tools could help give error rates for regularized regime mixtures in applied work.",
+  "limits": "Closed forms and the MSE window are for orthogonal designs; no asymptotic or random-design results, and mixing weights are taken as known."
+}
