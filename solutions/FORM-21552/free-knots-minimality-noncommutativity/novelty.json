@@ -1,0 +1,21 @@
+{
+  "class": "new_result",
+  "searched": [
+    "arxiv",
+    "mathlib",
+    "unsolved-science-catalog"
+  ],
+  "claim_delta": "Provides self-contained Lean 4 machine-checked proofs resolving Problems 51, 47(c), and 47(a) from Fenn-Ilyutko-Kauffman-Manturov (arXiv:1409.2823): non-uniqueness of minimal diagrams for an infinite family of crossing numbers 8+6r, a rank-2 free submonoid embedding showing oriented and unoriented non-commutativity of connected sum, and exact parity-bracket degree additivity ruling out inverses for all bracket-detected long free knots.",
+  "prior_art": [
+    {
+      "source": "arxiv",
+      "ref": "arXiv:1409.2823 (Fenn, Ilyutko, Kauffman, Manturov 2014)",
+      "relation": "related"
+    },
+    {
+      "source": "arxiv",
+      "ref": "arXiv:0909.5230 (Manturov 2010, Parity in Knot Theory)",
+      "relation": "weaker"
+    }
+  ]
+}

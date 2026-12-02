@@ -1,0 +1,8 @@
+{
+  "what": "Proves in Lean 4 that free knots can have multiple distinct minimal diagrams at infinitely many crossing counts, that long free knot sum is not commutative, and that bracket-detected long knots have no inverse.",
+  "why_it_matters": "Clarifies the basic algebra and minimality structure of free knots, a core combinatorial model underlying virtual knot theory and flat Gauss diagrams, and supplies a reusable machine-checked parity-bracket toolkit in Lean 4.",
+  "honest_size": "wall",
+  "honest_size_reason": "Builds full combinatorial Reidemeister theory, R2 confluence, Universal Oddness, and parity-bracket multiplicativity in Lean 4 to resolve Problems 51, 47(c), and 47(a).",
+  "if_scaled": "If extended to non-orientable surfaces, multi-component free links, and higher parity invariants, this formal framework could help analyze open questions on prime factorization, invertibility of bracket-trivial knots, and cobordism invariants in virtual knot theory.",
+  "limits": "For Problem 47(a), the no-inverse theorem covers all bracket-detected long free knots; invertibility of hypothetical nontrivial long free knots whose parity bracket equals the unknot remains open, as do other sub-problems in arXiv:1409.2823."
+}
