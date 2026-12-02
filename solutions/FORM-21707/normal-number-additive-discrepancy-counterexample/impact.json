@@ -1,0 +1,8 @@
+{
+  "what": "Disproves a 2015 number theory conjecture by showing that for every base q >= 2, some q-normal real number fails uniform discrepancy with a fixed additive shift.",
+  "why_it_matters": "Clarifies the gap between q-normality and uniform discrepancy over all additive functions, showing researchers why q-normality alone cannot certify an explicit witness.",
+  "honest_size": "wall",
+  "honest_size_reason": "Settles the open conjecture in all bases q >= 2 with a complete Lean 4 proof, while leaving the separate constructive problem open.",
+  "if_scaled": "If extended with explicit deterministic digit constructions or stronger discrepancy tools, this prime-power coupling method could help classify which q-normal numbers avoid additive correlations.",
+  "limits": "The counterexample uses Tychonoff compactness rather than a computable formula, and does not construct an explicit real number where the uniform limit vanishes."
+}

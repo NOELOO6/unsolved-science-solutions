@@ -1,0 +1,22 @@
+{
+  "class": "new_result",
+  "searched": [
+    "openalex",
+    "mathlib",
+    "unsolved-science-catalog",
+    "annales-univ-sci-budapest"
+  ],
+  "claim_delta": "Disproves De Koninck and Katai's 2015 conjecture (p. 229) for every integer base q >= 2 by proving the existence of an irrational q-normal number alpha and a fixed additive function h with discrepancy D(h(1)+q*alpha, ..., h(N)+q^N*alpha) >= 1 - 1/q for all N >= 1, verified in Lean 4.",
+  "prior_art": [
+    {
+      "source": "openalex",
+      "ref": "https://doi.org/10.71352/ac.44.227",
+      "relation": "related"
+    },
+    {
+      "source": "openalex",
+      "ref": "https://doi.org/10.71352/ac.55.133",
+      "relation": "none_found"
+    }
+  ]
+}
