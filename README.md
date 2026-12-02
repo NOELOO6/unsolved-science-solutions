@@ -1,6 +1,6 @@
 # Verified Problem Solutions
 
-Proofs, counterexamples, and formal reductions for **151 open problems** across mathematics, theoretical computer science, and physics. Each entry links to a self-contained write-up, reproducible verification artifacts (Lean 4 formalizations and/or exact-arithmetic scripts), and the archived submission record.
+Proofs, counterexamples, and formal reductions for **152 open problems** across mathematics, theoretical computer science, and physics. Each entry links to a self-contained write-up, reproducible verification artifacts (Lean 4 formalizations and/or exact-arithmetic scripts), and the archived submission record.
 
 ## Selected Highlights
 
@@ -19,6 +19,7 @@ Full resolutions of open problems with self-contained scientific papers and repr
 
 | Source problem | Result | Official submission |
 | --- | --- | --- |
+| [PHYS-20921 · Relaxed fading thresholds for asymptotic p-stability of stochastic delay systems](solutions/PHYS-20921/relaxed-fading-p-stability/) | Replaces the integrability condition with the sharp net-drift divergence condition; Lean 4 verified | [PR #3775](https://github.com/Okidoki9903/unsolved-science/pull/3775) |
 | [FORM-21756 · Projection factorization criterion for dual quaternion and Clifford polynomials](solutions/FORM-21756/projection-factorization-criterion/) | Resolves Li–Scharler–Schröcker §6.5 (Eq. 11): twisted noncommutative Sylvester lemma, constructive Bézout–Euclidean unique lifting for $D_\alpha[\varepsilon][t]$ and $C\ell_{(p,q,1)}[t]$, and exact iff pairwise-coprime norm criterion for $\mathbb{DH}[t]$ and $\mathbb{DS}[t]$. | [PR #3766](https://github.com/Okidoki9903/unsolved-science/pull/3766) |
 | [PHYS-20897 · Non-elementarity of Shaikhet’s multi-delay stability integral](solutions/PHYS-20897/shaikhet-multi-delay-integral/) | Proves exact nonzero $(p+q+1)$-st derivative jumps $4(-1)^{q+1} q^{p+q+1} B_1^q B_2^p$ across every dense rational resonance for every $m \ge 2$, ruling out any elementary, analytic, or piecewise-smooth closed form (with biquadratic BVP on $\tau_2 = 2\tau_1$). | [PR #3763](https://github.com/Okidoki9903/unsolved-science/pull/3763) |
 | [FORM-20339 · Six open problem families in elementary geometry](solutions/FORM-20339/elementary-geometry-open-problems/) | Resolves Smarandache Open Problems 1, 2, 3, 4, 8, and 9 in arbitrary inner-product spaces: homological projection cycles, sharp ellipsoscribed concurrence $2\lfloor n/2 \rfloor$, $d$-simplex/square cevian minima, Stewart normal form, ellipse bound $2b\cos(\pi/n)$, and 3D sphere/ellipsoid loci + Veronese non-conic refutation. | [PR #3757](https://github.com/Okidoki9903/unsolved-science/pull/3757) |
