@@ -1,0 +1,9 @@
+{
+  "class": "new_result",
+  "searched": ["mathlib", "arxiv", "openalex", "unsolved-science-catalog"],
+  "claim_delta": "Ordozgoiti (2021) Problems 4-5 are open characterizations. We give partial answers: a deterministic constant-1 bound OPT >= lambda1/sqrt(n) (vs randomized Omega form of Bonchi et al.), three sufficient criteria for OPT = lambda1/o(sqrt n) (flat eigenvector, sparse support, max degree o(sqrt n)), exact star-graph tightness, and tractable balanced and -K_n families.",
+  "prior_art": [
+    {"source": "other", "ref": "Ordozgoiti 2021, TEMat monograficos 2, 215-218", "relation": "related"},
+    {"source": "arxiv", "ref": "Bonchi et al. 2019, Discovering polarized communities in signed networks", "relation": "weaker"}
+  ]
+}

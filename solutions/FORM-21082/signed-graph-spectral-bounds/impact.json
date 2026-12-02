@@ -1,0 +1,8 @@
+{
+  "what": "Checked bounds showing when the best signed community score is close to the top eigenvalue, with a star graph showing the general bound is tight.",
+  "why_it_matters": "People who use spectral methods to find polarized groups in signed networks get clear graph conditions under which the eigenvector method loses little, plus easy cases that can be handled fast.",
+  "honest_size": "brick",
+  "honest_size_reason": "Gives sufficient conditions and tight examples for two open characterization problems, not a full if-and-only-if answer.",
+  "if_scaled": "If extended to a full dichotomy, these criteria could help decide in advance which signed networks permit fast near-optimal community search.",
+  "limits": "No full P vs NP-hard classification for Problem 4 and no necessary-and-sufficient condition for Problem 5; only sufficient criteria and specific families."
+}
