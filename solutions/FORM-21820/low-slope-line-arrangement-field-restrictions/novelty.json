@@ -1,0 +1,27 @@
+{
+  "class": "new_result",
+  "searched": [
+    "arxiv",
+    "openalex",
+    "mathlib",
+    "unsolved-science-catalog"
+  ],
+  "claim_delta": "Resolves Question 6 of Urzua (2022) on projective line arrangements with logarithmic Chern slope c1^2 / c2 < 2 by proving the exact Chern excess identity c1^2 - 2*c2 = 3 - d + sum_{m>=3}(m-2)t_m, a general Veronese slope-lowering embedding theorem over every infinite field (showing all line-arrangement field restrictions and Mnev-universal classification complexity persist below slope 2), and four explicit low-slope arrangements separating char 2, char != 2, C vs R, and R vs Q in Lean 4.",
+  "prior_art": [
+    {
+      "source": "other",
+      "ref": "Urzua 2022, Proyecciones J. Math. 41(2), 517-536, Question 6 (p. 527)",
+      "relation": "weaker"
+    },
+    {
+      "source": "arxiv",
+      "ref": "arXiv:1805.00990 (Eterovic-Figueroa-Urzua 2019, geography of line arrangements)",
+      "relation": "related"
+    },
+    {
+      "source": "mathlib",
+      "ref": "Mathlib v4.36.0 (no projective line arrangement Chern slope modules)",
+      "relation": "none_found"
+    }
+  ]
+}

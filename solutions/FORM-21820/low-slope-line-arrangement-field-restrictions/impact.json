@@ -1,0 +1,8 @@
+{
+  "what": "Shows that every finite projective line arrangement over an infinite field embeds into one with Chern slope below 2 without changing triple or higher points, and gives four explicit low-slope examples separating fields, all checked in Lean 4.",
+  "why_it_matters": "Answers Question 6 of Giancarlo Urzua (2022) by showing that field restrictions and classification hardness do not disappear below Chern slope 2, contrasting with classic bounds above slope 2.",
+  "honest_size": "wall",
+  "honest_size_reason": "Completely answers both the field-restriction and classification parts of Question 6 of Urzua (2022) with a general embedding theorem and four explicit field-separating witnesses in Lean 4.",
+  "if_scaled": "If extended to finite fields with sharp size bounds or to numerical slope sets, this Veronese extension method could help map which rational Chern slopes occur over small fields or with bounded line counts.",
+  "limits": "Addresses Question 6 of Urzua (2022) and combinatorial incidence realizations; does not resolve Questions 1-5 or 7-11, does not separate the raw set of rational slope numbers over infinite fields, and assumes infinite fields in the general embedding."
+}
