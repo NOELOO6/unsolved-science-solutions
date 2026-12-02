@@ -1,0 +1,16 @@
+{
+  "class": "new_result",
+  "searched": [
+    "openalex",
+    "mathlib",
+    "unsolved-science-catalog"
+  ],
+  "claim_delta": "Simultaneously refutes Problem 5 (Conjecture 2) and answers Problem 6 affirmatively in Skaskiv (2018, Mat. Stud. 49(1):109-112) using an explicit Jacobi theta infinite product and two-level strip weight L in class Q, machine-checked in Lean 4.36.",
+  "prior_art": [
+    {
+      "source": "other",
+      "ref": "doi:10.15330/ms.49.1.109-112 (Skaskiv 2018, Problems 5 and 6)",
+      "relation": "stronger"
+    }
+  ]
+}

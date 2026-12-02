@@ -1,0 +1,8 @@
+{
+  "what": "Constructs an explicit entire function and continuous positive weight L showing that a uniform logarithmic-derivative bound outside large zero discs does not imply bounded L-index.",
+  "why_it_matters": "Shows that the sharp radius threshold in Bandura and Skaskiv's criterion for bounded L-index cannot be dropped, guiding complex analysts studying entire functions and linear PDEs.",
+  "honest_size": "brick",
+  "honest_size_reason": "Settles two explicit open questions from Skaskiv (2018) with one concrete analytic counterexample fully verified in Lean 4.",
+  "if_scaled": "If extended to smooth weights or higher-dimensional directional index classes, similar quasi-periodic theta constructions could help test sharpness of other index criteria in several complex variables.",
+  "limits": "Addresses Problems 5 and 6 of Skaskiv (2018) in dimension n = 1 (which directly refutes the universal Conjecture 2 and lifts cylindrically to any n >= 1); other survey problems remain open."
+}
