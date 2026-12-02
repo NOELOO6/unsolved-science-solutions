@@ -1,0 +1,27 @@
+{
+  "class": "new_result",
+  "searched": [
+    "arxiv",
+    "openalex",
+    "mathlib",
+    "unsolved-science-catalog"
+  ],
+  "claim_delta": "Proves #W[1]-hardness of expected axis-aligned bounding-box volume and decision W[1]-hardness under parameterized Turing reductions when parameterized by dimension d, resolving the FPT vs W[1]-hardness question of Cabello (MFCS 2020, Section 2) via an exact base-B grid-cell inclusion-exclusion reduction from Multicolored k-Clique, Boolean-lattice Mobius inversion, adaptive binary search over threshold queries, and constant p=1/2 duplication, fully verified in Lean 4.",
+  "prior_art": [
+    {
+      "source": "other",
+      "ref": "Cabello (MFCS 2020, LIPIcs 170, 2:1-2:6, doi:10.4230/LIPIcs.MFCS.2020.2)",
+      "relation": "weaker"
+    },
+    {
+      "source": "other",
+      "ref": "Tsirogiannis, Staals, Pellissier (ACM JEA 2018, O(n^{d-1} log n) algorithm)",
+      "relation": "related"
+    },
+    {
+      "source": "mathlib",
+      "ref": "Mathlib v4.36.0 (no parameterized complexity or stochastic bounding-box modules)",
+      "relation": "none_found"
+    }
+  ]
+}

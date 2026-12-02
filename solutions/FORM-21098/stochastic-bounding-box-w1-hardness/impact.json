@@ -1,0 +1,8 @@
+{
+  "what": "Shows that computing or testing the expected volume of a random point set's bounding box is W[1]-hard in the dimension d, ruling out fixed-parameter tractable algorithms unless FPT equals W[1], even with uniform probability 1/2, checked in Lean 4.",
+  "why_it_matters": "Answers Sergio Cabello's MFCS 2020 Section 2 open question on how the cost of stochastic bounding-box volume scales with dimension d, explaining why known algorithms take n to the power of d-1 time.",
+  "honest_size": "wall",
+  "honest_size_reason": "Resolves Cabello's main parameterized complexity question for Stochastic Bounding Box with a self-contained Lean 4 formal proof covering exact counting, threshold decision, and p = 1/2.",
+  "if_scaled": "If extended to single-query many-one reductions or approximation ratios, these gadgets could help clarify whether fast randomized approximation schemes exist in moderate dimension or whether hardness persists under approximation.",
+  "limits": "Uses parameterized Turing reductions (not single-query many-one reductions) for the decision problem, treats exact volume rather than multiplicative approximation, and does not address Sections 3 or 4 of Cabello (2020)."
+}
