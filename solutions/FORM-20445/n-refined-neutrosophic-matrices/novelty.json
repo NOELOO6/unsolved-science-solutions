@@ -1,0 +1,22 @@
+{
+  "class": "new_result",
+  "searched": [
+    "mathlib",
+    "arxiv",
+    "openalex",
+    "unsolved-science-catalog"
+  ],
+  "claim_delta": "Completely resolves all four open questions in Abobala (2021, hal-03222504) for arbitrary n-refined neutrosophic rings R_n(I) via the explicit ring isomorphism R_n(I) ≃+* R^{n+1}: characterizes full n-refined AH-linear maps and matrix representations (n=2 and all n), gives the exact regular and weak eigenvalue/eigenvector algorithms with sharp bound m^{n+1}, proves the necessary and sufficient diagonalization criterion, and refutes false Theorems 27 and 55(a).",
+  "prior_art": [
+    {
+      "source": "other",
+      "ref": "Abobala (2021), HAL hal-03222504",
+      "relation": "related"
+    },
+    {
+      "source": "other",
+      "ref": "Smarandache & Abobala (2020), Int. J. Neutrosophic Sci. 6:83-90",
+      "relation": "weaker"
+    }
+  ]
+}

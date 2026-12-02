@@ -1,0 +1,8 @@
+{
+  "what": "Characterizes n-refined neutrosophic linear maps, matrix representations, regular and weak eigenpairs, and exact diagonalization criteria for all n, while disproving two flawed theorems in Abobala (2021).",
+  "why_it_matters": "Algebraists and researchers working on neutrosophic linear algebra get an exact reduction to classical matrix algebra over R^{n+1}, removing basis and determinant invertibility errors from the survey literature.",
+  "honest_size": "wall",
+  "honest_size_reason": "Resolves all four open questions for every n >= 0 and every commutative ring or field, plus formally refutes and corrects Theorems 27 and 55(a).",
+  "if_scaled": "If extended to alternative non-idempotent indeterminacy laws such as cyclic refined neutrosophic rings, this coordinate-splitting method could help classify broader classes of neutrosophic matrix algebras.",
+  "limits": "Applies to the Smarandache-Abobala idempotent-minimum law I_i * I_j = I_{min(i,j)} from Abobala (2021) and does not cover alternative cyclic multiplication rules."
+}
