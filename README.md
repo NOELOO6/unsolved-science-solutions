@@ -1,6 +1,6 @@
 # Verified Problem Solutions
 
-Proofs, counterexamples, and formal reductions for **167 open problems** across mathematics, theoretical computer science, and physics. Each entry links to a self-contained write-up, reproducible verification artifacts (Lean 4 formalizations and/or exact-arithmetic scripts), and the archived submission record.
+Proofs, counterexamples, and formal reductions for **168 open problems** across mathematics, theoretical computer science, and physics. Each entry links to a self-contained write-up, reproducible verification artifacts (Lean 4 formalizations and/or exact-arithmetic scripts), and the archived submission record.
 
 ## Selected Highlights
 
@@ -19,6 +19,7 @@ Full resolutions of open problems with self-contained scientific papers and repr
 
 | Source problem | Result | Official submission |
 | --- | --- | --- |
+| [FORM-20144 · Center-radius total order and Moore vs. gH/Bertoluzza interval metrics (Afzal et al. 2024)](solutions/FORM-20144/interval-order-metric-comparison/) | Resolves both open problems: total-order trapezoidal lift, universal d_M = d_{gH,∞} = d_{cr,1}, and sharp metric constants; Lean 4 verified | [PR #3957](https://github.com/Okidoki9903/unsolved-science/pull/3957) |
 | [PHYS-20065 · Anti-windup STA/GSTA stability, step-fault recovery & SMC separation](solutions/PHYS-20065/smc-ftc-stability/) | Resolves all three open problems of Zenteno-Torres et al. (2021) via common Moreno-Osorio Lyapunov function & counterexamples; Lean 4 verified | [PR #3954](https://github.com/Okidoki9903/unsolved-science/pull/3954) |
 | [FORM-20745 · Generator bias monotonicity for nilpotent, pronilpotent, Frobenius & Sym(4) groups](solutions/FORM-20745/generator-bias-monotonicity/) | Resolves Q1 (all f-divergences) for all nilpotent/pronilpotent groups + coprime products + combinatorial barriers; Lean 4 verified | [PR #3852](https://github.com/Okidoki9903/unsolved-science/pull/3852) |
 | [PHYS-20269 · GPI vs. balanced outcomes and status-graph aggregation (Volchenkov 2026)](solutions/PHYS-20269/exchange-status-orders/) | Resolves Sec. 3.4 (matching invariance, path/K_{a,b} dichotomy) and Sec. 3.5 (PGM reversals & overlap defect); Lean 4 verified | [PR #3843](https://github.com/Okidoki9903/unsolved-science/pull/3843) |
