@@ -1,6 +1,6 @@
 # Verified Problem Solutions
 
-Proofs, counterexamples, and formal reductions for **162 open problems** across mathematics, theoretical computer science, and physics. Each entry links to a self-contained write-up, reproducible verification artifacts (Lean 4 formalizations and/or exact-arithmetic scripts), and the archived submission record.
+Proofs, counterexamples, and formal reductions for **163 open problems** across mathematics, theoretical computer science, and physics. Each entry links to a self-contained write-up, reproducible verification artifacts (Lean 4 formalizations and/or exact-arithmetic scripts), and the archived submission record.
 
 ## Selected Highlights
 
@@ -19,6 +19,7 @@ Full resolutions of open problems with self-contained scientific papers and repr
 
 | Source problem | Result | Official submission |
 | --- | --- | --- |
+| [FORM-21810 · Weak-* continuity of autocorrelation (Terauds 2013 Conjecture 4.1)](solutions/FORM-21810/autocorrelation-weak-star-disproof/) | Disproves Conjecture 4.1 and proves Def. 4.2 ill-defined for all d≥1, with Besicovitch B¹ repair; Lean 4 verified | [PR #3835](https://github.com/Okidoki9903/unsolved-science/pull/3835) |
 | [FORM-21169 · Condition (P)-covers of cyclic acts over infinite inverse monoids (Mahmoudi–Renshaw OP 2)](solutions/FORM-21169/polycyclic-inverse-monoid-p-cover-counterexample/) | Refutes Open Problem 2 via the polycyclic inverse monoid P₂ (infinite family of cyclic acts without (P)-covers); Lean 4 verified | [PR #3827](https://github.com/Okidoki9903/unsolved-science/pull/3827) |
 | [FORM-21885 · Djakov–Mityagin Question 6 walk-sum identities and k=3 asymptotics](solutions/FORM-21885/djakov-mityagin-walks/) | Exact closed form for B(3,m), proves m³B(3,m)→3/8 (correcting Eq. 26/27); Lean 4 verified | [PR #3819](https://github.com/Okidoki9903/unsolved-science/pull/3819) |
 | [FORM-21826 · Weakly associative translative & homogeneous functions (Matkowski 2025)](solutions/FORM-21826/weakly-associative-translative/) | Resolves Eq. (7) for r≠1, homogeneous p≠1, polynomial Eq. (1), plus Remark 6/Cor. 3 audits & analytic families; Lean 4 verified | [PR #3817](https://github.com/Okidoki9903/unsolved-science/pull/3817) |
