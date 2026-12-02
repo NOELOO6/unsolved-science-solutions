@@ -1,6 +1,6 @@
 # Verified Problem Solutions
 
-Proofs, counterexamples, and formal reductions for **169 open problems** across mathematics, theoretical computer science, and physics. Each entry links to a self-contained write-up, reproducible verification artifacts (Lean 4 formalizations and/or exact-arithmetic scripts), and the archived submission record.
+Proofs, counterexamples, and formal reductions for **170 open problems** across mathematics, theoretical computer science, and physics. Each entry links to a self-contained write-up, reproducible verification artifacts (Lean 4 formalizations and/or exact-arithmetic scripts), and the archived submission record.
 
 ## Selected Highlights
 
@@ -19,6 +19,7 @@ Full resolutions of open problems with self-contained scientific papers and repr
 
 | Source problem | Result | Official submission |
 | --- | --- | --- |
+| [FORM-21707 · Disproof of De Koninck–Kátai (2015) additive discrepancy conjecture for all bases q ≥ 2](solutions/FORM-21707/normal-number-additive-discrepancy-counterexample/) | Proves existence of irrational q-normal α and additive h with D ≥ 1 − 1/q for all N ≥ 1; Lean 4 verified | [PR #3960](https://github.com/Okidoki9903/unsolved-science/pull/3960) |
 | [FORM-21082 · Signed dense communities spectral bounds and tractable families (Ordozgoiti 2021)](solutions/FORM-21082/signed-graph-spectral-bounds/) | Deterministic OPT ≥ λ₁/√n bound, three o(√n) criteria, star-graph tightness, and balanced/-Kₙ families; Lean 4 verified | [PR #3958](https://github.com/Okidoki9903/unsolved-science/pull/3958) |
 | [FORM-20144 · Center-radius total order and Moore vs. gH/Bertoluzza interval metrics (Afzal et al. 2024)](solutions/FORM-20144/interval-order-metric-comparison/) | Resolves both open problems: total-order trapezoidal lift, universal d_M = d_{gH,∞} = d_{cr,1}, and sharp metric constants; Lean 4 verified | [PR #3957](https://github.com/Okidoki9903/unsolved-science/pull/3957) |
 | [PHYS-20065 · Anti-windup STA/GSTA stability, step-fault recovery & SMC separation](solutions/PHYS-20065/smc-ftc-stability/) | Resolves all three open problems of Zenteno-Torres et al. (2021) via common Moreno-Osorio Lyapunov function & counterexamples; Lean 4 verified | [PR #3954](https://github.com/Okidoki9903/unsolved-science/pull/3954) |
