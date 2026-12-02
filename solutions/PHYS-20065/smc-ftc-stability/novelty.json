@@ -1,0 +1,27 @@
+{
+  "class": "new_result",
+  "searched": [
+    "mathlib",
+    "arxiv",
+    "openalex",
+    "unsolved-science-catalog"
+  ],
+  "claim_delta": "Proves a common time-independent Moreno-Osorio quadratic Lyapunov function with exact determinant identity det Q(mu) = mu*(2*mu_bar - mu) resolving finite-time stability of time-varying anti-windup STA and GSTA (Eqs. 56-57, 93), exposes a literal sign blow-up and three-solution algebraic-loop ill-posedness in Eq. (93), proves step-fault sliding loss plus dwell-time/hybrid recovery, and settles the observer-SMC separation principle via an explicit finite-time escape counterexample and a linear-growth Gronwall restoration theorem.",
+  "prior_art": [
+    {
+      "source": "openalex",
+      "ref": "10.3390/automation2010001",
+      "relation": "related"
+    },
+    {
+      "source": "other",
+      "ref": "Moreno & Osorio (2012), IEEE Trans. Autom. Control 57(4):1035-1040",
+      "relation": "weaker"
+    },
+    {
+      "source": "other",
+      "ref": "Seeber & Horn (2019), IEEE Control Syst. Lett. 3(3):715-720",
+      "relation": "related"
+    }
+  ]
+}

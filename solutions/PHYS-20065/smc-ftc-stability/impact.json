@@ -1,0 +1,8 @@
+{
+  "what": "Proves finite-time stability of anti-windup super-twisting controllers with time-varying weights, finds a sign error and multi-root bug in Eq. (93), shows continuous laws lose sliding on step faults, and gives both a blow-up example and a linear-growth separation bound.",
+  "why_it_matters": "Control engineers designing fault-tolerant systems for aircraft, ships, and robots gain explicit gain rules, a common Lyapunov proof for time-varying anti-windup weights, and clear safety bounds against saturation windup and observer transients.",
+  "honest_size": "wall",
+  "honest_size_reason": "Resolves all three open problems posed in Zenteno-Torres et al. (2021) for the canonical scalar channel with machine-checked Lean 4 proofs and exact counterexamples.",
+  "if_scaled": "If extended to coupled non-diagonal multivariable MIMO systems and Filippov differential inclusions, these Lyapunov and Gronwall bounds could help certify active sliding-mode fault-tolerant controllers in safety-critical aerospace and robotic hardware.",
+  "limits": "Formalizes classical non-crossing trajectory intervals rather than set-valued Filippov inclusions, requires a positive weight floor gamma_min > 0 and bounded perturbation rate L < gamma_min*k2, and treats the decoupled scalar channel rather than coupled MIMO invariant zeros."
+}
