@@ -1,0 +1,8 @@
+{
+  "what": "Builds an explicit family of 2-subcubes in the n-cube that avoids all d-subcubes and beats both prior lower bounds for every d = 3m + 2 with m >= 3, refuting Baber and Talbot's Question 1.2.",
+  "why_it_matters": "Improves the best known Turan density lower bounds for 2-subcubes in hypercubes by a factor approaching 27/16 in the missing fraction, helping extremal combinatorics researchers map the true threshold.",
+  "honest_size": "brick",
+  "honest_size_reason": "Refutes a concrete open density conjecture for an infinite family of parameters with an explicit finite-n construction verified in Lean 4.",
+  "if_scaled": "If extended to higher subcube dimensions k >= 3 or combined with more intervals, this asymmetric modular split could yield sharper lower bounds for general hypercube Turan densities.",
+  "limits": "Addresses only Section 1 Question 1.2 of arXiv:2310.18163v1 and gives lower bounds rather than exact values or matching upper bounds for pi_2(3m+2)."
+}
