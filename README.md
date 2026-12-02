@@ -1,6 +1,6 @@
 # Verified Problem Solutions
 
-Proofs, counterexamples, and formal reductions for **178 open problems** across mathematics, theoretical computer science, and physics. Each entry links to a self-contained write-up, reproducible verification artifacts (Lean 4 formalizations and/or exact-arithmetic scripts), and the archived submission record.
+Proofs, counterexamples, and formal reductions for **179 open problems** across mathematics, theoretical computer science, and physics. Each entry links to a self-contained write-up, reproducible verification artifacts (Lean 4 formalizations and/or exact-arithmetic scripts), and the archived submission record.
 
 ## Selected Highlights
 
@@ -19,6 +19,7 @@ Full resolutions of open problems with self-contained scientific papers and repr
 
 | Source problem | Result | Official submission |
 | --- | --- | --- |
+| [FORM-21820 · Low-Slope Projective Line Arrangements & Field Restrictions (Urzua 2022 Q6)](solutions/FORM-21820/low-slope-line-arrangement-field-restrictions/) | Proves exact Chern excess identity, general Veronese Slope-Lowering Theorem over infinite fields, and 4-way field separation below slope 2 (Lean 4.36) | [PR #3979](https://github.com/Okidoki9903/unsolved-science/pull/3979) |
 | [FORM-21552 · Free Knots: Minimality Non-Uniqueness, Non-Commutativity & Non-Invertibility (Fenn et al. 2014)](solutions/FORM-21552/free-knots-minimality-noncommutativity/) | Resolves Problems 51 (8-crossing & infinite 8+6r minimal pairs), 47(c) (rank-2 free submonoid & non-commutativity), and 47(a) (no inverse for bracket-detected long knots) in Lean 4.36 | [PR #3978](https://github.com/Okidoki9903/unsolved-science/pull/3978) |
 | [FORM-21098 · Stochastic Bounding Box #W[1]-Hardness & Non-FPT (Cabello MFCS 2020 §2)](solutions/FORM-21098/stochastic-bounding-box-w1-hardness/) | Proves #W[1]-hardness and decision non-FPT parameterized by dimension d (including constant p=1/2) via exact Multicolored k-Clique reduction (Lean 4.36) | [PR #3971](https://github.com/Okidoki9903/unsolved-science/pull/3971) |
 | [FORM-20446 · Bounded L-Index Logarithmic Derivative Counterexample (Skaskiv 2018 Problems 5 & 6)](solutions/FORM-20446/bounded-l-index-logarithmic-derivative-counterexample/) | Simultaneously refutes Problem 5 (Conjecture 2) and answers Problem 6 affirmatively via Jacobi theta product & strip weight L in Q (Lean 4.36) | [PR #3969](https://github.com/Okidoki9903/unsolved-science/pull/3969) |
