@@ -1,0 +1,32 @@
+{
+  "class": "new_result",
+  "searched": [
+    "arxiv",
+    "openalex",
+    "mathlib",
+    "unsolved-science-catalog"
+  ],
+  "claim_delta": "Proves the exact iff classification of generator-homogeneous abelian gradings and primitive braided Hopf structures on all six quotient paraparticle algebras (P_B, P_F, P_BF, P_FB, SCR, SAR), establishes the 2-rank surjection obstruction and uniqueness on the Yang-Jing grading, classifies all 16 Scheunert R-matrices on k[Z_2 x Z_2] (with a 4-term non-triangular witness for P_FB/SCR), constructs the Radford-Majid bosonization for all six regimes, and proves the §4.2 anticommuting/nilpotent multinomial and order-p Fock norm identities in Lean 4.",
+  "prior_art": [
+    {
+      "source": "arxiv",
+      "ref": "arXiv:1210.2348v1 (Kanakoglou 2012, Symmetry 4(4), 564-588)",
+      "relation": "weaker"
+    },
+    {
+      "source": "arxiv",
+      "ref": "arXiv:0912.1070 (Kanakoglou-Daskaloyannis 2009)",
+      "relation": "related"
+    },
+    {
+      "source": "openalex",
+      "ref": "Toppan 2021, J. Phys. A 54, 115203 (Z_2 x Z_2-graded parastatistics)",
+      "relation": "related"
+    },
+    {
+      "source": "mathlib",
+      "ref": "Mathlib v4.36.0 (no paraparticle algebra or braided Green ansatz modules)",
+      "relation": "none_found"
+    }
+  ]
+}

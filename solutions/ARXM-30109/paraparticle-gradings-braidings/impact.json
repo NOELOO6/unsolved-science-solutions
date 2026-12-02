@@ -1,0 +1,8 @@
+{
+  "what": "Gives an exact test for when six mixed paraparticle algebras permit abelian group gradings, braided coproducts, universal R-matrices, and ordinary bosonized Hopf algebras, plus closed-form anticommuting multinomial and Fock norm formulas, all checked in Lean 4.",
+  "why_it_matters": "Answers Kanakoglou's open questions on which groups and braidings work for mixed paraparticles, rules out all cyclic groups for P_BF and SAR, finds a non-triangular R-matrix for P_FB, and fixes a sign error in Table 1 of the source paper.",
+  "honest_size": "wall",
+  "honest_size_reason": "Resolves all three algebraic objectives of Module 1 for generator-homogeneous abelian gradings and the Module 2 anticommuting/nilpotent multinomial and Fock norm identities with a machine-checked Lean 4 proof.",
+  "if_scaled": "If extended beyond generator-homogeneous abelian gradings and single-mode norms, these methods could help classify non-abelian braidings, decompose general multimode Fock spaces, and study spectra of paraparticle Jaynes-Cummings models.",
+  "limits": "Assumes abelian grading groups, generator-homogeneous gradings, and primitive braided generators; does not treat non-abelian gradings, general multimode (m, n) Fock space decompositions, or the Section 5 physical Hamiltonians."
+}
