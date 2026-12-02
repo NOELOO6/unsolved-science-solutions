@@ -1,6 +1,6 @@
 # Verified Problem Solutions
 
-Proofs, counterexamples, and formal reductions for **155 open problems** across mathematics, theoretical computer science, and physics. Each entry links to a self-contained write-up, reproducible verification artifacts (Lean 4 formalizations and/or exact-arithmetic scripts), and the archived submission record.
+Proofs, counterexamples, and formal reductions for **156 open problems** across mathematics, theoretical computer science, and physics. Each entry links to a self-contained write-up, reproducible verification artifacts (Lean 4 formalizations and/or exact-arithmetic scripts), and the archived submission record.
 
 ## Selected Highlights
 
@@ -19,6 +19,7 @@ Full resolutions of open problems with self-contained scientific papers and repr
 
 | Source problem | Result | Official submission |
 | --- | --- | --- |
+| [FORM-20124 · Open Problems 1a, 3a–3c, and 5/5b on GKK τ-matrices](solutions/FORM-20124/gkk-tau-counterexamples/) | Sharp n≤3 Newton proof and explicit integer GKK τ counterexamples B4, B5, S5; Lean 4 verified | [PR #3795](https://github.com/Okidoki9903/unsolved-science/pull/3795) |
 | [FORM-21942 · All 25 open problems in neutrosophic ring theory](solutions/FORM-21942/neutrosophic-ring-theory/) | Splitting isomorphism R_n(I) ≃ R^(n+1) resolves OP 1-25; Lean 4 verified | [PR #3790](https://github.com/Okidoki9903/unsolved-science/pull/3790) |
 | [FORM-20275 · Sharp C^1 linearization counterexamples in Hilbert spaces](solutions/FORM-20275/sharp-c1-linearization-counterexamples/) | Resolves Problem 1 (exact r=0 and two-band spectra) and the r=0 refinement of Problem 4; Lean 4 verified | [PR #3785](https://github.com/Okidoki9903/unsolved-science/pull/3785) |
 | [FORM-21877 · All 25 open problems in neutrosophic algebraic structures](solutions/FORM-21877/neutrosophic-algebraic-structures/) | Möbius isomorphism R_n(I) ≃ R^(n+1) resolves OP 1-25; Lean 4 verified | [PR #3778](https://github.com/Okidoki9903/unsolved-science/pull/3778) |
