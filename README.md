@@ -1,6 +1,6 @@
 # Verified Problem Solutions
 
-Proofs, counterexamples, and formal reductions for **158 open problems** across mathematics, theoretical computer science, and physics. Each entry links to a self-contained write-up, reproducible verification artifacts (Lean 4 formalizations and/or exact-arithmetic scripts), and the archived submission record.
+Proofs, counterexamples, and formal reductions for **159 open problems** across mathematics, theoretical computer science, and physics. Each entry links to a self-contained write-up, reproducible verification artifacts (Lean 4 formalizations and/or exact-arithmetic scripts), and the archived submission record.
 
 ## Selected Highlights
 
@@ -19,6 +19,7 @@ Full resolutions of open problems with self-contained scientific papers and repr
 
 | Source problem | Result | Official submission |
 | --- | --- | --- |
+| [FORM-21555 · Dense-range homomorphisms for pseudo-amenable Banach algebras (Zhang Q8)](solutions/FORM-21555/dense-range-pseudo-amenability-counterexample/) | Refutes Q8 across all six pseudo-amenability/contractibility classes with 3 sharp companion theorems; Lean 4 verified | [PR #3814](https://github.com/Okidoki9903/unsolved-science/pull/3814) |
 | [FORM-20501 · Third-order rational difference boundedness (Ladas–Lugo–Palladino Conjecture 8)](solutions/FORM-20501/rational-system-boundedness-conjecture/) | Proves boundedness iff β = γ for all α,β,γ ≥ 0 (plus Conjectures 2 & 3 diagonal); Lean 4 verified | [PR #3807](https://github.com/Okidoki9903/unsolved-science/pull/3807) |
 | [PHYS-20931 · Hurwitz coefficient-wise polynomial mappings (Blondel–Megretski Problem 1.1)](solutions/PHYS-20931/hurwitz-coefficient-maps/) | Disproves Problem 3 conjecture; all-degree monomial necessity, Schur disproof, and SPR_0 results; Lean 4 verified | [PR #3802](https://github.com/Okidoki9903/unsolved-science/pull/3802) |
 | [FORM-20124 · Open Problems 1a, 3a–3c, and 5/5b on GKK τ-matrices](solutions/FORM-20124/gkk-tau-counterexamples/) | Sharp n≤3 Newton proof and explicit integer GKK τ counterexamples B4, B5, S5; Lean 4 verified | [PR #3795](https://github.com/Okidoki9903/unsolved-science/pull/3795) |
