@@ -1,0 +1,8 @@
+{
+  "what": "Establishes exact convergence rates for the exterior Robin problem on the 3D sphere and proves that the resolvent link between an operator and its inverse or Drazin inverse holds without any semigroup.",
+  "why_it_matters": "Helps analysts and PDE researchers study boundary convergence and ergodic rates for non-semigroup and singular linear operators using direct spectral and resolvent methods.",
+  "honest_size": "brick",
+  "honest_size_reason": "Resolves both explicit open questions in Section 3 of Butzer and Stens (2019) in a self-contained Lean 4 proof for spherical harmonics and general linear operators.",
+  "if_scaled": "If extended to non-spherical domains or non-self-adjoint operators without a direct-sum kernel splitting, these spectral and Drazin links could help classify boundary rates for wider classes of PDEs.",
+  "limits": "Models L2(S2) in the spherical-harmonic basis, excludes resonant Robin parameters where the denominator vanishes, and requires a commuting Drazin splitting in the non-injective case."
+}

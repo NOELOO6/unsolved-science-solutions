@@ -1,0 +1,22 @@
+{
+  "class": "new_result",
+  "searched": [
+    "arxiv",
+    "openalex",
+    "mathlib",
+    "unsolved-science-catalog"
+  ],
+  "claim_delta": "Proves the full six-way approximation and ergodic equivalence (with sharp dyadic witnesses) for the non-semigroup exterior Robin problem in Section 3 of Butzer and Stens (2019, arXiv:1901.04450v1), plus general non-semigroup resolvent interconnection theorems for injective, a-Drazin, and ascent-k Drazin inverses, all machine-checked in Lean 4.36.",
+  "prior_art": [
+    {
+      "source": "arxiv",
+      "ref": "arXiv:1901.04450v1 (Butzer and Stens 2019)",
+      "relation": "stronger"
+    },
+    {
+      "source": "openalex",
+      "ref": "W2909175540 (0 citations)",
+      "relation": "none_found"
+    }
+  ]
+}
