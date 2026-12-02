@@ -1,6 +1,6 @@
 # Verified Problem Solutions
 
-Proofs, counterexamples, and formal reductions for **149 open problems** across mathematics, theoretical computer science, and physics. Each entry links to a self-contained write-up, reproducible verification artifacts (Lean 4 formalizations and/or exact-arithmetic scripts), and the archived submission record.
+Proofs, counterexamples, and formal reductions for **150 open problems** across mathematics, theoretical computer science, and physics. Each entry links to a self-contained write-up, reproducible verification artifacts (Lean 4 formalizations and/or exact-arithmetic scripts), and the archived submission record.
 
 ## Selected Highlights
 
@@ -19,6 +19,7 @@ Full resolutions of open problems with self-contained scientific papers and repr
 
 | Source problem | Result | Official submission |
 | --- | --- | --- |
+| [PHYS-20897 · Non-elementarity of Shaikhet’s multi-delay stability integral](solutions/PHYS-20897/shaikhet-multi-delay-integral/) | Proves exact nonzero $(p+q+1)$-st derivative jumps $4(-1)^{q+1} q^{p+q+1} B_1^q B_2^p$ across every dense rational resonance for every $m \ge 2$, ruling out any elementary, analytic, or piecewise-smooth closed form (with biquadratic BVP on $\tau_2 = 2\tau_1$). | [PR #3763](https://github.com/Okidoki9903/unsolved-science/pull/3763) |
 | [FORM-20339 · Six open problem families in elementary geometry](solutions/FORM-20339/elementary-geometry-open-problems/) | Resolves Smarandache Open Problems 1, 2, 3, 4, 8, and 9 in arbitrary inner-product spaces: homological projection cycles, sharp ellipsoscribed concurrence $2\lfloor n/2 \rfloor$, $d$-simplex/square cevian minima, Stewart normal form, ellipse bound $2b\cos(\pi/n)$, and 3D sphere/ellipsoid loci + Veronese non-conic refutation. | [PR #3757](https://github.com/Okidoki9903/unsolved-science/pull/3757) |
 | [FORM-20164 · Refutation of PTF sparsity conjectures for Inner Product mod 2](solutions/FORM-20164/inner-product-ptf-sparsity/) | Refutes Srinivasan’s $3^n$ conjecture via an explicit 26-monomial PTF for $\mathrm{IP}_6$ ($\le 26^{\lfloor n/3 \rfloor} 3^{n \bmod 3}$) and Servedio’s multiplicativity conjecture via exact $\mathbb{F}_2$-orthogonality and 15-/11-monomial PTFs. | [PR #3752](https://github.com/Okidoki9903/unsolved-science/pull/3752) |
 | [FORM-21941 · Compact-set achievement sets, Cantorvals, and tail criteria](solutions/FORM-21941/compact-achievement-sets/) | Resolves Jacob §4.1: Generalized Kakeya criterion, interval with nowhere-dense Cantor tails, exact L-, R-, and M-Cantorvals, and infinitely many pairwise non-homeomorphic types outside all five classical classes. | [PR #3751](https://github.com/Okidoki9903/unsolved-science/pull/3751) |
