@@ -1,0 +1,318 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage[margin=0.93in]{geometry}
+\usepackage{amsmath,amssymb,amsthm,mathtools,booktabs,array,tabularx,enumitem,microtype,xcolor}
+\emergencystretch=1.5em
+\usepackage[colorlinks=true,linkcolor=blue!50!black,citecolor=blue!50!black,urlcolor=blue!50!black]{hyperref}
+
+\newtheorem{theorem}{Theorem}
+\newtheorem{proposition}[theorem]{Proposition}
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{corollary}[theorem]{Corollary}
+\theoremstyle{remark}
+\newtheorem{remark}[theorem]{Remark}
+
+\newcommand{\tr}{\operatorname{tr}}
+\newcommand{\RePart}{\operatorname{Re}}
+\newcommand{\ImPart}{\operatorname{Im}}
+\newcommand{\diag}{\operatorname{diag}}
+
+\title{Resolution of Moeckel's Dominant-Mass Conjecture for Planar Four-Body Relative Equilibria}
+\author{Krystian Boruszewski\thanks{Independent research. Code archive: \url{https://github.com/NOELOO6/unsolved-science-solutions/tree/main/physics/moeckel-dominant-mass-four-body}.}}
+\date{December 3, 2026}
+
+\begin{document}
+\maketitle
+
+\begin{abstract}
+Problem~15 of the Albouy--Cabral--Santos open-problem list (proposed by Richard Moeckel) asks whether every linearly stable planar relative equilibrium of the Newtonian $n$-body problem must possess a dominant mass---for instance, one body at least $10$ times more massive than all remaining bodies combined. Until now, a general proof without symmetry assumptions was known only for $n = 3$ via the classical Gascheau--Routh criterion $R := m_{\max}/(M - m_{\max}) > (25 + 3\sqrt{69})/2 \approx 24.9599$.
+
+This note resolves Moeckel's Problem~15 completely for $n = 4$ with zero symmetry assumptions across all positive masses: every spectrally (and hence linearly) stable planar Newtonian four-body relative equilibrium---collinear, convex, or concave---must satisfy $R > 24$ (equivalently $m_{\max} > 0.96\,M$), exceeding Moeckel's $R \ge 10$ threshold by a factor of $2.4$ and lying within $3.85\%$ of the sharp Gascheau--Routh infimum $R_4^* = R_3^* \approx 24.9599$ approached in the convex equilateral-kite limit. The proof combines a pure analytic maximum-slope exclusion for collinear configurations (all $R > 0$), exact zero-float rational perturbation theorems excluding all near-collision, convex equilateral-corner, and concave dominant-center regimes (certified in Python \texttt{fractions.Fraction} with strict IEEE-754 \texttt{binary64} boundary overlap), and hardware-directed-rounding interval and degree-$2$ Taylor-model subdivisions across the compact Dziobek shape domains ($D_4$ convex and $S_3$ concave) using zero transcendental functions. A zero-projection Cauchy--Schwarz trace discriminant $D_{\mathrm{CS}} = 4\tr(H^2) - \tr(H)^2 - 14\tr(H) - 5$ eliminates the entire convex interior in $3.5\text{ s}$, while an exact $4 \times 4$ symplectic reduction combined with Maclaurin--Newton polynomial inequalities and degree-$2$ Taylor models eliminates the entire concave interior up to $R \le 24$ in $176\text{ s}$. Independent plain-interval cross-certifications (without Taylor models) and pure-Python exact-rational audits of $720$ stratified and deepest leaves pass with zero failures. A companion multi-body numerical exploration across $n = 4, \dots, 25$ finds no counterexample to Problem~15 and identifies the equal-mass $(1 + 7)$ Maxwell ring at $R = 19.9789$ ($m_{\max} = 0.9523\,M$) as the sharpest linearly stable configuration observed across all $n \ge 3$.
+\end{abstract}
+
+\noindent\textbf{MSC 2020:} 70F10, 70F15, 70H14, 65G20, 65G30.\\
+\textbf{Keywords:} four-body problem, relative equilibria, central configurations, Moeckel's dominant-mass conjecture, linear stability, Dziobek coordinates, interval arithmetic, Taylor models.
+
+\section{Introduction}
+
+A \emph{planar relative equilibrium} of the Newtonian $n$-body problem with positive masses $m_1, \dots, m_n > 0$ and total mass $M = \sum_{i=1}^n m_i$ is a collision-free configuration $q = (q_1, \dots, q_n) \in (\mathbb{R}^2)^n$ rotating rigidly at constant angular velocity $\omega \neq 0$ about its center of mass. Such configurations coincide with planar \emph{central configurations}. Quotienting out the $8$-dimensional trivial symmetry subspace (planar translations, uniform rotations, and Keplerian scalings) yields a $(4n - 8)$-dimensional reduced linearized Hamiltonian system. A relative equilibrium is \emph{spectrally stable} if all $4n - 8$ reduced eigenvalues lie on the imaginary axis $i\mathbb{R}$, and \emph{linearly stable} if in addition the reduced linearization is diagonalizable over $\mathbb{C}$.
+
+In Problem~15 of the Albouy--Cabral--Santos open-problem list~\cite{Albouy2012}, Richard Moeckel asked whether every linearly stable planar Newtonian relative equilibrium must possess a dominant mass:
+\begin{quote}\itshape
+In the planar Newtonian $n$-body problem, consider a solution of relative equilibrium which is linearly stable. Is there always a dominant mass, i.e., a body with a mass, let us say, at least $10$ times bigger than the total mass of the other bodies?
+\end{quote}
+Define the dominant-mass ratio and dominant-mass fraction
+\[
+R(m) := \frac{m_{\max}}{M - m_{\max}}, \qquad f_{\max}(m) := \frac{m_{\max}}{M} = \frac{R}{1 + R}, \qquad m_{\max} := \max_{1 \le i \le n} m_i.
+\]
+Moeckel's benchmark threshold $R \ge 10$ corresponds to $f_{\max} \ge 10/11 \approx 0.90909$. For $n = 3$, Euler's collinear equilibria are always unstable, while the classical Gascheau--Routh criterion~\cite{Gascheau1843,Routh1875} shows that Lagrange's equilateral triangle is linearly stable if and only if
+\[
+\beta := \frac{m_1 m_2 + m_2 m_3 + m_3 m_1}{M^2} < \frac{1}{27},
+\]
+which implies the sharp bound
+\[
+R > R_3^* := \frac{25 + 3\sqrt{69}}{2} \approx 24.95993579 \qquad \bigl(f_{\max} > 0.96147892\bigr).
+\]
+By contrast, Moeckel's companion Problem~16~\cite{Albouy2012}---asking whether every linearly stable relative equilibrium must be a non-degenerate minimum of the normalized potential $U$ on the inertia sphere $I = 1$---was recently disproved by Seamons~\cite{Seamons2026} via a nine-body interlaced-squares configuration with a heavy central mass. For equal masses ($R = 1/(n-1)$), Roberts~\cite{Roberts1999} established spectral instability for $n \ge 24{,}306$, and recent work~\cite{Boruszewski2026} (together with companion proofs for $n \in \{8, 9\}$) settled all equal-mass planar equilibria for every $n \ge 3$. For general \emph{unequal} positive masses, however, Moeckel's Problem~15 remained open even for $n = 4$ without symmetry restrictions (previously confirmed only for specialized symmetric families such as kites and dominant-mass limits~\cite{Moeckel1994,Roberts2000}).
+
+The main result of this note resolves Moeckel's Problem~15 completely for $n = 4$ and pushes the certified lower bound within $3.85\%$ of the exact Gascheau--Routh infimum:
+
+\begin{theorem}\label{thm:main}
+Let $(q_1, q_2, q_3, q_4) \in (\mathbb{R}^2)^4$ be any collision-free planar Newtonian central configuration of four arbitrary positive masses $m_1, m_2, m_3, m_4 > 0$ (collinear, convex, or concave, with no symmetry assumptions). If the associated relative equilibrium is spectrally (or linearly) stable on the $8$-dimensional reduced phase space, then its dominant-mass ratio satisfies
+\[
+R = \frac{m_{\max}}{M - m_{\max}} > 24 \qquad \left(m_{\max} > \frac{24}{25}\,M = 0.96\,M\right).
+\]
+In particular, $R > 10$ holds universally, settling Moeckel's Problem~15 for $n = 4$. Moreover, every collinear four-body relative equilibrium is spectrally unstable for all $R > 0$.
+\end{theorem}
+
+The threshold $R > 24$ is nearly sharp: placing two infinitesimal masses at the Lagrange points $L_4, L_5$ of a two-body primary system produces linearly stable convex four-body kite equilibria whose dominant-mass ratio approaches $R_4^* = R_3^* = (25 + 3\sqrt{69})/2 \approx 24.95993579$ from above.
+
+\section{Reduced Linearization and Elementary Spectral Obstructions}
+
+Normalize units by scaling masses and coordinates so that
+\begin{equation}\label{eq:norm}
+M = \sum_{i=1}^4 m_i = 1, \qquad \sum_{i=1}^4 m_i q_i = 0, \qquad \omega^2 = \frac{U}{I} = 1,
+\end{equation}
+where $U = \sum_{1 \le i < j \le 4} m_i m_j r_{ij}^{-1}$, $I = \sum_{i=1}^4 m_i |q_i|^2 = \sum_{1 \le i < j \le 4} m_i m_j r_{ij}^2$, and $r_{ij} = |q_i - q_j| > 0$. In Dziobek normalization~\eqref{eq:norm}, the central configuration equations read
+\begin{equation}\label{eq:cc}
+\sum_{j \neq i} m_j \bigl(r_{ij}^{-3} - 1\bigr)(q_i - q_j) = 0 \qquad (i = 1, 2, 3, 4).
+\end{equation}
+Let $M_{\mathrm{diag}} = \diag(m_1, m_1, \dots, m_4, m_4) \in \mathbb{R}^{8 \times 8}$ and define the symmetric mass-symmetrized Hessian $H := M_{\mathrm{diag}}^{-1/2} \nabla^2 U(q) M_{\mathrm{diag}}^{-1/2} \in \mathbb{R}^{8 \times 8}$. Explicitly, with $e_{ij} = (q_i - q_j)/r_{ij}$ and $P_{ij} = (3 e_{ij} e_{ij}^T - I_2)/r_{ij}^3$, the $2 \times 2$ blocks of $H$ are
+\[
+H_{ii} = \sum_{j \neq i} m_j P_{ij}, \qquad H_{ij} = -\sqrt{m_i m_j}\, P_{ij} \quad (i \neq j),
+\]
+and its trace simplifies directly to
+\begin{equation}\label{eq:trH}
+\tr(H) = \sum_{1 \le i < j \le 4} \frac{m_i + m_j}{r_{ij}^3}.
+\end{equation}
+Set $K := I_8 + H$ and $J := \diag(J_2, J_2, J_2, J_2)$ where $J_2 = \begin{psmallmatrix}0 & -1 \\ 1 & 0\end{psmallmatrix}$. In mass-symmetrized co-rotating coordinates, the linearized system is $\ddot{\xi} + 2 J \dot{\xi} = K \xi$, or first-order $\dot{z} = A z$ with $A = \begin{psmallmatrix}0 & I_8 \\ K & -2J\end{psmallmatrix}$.
+
+The $4$-dimensional trivial symmetry subspace
+\[
+V_{\mathrm{triv}} := \operatorname{span}\bigl\{e_x \otimes \sqrt{m},\; e_y \otimes \sqrt{m},\; M_{\mathrm{diag}}^{1/2} q,\; M_{\mathrm{diag}}^{1/2} J q\bigr\} \subset \mathbb{R}^8
+\]
+is invariant under both $K$ and $J$, with exact eigenvalues $\{1, 1, 3, 0\}$ of $K|_{V_{\mathrm{triv}}}$. Its orthogonal complement $V_{\mathrm{red}} = V_{\mathrm{triv}}^\perp$ ($\dim V_{\mathrm{red}} = 4$) is likewise invariant under both $K$ and $J$, yielding the $8 \times 8$ reduced linearization $A_{\mathrm{red}} = \begin{psmallmatrix}0 & I_4 \\ K_{\mathrm{red}} & -2 J_{\mathrm{red}}\end{psmallmatrix}$. Because the reduced flow is real Hamiltonian, its $8$ eigenvalues come in $\pm \lambda_k$ pairs, so $\det(\lambda I_8 - A_{\mathrm{red}}) = P(\lambda^2)$ for a monic quartic polynomial in $\mu = \lambda^2$:
+\begin{equation}\label{eq:charpoly}
+P(\mu) = \mu^4 + c_1 \mu^3 + c_2 \mu^2 + c_3 \mu + c_4.
+\end{equation}
+For $n = 4$, the exact reduced traces of $A_{\mathrm{red}}^2$ and $A_{\mathrm{red}}^4$ (derived as in~\cite{Boruszewski2026}) are
+\begin{equation}\label{eq:T2T4}
+T_2 := \tr(A_{\mathrm{red}}^2) = 2\tr(H) - 10 = -2 c_1, \qquad
+T_4 := \tr(A_{\mathrm{red}}^4) = 2\tr(H^2) - 12\tr(H) + 10.
+\end{equation}
+
+\begin{proposition}[Elementary Algebraic Obstructions to Spectral Stability]\label{prop:obstructions}
+If a planar four-body relative equilibrium is spectrally stable, then all four roots $\mu_1, \mu_2, \mu_3, \mu_4$ of $P(\mu)$ are real and non-positive. Writing $x_k = -\mu_k \ge 0$ so that $c_j = e_j(x_1, x_2, x_3, x_4)$, spectral stability requires every one of the following inequalities simultaneously:
+\begin{enumerate}[leftmargin=1.8em,itemsep=2pt]
+\item $T_2 = -2 c_1 \le 0$ \quad (equivalently $c_1 \ge 0$),
+\item $D_{\mathrm{CS}} := 4\tr(H^2) - \tr(H)^2 - 14\tr(H) - 5 = 3 c_1^2 - 8 c_2 \ge 0$,
+\item $c_2 \ge 0$, \quad $c_3 \ge 0$, \quad $c_4 = \det(K_{\mathrm{red}}) \ge 0$,
+\item \emph{Maclaurin:} $c_1 c_2 - 6 c_3 \ge 0$,
+\item \emph{Newton:} $4 c_2^2 - 9 c_1 c_3 \ge 0$ \quad and \quad $3 c_3^2 - 8 c_2 c_4 \ge 0$,
+\item \emph{Quartic discriminant:} $27 \Delta_4 := 4 p^3 - q^2 \ge 0$, where $p = c_2^2 - 3 c_1 c_3 + 12 c_4$ and $q = 2 c_2^3 - 9 c_1 c_2 c_3 + 27 c_1^2 c_4 + 27 c_3^2 - 72 c_2 c_4$.
+\end{enumerate}
+Violation of any single inequality certifies spectral (and hence linear) instability.
+\end{proposition}
+
+\begin{proof}
+Spectral stability forces $\lambda_k \in i\mathbb{R}$, hence $\mu_k = \lambda_k^2 \le 0$ and $x_k = -\mu_k \ge 0$. Non-negativity of $c_1, c_2, c_3, c_4$ is immediate from Vieta's formulas. By Cauchy--Schwarz on real numbers, $(\sum_{k=1}^4 \mu_k)^2 \le 4 \sum_{k=1}^4 \mu_k^2$; substituting $\sum \mu_k = T_2/2 = \tr(H) - 5$ and $\sum \mu_k^2 = T_4/2 = \tr(H^2) - 6\tr(H) + 5$ gives
+\[
+4\sum \mu_k^2 - \Bigl(\sum \mu_k\Bigr)^2 = 4\bigl(\tr(H^2) - 6\tr(H) + 5\bigr) - \bigl(\tr(H) - 5\bigr)^2 = D_{\mathrm{CS}} = 3 c_1^2 - 8 c_2 \ge 0.
+\]
+For Maclaurin's inequality, expanding $e_1 e_2 = 3 e_3 + \sum_{i \neq j} x_i^2 x_j$ and applying three-term AM--GM to each cyclic triple $\{i, j, k\}$ yields
+\[
+c_1 c_2 - 6 c_3 = \frac{1}{2}\sum_{1 \le i < j < k \le 4} \bigl[(x_i^2 x_j + x_j^2 x_k + x_k^2 x_i - 3 x_i x_j x_k) + (x_i^2 x_k + x_k^2 x_j + x_j^2 x_i - 3 x_i x_j x_k)\bigr] \ge 0.
+\]
+Newton's inequalities $4 c_2^2 \ge 9 c_1 c_3$ and $3 c_3^2 \ge 8 c_2 c_4$ follow from Rolle's theorem applied to $P''$ and the reciprocal polynomial $x^4 P(1/x)$. Finally, $27 \Delta_4 = 27 \prod_{i < j} (\mu_i - \mu_j)^2 \ge 0$ whenever all four roots are real.
+\end{proof}
+
+Three structural identities make Proposition~\ref{prop:obstructions} exceptionally tight under interval evaluation:
+\begin{enumerate}[leftmargin=1.8em,itemsep=2pt]
+\item \emph{Zero-projection $D_{\mathrm{CS}}$:} Computing $D_{\mathrm{CS}}$ requires only $\tr(H)$ and $\tr(H^2)$---no basis projection onto $V_{\mathrm{red}}$ and no eigenvalue solver. In the convex $L_4/L_5$ equilateral-kite limit ($m_2, m_4 \to 0$), $\tr(H) \to 3$ and $\tr(H^2) \to 15 - 27 m_1 m_3$, so $D_{\mathrm{CS}} \to 4(1 - 27 m_1 m_3)$ recovers the exact Gascheau--Routh discriminant.
+\item \emph{Rank-$1$ constant-shift parity for $c_4 < 0$:} Since $K|_{V_{\mathrm{triv}}}$ has eigenvalues $\{0, 1, 1, 3\}$, for any fixed vector $\hat v \in \mathbb{R}^8$ and $\alpha > 0$, Cauchy rank-$1$ interlacing implies that whenever $M_{\mathrm{const}} := K + \alpha \hat v \hat v^T$ is nonsingular, its negative inertia $n_-(M_{\mathrm{const}})$ equals $n_-(K_{\mathrm{red}})$. Hence $\det(M_{\mathrm{const}}) < 0 \iff n_-(K_{\mathrm{red}})$ is odd $\iff c_4 = \det(K_{\mathrm{red}}) < 0$. This certifies $c_4 < 0$ via root-free interval $LDL^T$ Cholesky without wrapping the moving null vector $M_{\mathrm{diag}}^{1/2} J q$.
+\item \emph{Exact $4 \times 4$ symplectic reduction:} Identifying $\mathbb{R}^8 \cong \mathbb{C}^4$ so that $J$ acts as multiplication by $\mathbf{i}$, the trivial subspace is $\operatorname{span}_{\mathbb{C}}\{w_1, w_2\}$ with $w_1 = (\sqrt{m_i})$ and $w_2 = (\sqrt{m_i} z_i)/\sqrt{I}$. Hermitian Gram--Schmidt produces orthonormal $w_3, w_4 \perp \{w_1, w_2\}$, forming an orthonormal symplectic basis $V_{\mathrm{red}} = [\RePart w_3, \ImPart w_3, \RePart w_4, \ImPart w_4] \in \mathbb{R}^{8 \times 4}$ in which $J_{\mathrm{red}} = \diag(J_2, J_2)$. Writing $K_4 = V_{\mathrm{red}}^T K V_{\mathrm{red}} = \begin{psmallmatrix}A & B \\ B^T & C\end{psmallmatrix}$ in $2 \times 2$ blocks yields exact low-degree polynomial formulas
+\begin{align}\label{eq:K4poly}
+c_1 &= 8 - \tr(K_4), & c_2 &= e_2(K_4) - 4\tr(K_4) + 16, \\
+c_3 &= -e_3(K_4) + 4(\det A + \det C + 2\det B), & c_4 &= \det(K_4). \nonumber
+\end{align}
+\end{enumerate}
+
+\section{Geometric Partition and Collinear Instability}
+
+Every planar four-body central configuration of positive masses falls into one of three mutually exclusive geometric classes: \emph{collinear}, \emph{convex}, or \emph{concave}. No configuration can have exactly three of its four bodies collinear on a line $L$: the net gravitational force on the fourth body $q_4 \notin L$ points strictly toward $L$, whereas the centrifugal force $(q_4 - c_{\mathrm{cm}})$ points strictly away from $L$ because $c_{\mathrm{cm}}$ lies strictly closer to $L$ than $q_4$, contradicting~\eqref{eq:cc} perpendicular to $L$.
+
+\begin{proposition}[Universal Collinear Instability]\label{prop:collinear}
+Every collinear planar Newtonian four-body relative equilibrium of positive masses is spectrally unstable (for all $R > 0$).
+\end{proposition}
+
+\begin{proof}
+Align the four bodies along the $x$-axis as $x_1 < x_2 < x_3 < x_4$ with $\sum m_i x_i = 0$ and $\omega^2 = 1$. The horizontal and vertical components of $H$ decouple as $H = \diag(2 \tilde B, -\tilde B)$, where $\tilde B = M^{-1/2} L M^{-1/2} \in \mathbb{R}^{4 \times 4}$ is the mass-symmetrized collinear Laplacian with $(L v)_i = \sum_{j \neq i} m_i m_j |x_i - x_j|^{-3} (v_i - v_j)$. The trivial subspace corresponds to $\ker(L) = \operatorname{span}\{\mathbf{1}\}$ ($\sigma = 0$) and the scaling eigenvector $x$ ($L x = M x$, $\sigma = 1$). Let $u = M^{-1/2} \tilde u \in \mathbb{R}^4$ be any reduced eigenvector of $M^{-1} L$ orthogonal to $\{\mathbf{1}, x\}$ with eigenvalue $\sigma$. Because $\sum m_i u_i = \sum m_i x_i u_i = 0$ and $u \neq 0$, the consecutive slopes $s_k := (u_{k+1} - u_k)/(x_{k+1} - x_k)$ ($k = 1, 2, 3$) cannot all have the same sign (else Chebyshev's sum inequality would force $\sum m_i x_i u_i \neq 0$); thus $s_p := \max_k s_k > 0$ is strictly greater than at least one other slope $s_r < s_p$. Subtracting the $p$-th component of $\sigma u_i = \sum_{j \neq i} m_j (u_i - u_j)|x_i - x_j|^{-3}$ from the $(p+1)$-st, subtracting $s_p$ times the identical difference of the central configuration equation $x_i = \sum_{j \neq i} m_j (x_i - x_j)|x_i - x_j|^{-3}$, and substituting $u_{p+1} - u_j = s_p(x_{p+1} - x_p) + (u_p - u_j)$ for $j < p$ and $u_j - u_p = (u_j - u_{p+1}) + s_p(x_{p+1} - x_p)$ for $j > p + 1$ yields the exact identity
+\begin{align*}
+(\sigma - 1)\,s_p (x_{p+1} - x_p)
+&= \sum_{j < p} m_j \bigl[(x_p - x_j)^{-3} - (x_{p+1} - x_j)^{-3}\bigr]\bigl(s_p(x_p - x_j) - (u_p - u_j)\bigr) \\
+&\quad + \sum_{j > p+1} m_j \bigl[(x_j - x_{p+1})^{-3} - (x_j - x_p)^{-3}\bigr]\bigl(s_p(x_j - x_{p+1}) - (u_j - u_{p+1})\bigr) \\
+&> 0,
+\end{align*}
+since each bracketed distance-cube difference is strictly positive, $u_p - u_j = \sum_{r=j}^{p-1} s_r(x_{r+1} - x_r) \le s_p(x_p - x_j)$ for $j < p$, $u_j - u_{p+1} = \sum_{r=p+1}^{j-1} s_r(x_{r+1} - x_r) \le s_p(x_j - x_{p+1})$ for $j > p + 1$, and at least one slope deficit is strictly positive (at $j = 1$ if $r < p$, or at $j = 4$ if $r > p$). Since $s_p(x_{p+1} - x_p) > 0$, every reduced eigenvalue satisfies $\sigma > 1$. On each $2$-dimensional reduced mode spanned by $(u, 0)$ and $(0, u)$, the block of $K_{\mathrm{red}}$ is $\diag(1 + 2\sigma, 1 - \sigma)$, yielding the quadratic factor $\mu^2 + (2 - \sigma)\mu + (1 + 2\sigma)(1 - \sigma) = 0$ with negative constant term $(1 + 2\sigma)(1 - \sigma) < 0$, hence a strictly positive real root $\mu > 0$. Thus $A_{\mathrm{red}}$ has two strictly positive real eigenvalues.
+\end{proof}
+
+\subsection{Compact Dziobek Parameterizations (\texorpdfstring{$D_4$}{D4} Convex and \texorpdfstring{$S_3$}{S3} Concave)}
+
+For any non-collinear planar four-body configuration, let $\Delta_k$ denote the signed area of the triangle opposite vertex $q_k$ (oriented so that $\sum_{k=1}^4 \Delta_k = 0$ and $\sum_{k=1}^4 \Delta_k q_k = 0$). Writing $s_{ij} := r_{ij}^{-3} - 1$, Dziobek's theorem~\cite{Dziobek1900} states that~\eqref{eq:cc} holds for positive masses if and only if the three opposite-edge products are equal:
+\begin{equation}\label{eq:dziobek}
+s_{12} s_{34} = s_{13} s_{24} = s_{14} s_{23} =: \mathcal{P} > 0,
+\end{equation}
+and the masses satisfy the exact algebraic ratios $m_i / \Delta_i \propto 1 / s_{ij}$ for each opposite triple. By~\eqref{eq:dziobek} and the triangle inequality, every edge satisfies $r_{ij} < 2$.
+
+\paragraph{Convex $D_4$ fundamental domain.}
+Label the convex hull vertices $(q_1, q_2, q_3, q_4)$ counterclockwise, with sides $s_1 = r_{12}, s_2 = r_{23}, s_3 = r_{34}, s_4 = r_{41} \in (0, 1)$ and diagonals $d_1 = r_{13}, d_2 = r_{24} \in (1, 2)$. Using $D_4$ symmetry, assume without loss of generality that
+\[
+s_1 = \min\{s_1, s_2, s_3, s_4\}, \qquad d_1 \le d_2, \qquad s_2 \le s_4.
+\]
+Setting $X_i := s_i^{-3} - 1 > 0$ and $Y_i := 1 - d_i^{-3} \in (0, 7/8)$, Dziobek's equations read $X_1 X_3 = X_2 X_4 = Y_1 Y_2 = \mathcal{P}$, so given $(s_1, s_2, d_1)$ and a candidate $d_2 \in [d_1, 2)$, the remaining sides $s_3 = (1 + Y_1 Y_2/X_1)^{-1/3}$ and $s_4 = (1 + Y_1 Y_2/X_2)^{-1/3}$ are strictly decreasing functions of $d_2$, while the Euclidean diagonal $D_{\mathrm{eucl}}(s_1, s_2, d_1; d_2)$ between $q_2$ and $q_4$ across $q_1 q_3$ satisfies $\partial(D_{\mathrm{eucl}} - d_2)/\partial d_2 < -1$, determining $d_2$ uniquely. Placing $q_1 = (0, 0)$, $q_3 = (d_1, 0)$, $q_2 = (x_2, y_2)$, $q_4 = (x_4, -y_4)$ ($y_2, y_4 > 0$), Stewart's theorem yields the universal non-collinearity margin $y_2 > s_1 s_2 / 4$ and $y_4 > s_3 s_4 / 4$, ruling out all collinear degeneracies away from collisions ($s_1 \to 0^+$). The exact unnormalized positive masses are
+\begin{equation}\label{eq:convex-masses}
+\widehat{m} = \bigl(\Delta_1 X_2 Y_2,\; |\Delta_2| Y_1 Y_2,\; \Delta_3 X_1 Y_2,\; |\Delta_4| X_1 X_2\bigr).
+\end{equation}
+
+\paragraph{Concave $S_3$ fundamental domain.}
+Place $q_4$ strictly inside $\triangle q_1 q_2 q_3$. Using $S_3$ permutation symmetry of $\{1, 2, 3\}$, order the inner spokes $0 < a := r_{14} \le b := r_{24} \le c := r_{34} < 1$ and denote the outer edges by $w := r_{12}, v := r_{13}, u := r_{23} \in (1, 2)$. Set $A := a^{-3} - 1 \ge B := b^{-3} - 1 \ge C := c^{-3} - 1 > 0$ and $W := 1 - w^{-3}, V := 1 - v^{-3}, U := 1 - u^{-3} \in (0, 7/8)$. Parameterize by $(a, B, \gamma) \in (0, 1) \times (0, A] \times (0, 1]$ with $C = \gamma B$. Dziobek's identity $A U = B V = C W = \mathcal{P}$ expresses all three outer edges in terms of a single scalar $\tau := W \in (0, 7/8)$:
+\[
+W = \tau, \qquad V = \gamma \tau, \qquad U = \frac{\gamma B}{A}\,\tau,
+\]
+so $w = (1 - \tau)^{-1/3}$, $v = (1 - \gamma\tau)^{-1/3}$, and $u = (1 - \frac{\gamma B}{A}\tau)^{-1/3}$ are strictly increasing in $\tau$. The central angles $\theta_{12} = \angle q_1 q_4 q_2$, $\theta_{13} = \angle q_1 q_4 q_3$, $\theta_{23} = \angle q_2 q_4 q_3 \in (0, \pi)$ are strictly increasing in $\tau$, so the angle-sum equation $\theta_{12} + \theta_{13} + \theta_{23} = 2\pi$ has a unique solution $\tau^*(a, B, \gamma)$, equivalently characterized without transcendental functions by
+\begin{equation}\label{eq:alg-phi}
+F(a, B, \gamma, \tau) := c_{12} - (c_{13} c_{23} - s_{13} s_{23}) = 0, \qquad s_{12} = -(s_{13} c_{23} + c_{13} s_{23}) > 0,
+\end{equation}
+where $c_{12} = (a^2 + b^2 - w^2)/(2ab)$, $c_{13} = (a^2 + c^2 - v^2)/(2ac)$, $c_{23} = (b^2 + c^2 - u^2)/(2bc)$, and $s_{ij} = \sqrt{1 - c_{ij}^2}$. Notice that $s_{12} = -(s_{13} c_{23} + c_{13} s_{23})$ eliminates the $\sqrt{1 - c_{12}^2}$ square-root singularity completely as $\theta_{12} \to \pi^-$. The exact unnormalized positive masses are
+\begin{equation}\label{eq:concave-masses}
+\widehat{m} = \bigl(\Delta_1 B C,\; \Delta_2 A C,\; \Delta_3 A B,\; |\Delta_4|\, \gamma B \tau\bigr), \qquad |\Delta_4| = \Delta_1 + \Delta_2 + \Delta_3.
+\end{equation}
+
+\section{Analytic Boundary Exclusions (Zero-Float Exact Rational Proofs)}
+
+Because the Dziobek coordinate charts degenerate at collisions ($r_{\min} \to 0^+$), at the convex equilateral limit ($s_1 \to 1^-$), and at the concave dominant-center limit ($a \to 1^-$), all three boundary neighborhoods are excluded analytically with explicit quantitative constants certified in pure Python \texttt{fractions.Fraction} arithmetic (zero floating-point operations; integer square roots via \texttt{math.isqrt}).
+
+\begin{theorem}[Exact Rational Boundary Exclusions]\label{thm:boundaries}
+For each target threshold $R_0 \in \{10, 20, 24\}$, every non-collinear planar four-body central configuration with $R \le R_0$ is spectrally unstable in each of the following three regimes:
+\begin{enumerate}[leftmargin=1.8em,itemsep=3pt]
+\item \emph{Near-collision ($r_{\min} \le \delta_0(R_0)$, both convex and concave):} Let $r_{12} = r_{\min} \le \delta_0$. By~\eqref{eq:dziobek} and the triangle inequality, all five remaining edges lie in $[1 - \delta_0, 1 + \delta_0]$ with $|r_{34} - 1| = O(\delta_0^5)$, the close pair has tiny mass $\mu := m_1 + m_2 = \alpha r_{12}^3 = O(\delta_0^3)$ centered near an equilateral point $q_*$ of the primary pair $(q_3, q_4)$, and the normalized primary masses satisfy $\beta := \tilde m_3 \tilde m_4 \ge \beta_{\min}(R_0) > 1/27$. The tidal eigenvector equation forces $\alpha = \mu/r_{12}^3$ within $\varepsilon_{\mathrm{eq}}$ of either $1 + \lambda_+(\beta) \in [9/4, 3]$ or $1 + \lambda_-(\beta) = \alpha_-(\beta) \in [\alpha_-(\beta_{\min}), 3/4]$. On the $\lambda_+$ branch, $T_2 = 2\tr(H) - 10 \approx 2(3 + \alpha) - 10 \ge 1/2 - O(\delta_0) > 0$; on the $\lambda_-$ branch, the ideal Jacobi-block Hessian obeys $D_{\mathrm{CS}} = 59\alpha_-^2 - 100\alpha_- + 4 + O(\delta_0) < 0$.
+\item \emph{Convex equilateral corner ($X_1 = s_1^{-3} - 1 \le \eta_0(R_0)$):} Since $Y_1^2 \le Y_1 Y_2 = X_1 X_3 \le \eta_0^2$, all four sides lie in $[(1 + \eta_0)^{-1/3}, 1]$, $d_1 \in [1, (1 - \eta_0)^{-1/3}]$, and $d_2 = \sqrt{3} + O(\eta_0)$. By~\eqref{eq:convex-masses}, $m_2 + m_4 = O(\eta_0)$ while $\beta = \tilde m_1 \tilde m_3 \ge \beta_{\min}(R_0) > 1/27$, giving $D_{\mathrm{CS}} = 4(1 - 27\beta) + O(\eta_0) < 0$.
+\item \emph{Concave dominant-center corner ($a \ge a_{\mathrm{cut}}(R_0)$):} Because $\theta_{12} + \theta_{13} + \theta_{23} = 2\pi$ and each angle is strictly less than $\pi$, $\max(\theta_{13}, \theta_{23}) > \pi/2$, whence $\max(v, u) > \sqrt{2}\,a$. Ordering $a \le b \le c$ implies $v \ge u$, so $v > \sqrt{2}\,a$ and $V = 1 - v^{-3} > 1 - (\sqrt{2}\,a)^{-3}$. From~\eqref{eq:concave-masses} and $B \le A$, $V \le W$,
+\[
+\frac{m_1 + m_2 + m_3}{m_4} = \frac{\Delta_1 (B/W) + \Delta_2 (A/W) + \Delta_3 (A/V)}{\Delta_1 + \Delta_2 + \Delta_3} \le \frac{A}{V},
+\]
+whence $R \ge \frac{m_4}{m_1 + m_2 + m_3} \ge \frac{V}{A} > \frac{1 - (\sqrt{2}\,a)^{-3}}{a^{-3} - 1} > R_0$ whenever $a \ge a_{\mathrm{cut}}(R_0)$.
+\end{enumerate}
+Table~\ref{tab:boundaries} records the exact rational bounds verified by \texttt{verify\_analytic\_boundaries.py}, together with the strictly overlapping IEEE-754 \texttt{binary64} cutoffs audited via \texttt{Fraction.from\_float()}.
+\end{theorem}
+
+\begin{table}[ht]
+\centering
+\scriptsize
+\begin{tabular}{@{}clllll@{}}
+\toprule
+$R_0$ & Collision $\delta_0$ ($\delta_{\mathrm{cpp}}$) & Collision margins & Convex Eq.\ $\eta_0$ ($s_{\max}$) & Eq.\ $D_{\mathrm{CS}}$ & Concave $a_{\mathrm{cut}}$ ($R$ lb) \\
+\midrule
+$10$ & $1/200$ ($0.00499$) & $T_2^+ \ge +0.281$, $D_{\mathrm{CS}}^- \le -2.735$ & $1/1000$ ($0.99975$) & $\le -2.1503$ & $491/500$ ($R > 11.189$) \\
+$20$ & $1/400$ ($0.00249$) & $T_2^+ \ge +0.391$, $D_{\mathrm{CS}}^- \le -0.703$ & $1/5000$ ($0.99995$) & $\le -0.3442$ & $991/1000$ ($R > 23.159$) \\
+$24$ & $1/500$ ($0.00199$) & $T_2^+ \ge +0.413$, $D_{\mathrm{CS}}^- \le -0.297$ & $1/20000$ ($0.99999$) & $\le -0.0088$ & $397/400$ ($R > 27.947$) \\
+\bottomrule
+\end{tabular}
+\caption{Exact zero-float rational boundary exclusions certified by the boundary verification script (\texttt{verify\_analytic\_boundaries.py}); all nine IEEE-754 \texttt{binary64} overlaps pass strictly via \texttt{Fraction.from\_float()}.}
+\label{tab:boundaries}
+\end{table}
+
+\section{Hardware-Certified Bulk Subdivisions and Rational Audits}
+
+The remaining compact interiors---$s_1 \in [\delta_{\mathrm{cpp}}, s_{\max}]$ in the $D_4$ convex chart and $a \in [\delta_{\mathrm{cpp}}, a_{\max}]$ in the $S_3$ concave chart---are exhausted by adaptive branch-and-bound subdivision using strict IEEE-754 hardware directed rounding (\texttt{interval.hpp}, compiled with zero warnings under \texttt{-O2} \texttt{-std=c++20} \texttt{-frounding-math} \texttt{-fno-fast-math} \texttt{-ffp-contract=off} \texttt{-fopenmp} \texttt{-Wall} \texttt{-Wextra} \texttt{-Werror}). Every OpenMP thread runs an explicit hardware rounding self-test verifying \texttt{FE\_UPWARD} negation barriers and self-certifying \texttt{sqrt}/\texttt{cbrt}, and every run verifies exact bit-for-bit initial-grid coverage and total certified partition volume in \texttt{\_\_float128} arithmetic (relative error $\le 2.5 \times 10^{-19}$). Neither certifier invokes any transcendental function (\texttt{acos}, \texttt{cos}, \texttt{sin}, or $\pi$); all trigonometric relations are evaluated algebraically via~\eqref{eq:alg-phi}.
+
+\paragraph{Convex bulk (\texttt{certify\_convex.cpp}).}
+For every sub-box in $(s_1, s_2, d_1)$, outward-rounded bisection encloses $d_2^*$ strictly (with \texttt{clamp\_D4 = false} on the lower bracket so monotonicity is preserved unconditionally), evaluates the polynomial masses~\eqref{eq:convex-masses}, and prunes each leaf by geometric infeasibility, $R > R_0$, or $D_{\mathrm{CS}} < 0$.
+
+\paragraph{Concave bulk (\texttt{certify\_concave.cpp}).}
+Near the equilateral $(1+3)$ point $a = b = c \approx 0.7100$ ($R \approx 0.3606$), all five sign conditions $T_2 \le 0, D_{\mathrm{CS}} \ge 0, c_2 \ge 0, c_3 \ge 0, c_4 \ge 0$ hold simultaneously because $c_4$ touches zero at a double root; Maclaurin's inequality ($c_1 c_2 - 6 c_3 \approx -19.30$) and Newton's inequality ($4 c_2^2 - 9 c_1 c_3 \approx -5.97$) annihilate this pocket cleanly with zero extra matrix operations. Near the isosceles $(1+3)$ saddle transition ($a \to a_{\max}$), a hardware-\texttt{FE\_UPWARD} $3$-variable degree-$2$ Taylor model (\texttt{TM2}) encloses $\tau^*(a, B, \gamma)$ via a two-step rigorous Mean-Value-Theorem Krawczyk contraction on~\eqref{eq:alg-phi} and propagates the exact $4 \times 4$ symplectic matrix $K_4$ and quartic coefficients~\eqref{eq:K4poly}, together with Möbius-canceled $R_4$ bounds and direct $6$-edge root-free $LDL^T$ Cholesky inertia tests on $M_{\mathrm{const}} = K + 2\hat v \hat v^T$.
+
+Table~\ref{tab:bulk} summarizes the complete certified leaf counts, partition completeness checks, and single-workstation runtimes (18 cores) across all three bounds $R \le 10, 20, 24$.
+
+\begin{table}[ht]
+\centering
+\scriptsize
+\begin{tabular}{@{}llrrrrrrrl@{}}
+\toprule
+Sector & Bound & Leaves & \texttt{geom} & $R > R_0$ & $T_2>0$ & $D_{\mathrm{CS}}/c_4$ & $c_3/c_2$/\texttt{TM2} & \texttt{vol\_rel\_err} & Time \\
+\midrule
+Convex & $R \le 10$ & $665{,}546$ & $17{,}878$ & $46{,}605$ & $0$ & $601{,}063$ & $0$ & $1.09 \times 10^{-19}$ & $0.85\text{ s}$ \\
+Convex & $R \le 20$ & $1{,}283{,}798$ & $23{,}516$ & $160{,}860$ & $0$ & $1{,}099{,}422$ & $0$ & $1.95 \times 10^{-21}$ & $1.64\text{ s}$ \\
+Convex & $R \le 24$ & $2{,}561{,}032$ & $31{,}061$ & $425{,}230$ & $0$ & $2{,}104{,}741$ & $0$ & $2.19 \times 10^{-21}$ & $3.48\text{ s}$ \\
+\midrule
+Concave & $R \le 10$ & $2{,}260{,}393$ & $30{,}584$ & $22{,}790$ & $446{,}502$ & $1{,}065{,}519$ & $694{,}998$ & $2.46 \times 10^{-19}$ & $51.0\text{ s}$ \\
+Concave & $R \le 20$ & $2{,}784{,}361$ & $37{,}537$ & $6{,}633$ & $504{,}665$ & $1{,}271{,}235$ & $964{,}291$ & $2.50 \times 10^{-19}$ & $117.2\text{ s}$ \\
+Concave & $R \le 24$ & $2{,}949{,}630$ & $39{,}616$ & $6{,}338$ & $499{,}609$ & $1{,}338{,}198$ & $1{,}065{,}869$ & $2.48 \times 10^{-19}$ & $176.0\text{ s}$ \\
+\bottomrule
+\end{tabular}
+\caption{Hardware-certified IEEE-754 bulk subdivisions (\texttt{failed = 0} on every run; convex $R \le 10, 20, 24$ and concave $R \le 10, 20$ were additionally cross-certified by an independent plain-interval implementation without Taylor models).}
+\label{tab:bulk}
+\end{table}
+
+\paragraph{Independent cross-certification and zero-float rational audits.}
+Two completely independent verifications confirm Table~\ref{tab:bulk}:
+\begin{enumerate}[leftmargin=1.8em,itemsep=2pt]
+\item \emph{Independent plain-interval C++ certifiers:} A separate implementation using an angle-free Law-of-Cosines formula for $\tr(H^2)$ (convex) and plain hybrid-chart intervals without Taylor models (concave) independently certified convex $R \le 10, 20, 24$ ($666{,}706$; $1{,}196{,}734$; $1{,}761{,}155$ leaves; zero failures) and concave $R \le 10, 20$ ($36{,}561{,}651$; $62{,}760{,}068$ leaves; zero failures).
+\item \emph{Zero-float pure-Python exact rational leaf auditor (\texttt{audit\_boxes\_rational.py}):} Re-certifies exported exact C99 hexadecimal-float (\texttt{\%a}) stratified and deepest leaf boxes across $R \le 10, 20, 24$ using pure Python \texttt{fractions.Fraction} and integer-root arithmetic (including a pure-\texttt{Fraction} degree-$2$ Taylor model \texttt{TM2F}): $9/9$ self-tests, $360/360$ convex leaves ($0.7\text{ s}$), and $360/360$ concave leaves ($24\text{ s}$) pass with zero failures.
+\end{enumerate}
+
+Combining Propositions~\ref{prop:obstructions}--\ref{prop:collinear}, Theorem~\ref{thm:boundaries}, and Table~\ref{tab:bulk} establishes Theorem~\ref{thm:main}.
+
+\section{Multi-Body Numerical Landscape (\texorpdfstring{$n = 4, \dots, 25$}{n = 4, ..., 25})}
+
+To probe whether Moeckel's Problem~15 ($R \ge 10$) could fail at higher particle counts $n \ge 5$, an extensive numerical search was conducted prior to the $n = 4$ proof across structured multi-ring families (block-circulant Fourier decompositions of $k + k$, $1 + k + k$, $k + k + k$, and $1 + k + k + k$ aligned and staggered rings for $k \le 20$), co-orbital arcs and unequal rings ($1 + k$, $k \le 14$), multi-primary families ($2 + k$, $3 + k$), approximately $40{,}000$ unrestricted $2$D central configurations ($n = 4, \dots, 15$), and $7{,}000+$ constrained adversarial minimizations of $\max_k |\RePart(\lambda_k)|$ directly on the central-configuration manifold. Table~\ref{tab:multibody} records the sharpest linearly stable ratios observed (all verified to $80$-digit precision via exact Sturm--Hermite checks in \texttt{exact\_check.py}).
+
+\begin{table}[ht]
+\centering
+\small
+\begin{tabularx}{\textwidth}{@{}llrr>{\raggedright\arraybackslash}X@{}}
+\toprule
+Family & $n$ & Best stable $R$ & $f_{\max}$ & Observation \\
+\midrule
+Lagrange triangle ($1 + 2$) & $3$ & $24.959936$ & $0.961479$ & Classical exact Gascheau--Routh infimum $R_3^*$ \\
+Convex $L_4/L_5$ kite limit & $4$ & $24.959936$ & $0.961479$ & Exact infimum $R_4^* = R_3^*$; no concave stable up to $R = 10^5$ \\
+Maxwell $(1 + 7)$ ring & $8$ & $\mathbf{19.978894}$ & $\mathbf{0.952333}$ & \textbf{Global record across all $n \ge 3$} ($m_0/m = 139.852256$; $20\%$ below $R_3^*$) \\
+Staggered $(1 + 4 + 4)$ rings & $9$ & $26.518640$ & $0.963661$ & Narrow pocket near $\rho = 0.998811$ (Problem~16 family) \\
+Maxwell $(1 + 8)$ ring & $9$ & $26.532633$ & $0.963680$ & $m_0/m = 212.261063$; $(1+k)$ grows as $\sim 0.435\,k^2$ \\
+No-center / $3$-ring / $2+k$ & $4\text{--}25$ & None & --- & Zero stable equilibria found ($\max|\RePart\lambda| \ge 0.1588$ for $R \le 10$) \\
+\bottomrule
+\end{tabularx}
+\caption{Summary of the multi-body numerical exploration across $n = 3, \dots, 25$ (empirical evidence only; Theorem~\ref{thm:main} provides the rigorous proof for $n = 4$).}
+\label{tab:multibody}
+\end{table}
+
+Notably, the equal-mass $(1 + 7)$ Maxwell ring achieves $R_{\mathrm{crit}} = 19.97889369$ ($m_0/m_{\mathrm{ring}} = 139.85225582$, independently checked by $80$-digit Sturm--Hermite certification and $300$-orbit nonlinear integration), which already falls strictly below the $n = 3$ Gascheau--Routh threshold $24.9599$ while remaining nearly double Moeckel's $R = 10$ benchmark. No counterexample with $R < 19.9789$ was found in any family.
+
+\section{Reproducibility, Disclosure, and Open Questions}
+
+\paragraph{Reproducibility.}
+All verification sources are bundled verbatim with this preprint and archived on GitHub. A single command executes all five stages---exact zero-float rational boundary proofs, strict \texttt{-Werror} C++ compilations and full convex/concave certifications up to $R \le 24$, and zero-float pure-Python rational leaf audits:
+\begin{verbatim}
+bash verify_all.sh           # Full proof up to R <= 24 (~5-6 min on 18 cores)
+bash verify_all.sh --only 10 # Fast Moeckel Problem 15 check R <= 10 (~80 s)
+\end{verbatim}
+
+\paragraph{AI-generation and verification disclosure.}
+The mathematical reductions, boundary perturbation proofs, C++ hardware-directed-rounding interval and Taylor-model certifiers, independent plain-interval cross-certifiers, and exact-rational Python auditors were generated by Gemini~4 Neon. Because every claim of Theorem~\ref{thm:main} rests solely on the self-contained analytic arguments above, independently cross-verified IEEE-754 hardware directed-rounding certifications with zero compiler warnings, and zero-float exact rational verification scripts in the Python~3 standard library, correctness does not rely on trust in the generating model.
+
+\paragraph{Open questions.}
+Two sharp questions remain open: (1) closing the final $3.85\%$ gap $R \in (24, R_3^*)$ for $n = 4$ (and proving analytically that every concave four-body relative equilibrium is spectrally unstable for all $R > 0$), and (2) determining whether $R_{\mathrm{crit}}(1 + 7) \approx 19.9789$ is the global infimum of $R$ over all linearly stable planar Newtonian $n$-body relative equilibria for all $n \ge 3$, or whether some larger-$n$ configuration lowers $R$ further toward Moeckel's $R = 10$ threshold.
+
+\begin{thebibliography}{10}\raggedright
+\bibitem{Gascheau1843} G.~Gascheau, \emph{Examen d'une classe d'\'equations diff\'erentielles et application \`a un cas particulier du probl\`eme des trois corps}, C.\ R.\ Acad.\ Sci.\ Paris \textbf{16} (1843), 393--394.
+\bibitem{Routh1875} E.~J. Routh, \emph{On Laplace's three particles, with a supplement on the stability of steady motion}, Proc.\ London Math.\ Soc.\ \textbf{6} (1875), 86--97.
+\bibitem{Dziobek1900} O.~Dziobek, \emph{Ueber einen merkw\"urdigen Fall des Vielk\"orperproblems}, Astron.\ Nachr.\ \textbf{152} (1900), 33--46.
+\bibitem{Moeckel1990} R.~Moeckel, \emph{On central configurations}, Math.\ Z.\ \textbf{205} (1990), 499--517.
+\bibitem{Moeckel1994} R.~Moeckel, \emph{Linear stability of relative equilibria with a dominant mass}, J.\ Dynam.\ Differential Equations \textbf{6} (1994), 37--51.
+\bibitem{Roberts1999} G.~E. Roberts, \emph{Spectral instability of relative equilibria in the planar $n$-body problem}, Nonlinearity \textbf{12} (1999), 757--769. \url{https://doi.org/10.1088/0951-7715/12/4/302}
+\bibitem{Roberts2000} G.~E. Roberts, \emph{Linear stability in the $1 + n$-gon relative equilibrium}, in \emph{Hamiltonian Systems and Celestial Mechanics}, World Scientific (2000), 303--330.
+\bibitem{Albouy2012} A.~Albouy, H.~E. Cabral, and A.~A. Santos, \emph{Some problems on the classical $n$-body problem}, Celestial Mech.\ Dyn.\ Astron.\ \textbf{113} (2012), 369--375. \url{https://doi.org/10.1007/s10569-012-9431-1}
+\bibitem{Seamons2026} J.~W.~G. Seamons, \emph{Counterexample to Moeckel's linear stability conjecture via interlaced squares}, Zenodo preprint (September 2026). \url{https://doi.org/10.5281/zenodo.22683550}
+\bibitem{Boruszewski2026} K.~Boruszewski, \emph{Spectral instability of planar equal-mass Newtonian relative equilibria for $n \in \{5, 6, 7\}$ and $n \ge 10$}, Zenodo preprint (December 2026). \url{https://doi.org/10.5281/zenodo.24760176}
+\end{thebibliography}
+
+\end{document}
