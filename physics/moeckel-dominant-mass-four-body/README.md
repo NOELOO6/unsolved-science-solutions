@@ -1,5 +1,7 @@
 # Resolution of Moeckel's Dominant-Mass Conjecture (Problem 15) for Planar Four-Body Relative Equilibria
 
+**Preprint (Zenodo):** [doi:10.5281/zenodo.24798663](https://doi.org/10.5281/zenodo.24798663) · **Release:** [`v1.0-moeckel-four-body`](https://github.com/NOELOO6/unsolved-science-solutions/releases/tag/v1.0-moeckel-four-body)
+
 Complete, zero-symmetry, computer-assisted proof of **Albouy–Cabral–Santos Problem 15** (Richard Moeckel's dominant-mass conjecture) for the planar Newtonian four-body problem across all positive masses.
 
 ## Main Theorem
