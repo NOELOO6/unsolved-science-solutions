@@ -1,0 +1,17 @@
+==============================================================================
+ZERO-FLOAT EXACT INTEGER/RATIONAL INFINITE-TAIL CERTIFIER: ALL N >= 80
+==============================================================================
+Verified pi in [3.1415926535, 3.1415926536] (exact scale S=10^10)
+[OK] Global Lemma certified in exact rationals: g'(phi) < -2/phi^3 on (0, 2*pi)
+[OK] Exact S_univ(N >= 80) <= 0.7348840287  (tables built in 0.04s)
+[OK] REGION A CERTIFIED: ALL t in (0, 1], M in (0, 0.15] => B1 = 1.0075259543 > 1
+[OK] REGION B CERTIFIED: ALL t in (0, 0.004] => M <= 0.0981747706 <= 0.15 (subset of Region A!)
+[..] Certifying REGION C: [0.0040000000, 0.8469492506] x [0.1500000000, pi]...
+[OK] REGION C CERTIFIED! Stats: {'infeas': 98, 'B1': 0, 'A_vs_B': 256, 'splits': 174}
+     Minimum certified ratio A_N/B_N across ALL boxes: 1.0000286328 > 1.0000000000
+     Worst box: A_vs_B t=[0.2615678265,0.2732754550] M=[0.4491592653,0.4865541734]
+==============================================================================
+Q.E.D. (ZERO-FLOAT EXACT INTEGER/RATIONAL): FOR EVERY INTEGER N >= 80,
+EVERY LIMITING CENTRAL CONFIGURATION ON S^1 IS THE REGULAR N-GON!
+Elapsed time: 54.74s | Zero floats used anywhere in the program.
+==============================================================================

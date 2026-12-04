@@ -1,0 +1,187 @@
+=== REFEREE-HARDENED UNCONDITIONAL IEEE-754 PROOF FOR N = 3 ===
+Certified analytic gap bounds: d_min >= 0.69734279 rad, d_max <= 4.77970817 rad
+Certified 3 canonical EXACT-SYMMETRIC boxes (all R_s(K) subset U):
+  [0] N3_reg | uniq_rad=0.02000001 | sym_shift=0 (EXACTLY SYMMETRIC)
+  [1] N3_nr1 | uniq_rad=0.05000001 | sym_shift=0 (EXACTLY SYMMETRIC)
+  [2] N3_nr2 | uniq_rad=0.02000001 | sym_shift=1 (EXACTLY SYMMETRIC)
+Initial worklist: 2832 boxes across 14 cores...
+
+=== CERTIFICATION SUMMARY FOR N = 3 (time = 0.01s) ===
+  Total nodes explored : 2832
+  Pruned (domain/sym)  : 0
+  Pruned (Identity *)  : 0
+  Pruned (direct F)    : 0
+  Pruned (MVT F)       : 0
+  Pruned (Krawczyk)    : 0
+  Certified known sym  : 2832
+    hit[0] N3_reg : 10
+    hit[1] N3_nr1 : 62
+    hit[2] N3_nr2 : 2760
+  UNKNOWN roots        : 0
+  Max-depth failures   : 0
+  VERDICT              : *** 100% UNCONDITIONALLY PROVED ***
+=== REFEREE-HARDENED UNCONDITIONAL IEEE-754 PROOF FOR N = 4 ===
+Certified analytic gap bounds: d_min >= 0.52300363 rad, d_max <= 4.51626472 rad
+Certified 3 canonical EXACT-SYMMETRIC boxes (all R_s(K) subset U):
+  [0] N4_reg | uniq_rad=0.01000001 | sym_shift=0 (EXACTLY SYMMETRIC)
+  [1] N4_nr1 | uniq_rad=0.02000001 | sym_shift=1 (EXACTLY SYMMETRIC)
+  [2] N4_nr2 | uniq_rad=0.01000001 | sym_shift=0 (EXACTLY SYMMETRIC)
+Initial worklist: 3476 boxes across 14 cores...
+
+=== CERTIFICATION SUMMARY FOR N = 4 (time = 0.01s) ===
+  Total nodes explored : 3476
+  Pruned (domain/sym)  : 0
+  Pruned (Identity *)  : 0
+  Pruned (direct F)    : 0
+  Pruned (MVT F)       : 0
+  Pruned (Krawczyk)    : 0
+  Certified known sym  : 3476
+    hit[0] N4_reg : 52
+    hit[1] N4_nr1 : 3366
+    hit[2] N4_nr2 : 58
+  UNKNOWN roots        : 0
+  Max-depth failures   : 0
+  VERDICT              : *** 100% UNCONDITIONALLY PROVED ***
+=== REFEREE-HARDENED UNCONDITIONAL IEEE-754 PROOF FOR N = 5 ===
+Certified analytic gap bounds: d_min >= 0.41840163 rad, d_max <= 4.35895197 rad
+Certified 3 canonical EXACT-SYMMETRIC boxes (all R_s(K) subset U):
+  [0] N5_reg | uniq_rad=0.00200001 | sym_shift=0 (EXACTLY SYMMETRIC)
+  [1] N5_nr1 | uniq_rad=0.00500001 | sym_shift=0 (EXACTLY SYMMETRIC)
+  [2] N5_nr2 | uniq_rad=0.00500001 | sym_shift=1 (EXACTLY SYMMETRIC)
+Initial worklist: 2369 boxes across 14 cores...
+
+=== CERTIFICATION SUMMARY FOR N = 5 (time = 0.01s) ===
+  Total nodes explored : 2369
+  Pruned (domain/sym)  : 0
+  Pruned (Identity *)  : 0
+  Pruned (direct F)    : 0
+  Pruned (MVT F)       : 0
+  Pruned (Krawczyk)    : 0
+  Certified known sym  : 2369
+    hit[0] N5_reg : 737
+    hit[1] N5_nr1 : 460
+    hit[2] N5_nr2 : 1172
+  UNKNOWN roots        : 0
+  Max-depth failures   : 0
+  VERDICT              : *** 100% UNCONDITIONALLY PROVED ***
+=== REFEREE-HARDENED UNCONDITIONAL IEEE-754 PROOF FOR N = 6 ===
+Certified analytic gap bounds: d_min >= 0.34866745 rad, d_max <= 4.25465218 rad
+Certified 3 canonical EXACT-SYMMETRIC boxes (all R_s(K) subset U):
+  [0] N6_reg | uniq_rad=0.00100001 | sym_shift=0 (EXACTLY SYMMETRIC)
+  [1] N6_nr1 | uniq_rad=0.00200001 | sym_shift=1 (EXACTLY SYMMETRIC)
+  [2] N6_nr2 | uniq_rad=0.00200001 | sym_shift=0 (EXACTLY SYMMETRIC)
+Initial worklist: 2195 boxes across 14 cores...
+
+=== CERTIFICATION SUMMARY FOR N = 6 (time = 0.08s) ===
+  Total nodes explored : 23585
+  Pruned (domain/sym)  : 51
+  Pruned (Identity *)  : 0
+  Pruned (direct F)    : 5117
+  Pruned (MVT F)       : 6316
+  Pruned (Krawczyk)    : 1401
+  Certified known sym  : 5
+    hit[0] N6_reg : 2
+    hit[1] N6_nr1 : 1
+    hit[2] N6_nr2 : 2
+  UNKNOWN roots        : 0
+  Max-depth failures   : 0
+  VERDICT              : *** 100% UNCONDITIONALLY PROVED ***
+=== REFEREE-HARDENED UNCONDITIONAL IEEE-754 PROOF FOR N = 7 ===
+Certified analytic gap bounds: d_min >= 0.29885752 rad, d_max <= 4.18053331 rad
+Certified 5 canonical EXACT-SYMMETRIC boxes (all R_s(K) subset U):
+  [0] N7_reg | uniq_rad=0.00002001 | sym_shift=0 (EXACTLY SYMMETRIC)
+  [1] N7_nr1 | uniq_rad=0.00002001 | sym_shift=1 (EXACTLY SYMMETRIC)
+  [2] N7_nr2 | uniq_rad=0.00002001 | sym_shift=0 (EXACTLY SYMMETRIC)
+  [3] N7_nr3 | uniq_rad=0.00010001 | sym_shift=0 (EXACTLY SYMMETRIC)
+  [4] N7_nr4 | uniq_rad=0.00100001 | sym_shift=1 (EXACTLY SYMMETRIC)
+Initial worklist: 2414 boxes across 14 cores...
+
+=== CERTIFICATION SUMMARY FOR N = 7 (time = 8.09s) ===
+  Total nodes explored : 1034644
+  Pruned (domain/sym)  : 1232
+  Pruned (Identity *)  : 0
+  Pruned (direct F)    : 79853
+  Pruned (MVT F)       : 355760
+  Pruned (Krawczyk)    : 81670
+  Certified known sym  : 14
+    hit[0] N7_reg : 1
+    hit[1] N7_nr1 : 2
+    hit[2] N7_nr2 : 9
+    hit[3] N7_nr3 : 1
+    hit[4] N7_nr4 : 1
+  UNKNOWN roots        : 0
+  Max-depth failures   : 0
+  VERDICT              : *** 100% UNCONDITIONALLY PROVED ***
+=== REFEREE-HARDENED UNCONDITIONAL IEEE-754 PROOF FOR N = 8 ===
+Certified analytic gap bounds: d_min >= 0.26150016 rad, d_max <= 4.12519531 rad
+Certified 3 canonical EXACT-SYMMETRIC boxes (all R_s(K) subset U):
+  [0] N8_reg | uniq_rad=0.00050001 | sym_shift=0 (EXACTLY SYMMETRIC)
+  [1] N8_nr1 | uniq_rad=0.00020001 | sym_shift=0 (EXACTLY SYMMETRIC)
+  [2] N8_nr2 | uniq_rad=0.00050001 | sym_shift=0 (EXACTLY SYMMETRIC)
+Initial worklist: 9987 boxes across 14 cores...
+
+=== CERTIFICATION SUMMARY FOR N = 8 (time = 4.93s) ===
+  Total nodes explored : 982845
+  Pruned (domain/sym)  : 1677
+  Pruned (Identity *)  : 0
+  Pruned (direct F)    : 295511
+  Pruned (MVT F)       : 174421
+  Pruned (Krawczyk)    : 24773
+  Certified known sym  : 34
+    hit[0] N8_reg : 29
+    hit[1] N8_nr1 : 1
+    hit[2] N8_nr2 : 4
+  UNKNOWN roots        : 0
+  Max-depth failures   : 0
+  VERDICT              : *** 100% UNCONDITIONALLY PROVED ***
+=== REFEREE-HARDENED UNCONDITIONAL IEEE-754 PROOF FOR N = 9 ===
+Certified analytic gap bounds: d_min >= 0.23244449 rad, d_max <= 4.08232375 rad
+Certified 1 canonical EXACT-SYMMETRIC boxes (all R_s(K) subset U):
+  [0] N9_reg | uniq_rad=0.00050001 | sym_shift=0 (EXACTLY SYMMETRIC)
+Initial worklist: 8596 boxes across 14 cores...
+  [progress] 2000/8596 top-boxes | nodes=527141 | elapsed=7.8s
+  [progress] 4000/8596 top-boxes | nodes=1264205 | elapsed=18.1s
+  [progress] 6000/8596 top-boxes | nodes=1775719 | elapsed=22.2s
+  [progress] 8000/8596 top-boxes | nodes=2622323 | elapsed=26.9s
+  [progress] 8596/8596 top-boxes | nodes=2691707 | elapsed=27.4s
+
+=== CERTIFICATION SUMMARY FOR N = 9 (time = 27.55s) ===
+  Total nodes explored : 2701796
+  Pruned (domain/sym)  : 1930
+  Pruned (Identity *)  : 0
+  Pruned (direct F)    : 1007982
+  Pruned (MVT F)       : 306127
+  Pruned (Krawczyk)    : 39154
+  Certified known sym  : 3
+    hit[0] N9_reg : 3
+  UNKNOWN roots        : 0
+  Max-depth failures   : 0
+  VERDICT              : *** 100% UNCONDITIONALLY PROVED ***
+=== REFEREE-HARDENED UNCONDITIONAL IEEE-754 PROOF FOR N = 10 ===
+Certified analytic gap bounds: d_min >= 0.20919997 rad, d_max <= 4.04814341 rad
+Certified 1 canonical EXACT-SYMMETRIC boxes (all R_s(K) subset U):
+  [0] N10_reg | uniq_rad=0.00050001 | sym_shift=0 (EXACTLY SYMMETRIC)
+Initial worklist: 18525 boxes across 14 cores...
+  [progress] 2000/18525 top-boxes | nodes=1036302 | elapsed=28.8s
+  [progress] 4000/18525 top-boxes | nodes=1389416 | elapsed=41.7s
+  [progress] 6000/18525 top-boxes | nodes=2114160 | elapsed=58.0s
+  [progress] 8000/18525 top-boxes | nodes=3665824 | elapsed=97.5s
+  [progress] 10000/18525 top-boxes | nodes=4087028 | elapsed=109.2s
+  [progress] 12000/18525 top-boxes | nodes=4948333 | elapsed=122.9s
+  [progress] 14000/18525 top-boxes | nodes=5149584 | elapsed=128.9s
+  [progress] 16000/18525 top-boxes | nodes=5318819 | elapsed=133.7s
+  [progress] 18000/18525 top-boxes | nodes=5871843 | elapsed=137.7s
+  [progress] 18525/18525 top-boxes | nodes=6615831 | elapsed=148.1s
+
+=== CERTIFICATION SUMMARY FOR N = 10 (time = 152.38s) ===
+  Total nodes explored : 6749991
+  Pruned (domain/sym)  : 2315
+  Pruned (Identity *)  : 6302
+  Pruned (direct F)    : 2771038
+  Pruned (MVT F)       : 538743
+  Pruned (Krawczyk)    : 65855
+  Certified known sym  : 5
+    hit[0] N10_reg : 5
+  UNKNOWN roots        : 0
+  Max-depth failures   : 0
+  VERDICT              : *** 100% UNCONDITIONALLY PROVED ***

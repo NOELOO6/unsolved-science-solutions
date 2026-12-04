@@ -1,0 +1,98 @@
+Running soundness sanity checks on 24 random asymmetric configurations (N=13, 14, 20)...
+  [PASS] All 24 / 24 random asymmetric configs satisfied t<=t_max_abel, S/N<=S_ub, A_lb<=A/N^2!
+Running negative control on actual Salo-Yoder equilibria N8_nr1 and N8_nr2...
+  N8_nr1: t=0.26066<=0.31134 c_lo=3.0054<=4.3249 B1=0.4162 | A_lb=0.05990 <= A_eq=0.07006 ~= B_eq=0.07006 <= B_ub=0.07579
+  N8_nr2: t=0.49622<=0.57535 c_lo=2.4632<=3.4153 B1=0.3078 | A_lb=0.23389 <= A_eq=0.25558 ~= B_eq=0.25558 <= B_ub=0.26688
+  [PASS] Negative controls N8_nr1 & N8_nr2 properly enclosed and NOT falsely pruned!
+==================================================================================
+STRICT FE_UPWARD IEEE-754 INTERVAL CERTIFIER FOR PART A: N = 13 .. 79
+OpenMP threads: 18 | Zero libm trust | Zero symmetry assumptions
+==================================================================================
+  [N=13 start] M0=0.11298 (0.5449>0.5425) T0=1.311e-04 init_boxes=646
+    [N=13 dep= 0] in=646 -> next=190 (2.61s)
+    [N=13 dep= 1] in=190 -> next=164 (5.40s)
+    [N=13 dep= 2] in=164 -> next=204 (10.64s)
+    [N=13 dep= 3] in=204 -> next=274 (16.78s)
+    [N=13 dep= 4] in=274 -> next=352 (30.06s)
+    [N=13 dep= 5] in=352 -> next=428 (40.10s)
+    [N=13 dep= 6] in=428 -> next=274 (54.89s)
+    [N=13 dep= 7] in=274 -> next=188 (35.49s)
+    [N=13 dep= 8] in=188 -> next=0 (23.95s)
+N=13: CERTIFIED | RegA(M0=0.1130): 0.5449>0.5425 RegB(T0=1.32e-04) | infeas=450 B1=0 spec=1233 splits=1037 fail=0 | min_r=1.00003 | 219.90s
+  [N=14 start] M0=0.11834 (0.5494>0.5468) T0=1.438e-04 init_boxes=646
+    [N=14 dep= 0] in=646 -> next=162 (6.05s)
+    [N=14 dep= 1] in=162 -> next=144 (6.74s)
+    [N=14 dep= 2] in=144 -> next=164 (11.52s)
+    [N=14 dep= 3] in=164 -> next=180 (16.22s)
+    [N=14 dep= 4] in=180 -> next=126 (22.70s)
+    [N=14 dep= 5] in=126 -> next=6 (17.50s)
+    [N=14 dep= 6] in=6 -> next=0 (1.63s)
+N=14: CERTIFIED | RegA(M0=0.1184): 0.5494>0.5468 RegB(T0=1.44e-04) | infeas=457 B1=0 spec=580 splits=391 fail=0 | min_r=1.00013 | 82.34s
+N=15: CERTIFIED | RegA(M0=0.1230): 0.5531>0.5503 RegB(T0=1.56e-04) | infeas=202 B1=0 spec=751 splits=667 fail=0 | min_r=1.00006 | 99.04s
+N=16: CERTIFIED | RegA(M0=0.1269): 0.5563>0.5533 RegB(T0=1.66e-04) | infeas=202 B1=0 spec=472 splits=388 fail=0 | min_r=1.00006 | 54.46s
+N=17: CERTIFIED | RegA(M0=0.1303): 0.5596>0.5566 RegB(T0=1.75e-04) | infeas=185 B1=0 spec=350 splits=275 fail=0 | min_r=1.00047 | 39.49s
+N=18: CERTIFIED | RegA(M0=0.1329): 0.5619>0.5588 RegB(T0=1.82e-04) | infeas=179 B1=0 spec=297 splits=226 fail=0 | min_r=1.00017 | 26.81s
+N=19: CERTIFIED | RegA(M0=0.1352): 0.5639>0.5607 RegB(T0=1.88e-04) | infeas=178 B1=0 spec=225 splits=153 fail=0 | min_r=1.00062 | 16.54s
+N=20: CERTIFIED | RegA(M0=0.1372): 0.5657>0.5624 RegB(T0=1.94e-04) | infeas=178 B1=0 spec=200 splits=128 fail=0 | min_r=1.00042 | 16.23s
+N=21: CERTIFIED | RegA(M0=0.1390): 0.5673>0.5639 RegB(T0=1.99e-04) | infeas=178 B1=0 spec=185 splits=113 fail=0 | min_r=1.00064 | 14.05s
+N=22: CERTIFIED | RegA(M0=0.1406): 0.5686>0.5653 RegB(T0=2.03e-04) | infeas=185 B1=0 spec=171 splits=106 fail=0 | min_r=1.00017 | 14.07s
+N=23: CERTIFIED | RegA(M0=0.1422): 0.5700>0.5667 RegB(T0=2.08e-04) | infeas=185 B1=0 spec=163 splits=98 fail=0 | min_r=1.00036 | 11.22s
+N=24: CERTIFIED | RegA(M0=0.1436): 0.5713>0.5679 RegB(T0=2.12e-04) | infeas=185 B1=0 spec=153 splits=88 fail=0 | min_r=1.00091 | 9.62s
+N=25: CERTIFIED | RegA(M0=0.1451): 0.5726>0.5691 RegB(T0=2.16e-04) | infeas=185 B1=0 spec=147 splits=82 fail=0 | min_r=1.00088 | 8.93s
+N=26: CERTIFIED | RegA(M0=0.1462): 0.5736>0.5701 RegB(T0=2.20e-04) | infeas=185 B1=3 spec=150 splits=88 fail=0 | min_r=1.00025 | 9.06s
+N=27: CERTIFIED | RegA(M0=0.1475): 0.5747>0.5712 RegB(T0=2.24e-04) | infeas=184 B1=4 spec=139 splits=77 fail=0 | min_r=1.00091 | 8.59s
+N=28: CERTIFIED | RegA(M0=0.1481): 0.5761>0.5718 RegB(T0=2.26e-04) | infeas=184 B1=3 spec=135 splits=72 fail=0 | min_r=1.00279 | 8.51s
+N=29: CERTIFIED | RegA(M0=0.1490): 0.5753>0.5713 RegB(T0=2.28e-04) | infeas=183 B1=3 spec=128 splits=64 fail=0 | min_r=1.00384 | 8.05s
+N=30: CERTIFIED | RegA(M0=0.1498): 0.5761>0.5720 RegB(T0=2.31e-04) | infeas=182 B1=3 spec=125 splits=60 fail=0 | min_r=1.00173 | 8.00s
+N=31: CERTIFIED | RegA(M0=0.1506): 0.5767>0.5726 RegB(T0=2.33e-04) | infeas=182 B1=4 spec=120 splits=56 fail=0 | min_r=1.00061 | 7.94s
+N=32: CERTIFIED | RegA(M0=0.1513): 0.5774>0.5732 RegB(T0=2.35e-04) | infeas=181 B1=8 spec=103 splits=42 fail=0 | min_r=1.00035 | 7.19s
+N=33: CERTIFIED | RegA(M0=0.1519): 0.5780>0.5737 RegB(T0=2.37e-04) | infeas=181 B1=8 spec=98 splits=37 fail=0 | min_r=1.00195 | 6.94s
+N=34: CERTIFIED | RegA(M0=0.1525): 0.5786>0.5742 RegB(T0=2.39e-04) | infeas=181 B1=8 spec=98 splits=37 fail=0 | min_r=1.01265 | 7.33s
+N=35: CERTIFIED | RegA(M0=0.1531): 0.5791>0.5747 RegB(T0=2.41e-04) | infeas=180 B1=9 spec=96 splits=35 fail=0 | min_r=1.00669 | 7.43s
+N=36: CERTIFIED | RegA(M0=0.1536): 0.5795>0.5752 RegB(T0=2.43e-04) | infeas=180 B1=9 spec=96 splits=35 fail=0 | min_r=1.00606 | 7.32s
+N=37: CERTIFIED | RegA(M0=0.1542): 0.5798>0.5757 RegB(T0=2.45e-04) | infeas=180 B1=9 spec=93 splits=32 fail=0 | min_r=1.00066 | 7.54s
+N=38: CERTIFIED | RegA(M0=0.1547): 0.5803>0.5761 RegB(T0=2.46e-04) | infeas=180 B1=9 spec=92 splits=31 fail=0 | min_r=1.00032 | 7.58s
+N=39: CERTIFIED | RegA(M0=0.1552): 0.5808>0.5765 RegB(T0=2.48e-04) | infeas=180 B1=9 spec=92 splits=31 fail=0 | min_r=1.01101 | 7.65s
+N=40: CERTIFIED | RegA(M0=0.1556): 0.5811>0.5768 RegB(T0=2.49e-04) | infeas=181 B1=11 spec=130 splits=72 fail=0 | min_r=1.00088 | 10.90s
+N=41: CERTIFIED | RegA(M0=0.1560): 0.5815>0.5771 RegB(T0=2.50e-04) | infeas=181 B1=11 spec=128 splits=70 fail=0 | min_r=1.00490 | 11.87s
+N=42: CERTIFIED | RegA(M0=0.1563): 0.5819>0.5774 RegB(T0=2.51e-04) | infeas=181 B1=11 spec=124 splits=66 fail=0 | min_r=1.00079 | 11.56s
+N=43: CERTIFIED | RegA(M0=0.1567): 0.5822>0.5777 RegB(T0=2.52e-04) | infeas=181 B1=11 spec=121 splits=63 fail=0 | min_r=1.00072 | 12.25s
+N=44: CERTIFIED | RegA(M0=0.1570): 0.5825>0.5780 RegB(T0=2.53e-04) | infeas=181 B1=11 spec=117 splits=59 fail=0 | min_r=1.00015 | 11.54s
+N=45: CERTIFIED | RegA(M0=0.1573): 0.5828>0.5783 RegB(T0=2.54e-04) | infeas=181 B1=12 spec=111 splits=54 fail=0 | min_r=1.00219 | 11.21s
+N=46: CERTIFIED | RegA(M0=0.1576): 0.5831>0.5785 RegB(T0=2.55e-04) | infeas=181 B1=12 spec=109 splits=52 fail=0 | min_r=1.00075 | 11.37s
+N=47: CERTIFIED | RegA(M0=0.1578): 0.5833>0.5788 RegB(T0=2.56e-04) | infeas=181 B1=12 spec=104 splits=47 fail=0 | min_r=1.00288 | 10.74s
+N=48: CERTIFIED | RegA(M0=0.1581): 0.5836>0.5790 RegB(T0=2.57e-04) | infeas=181 B1=12 spec=103 splits=46 fail=0 | min_r=1.00275 | 11.06s
+N=49: CERTIFIED | RegA(M0=0.1584): 0.5839>0.5792 RegB(T0=2.58e-04) | infeas=181 B1=12 spec=99 splits=42 fail=0 | min_r=1.00060 | 10.68s
+N=50: CERTIFIED | RegA(M0=0.1586): 0.5841>0.5794 RegB(T0=2.59e-04) | infeas=181 B1=12 spec=97 splits=40 fail=0 | min_r=1.00402 | 10.60s
+N=51: CERTIFIED | RegA(M0=0.1588): 0.5843>0.5796 RegB(T0=2.59e-04) | infeas=181 B1=11 spec=95 splits=37 fail=0 | min_r=1.00229 | 10.25s
+N=52: CERTIFIED | RegA(M0=0.1590): 0.5845>0.5798 RegB(T0=2.60e-04) | infeas=181 B1=11 spec=94 splits=36 fail=0 | min_r=1.00590 | 10.64s
+N=53: CERTIFIED | RegA(M0=0.1592): 0.5847>0.5800 RegB(T0=2.61e-04) | infeas=181 B1=11 spec=91 splits=33 fail=0 | min_r=1.00018 | 9.75s
+N=54: CERTIFIED | RegA(M0=0.1594): 0.5849>0.5801 RegB(T0=2.61e-04) | infeas=181 B1=11 spec=90 splits=32 fail=0 | min_r=1.00456 | 10.00s
+N=55: CERTIFIED | RegA(M0=0.1596): 0.5851>0.5803 RegB(T0=2.62e-04) | infeas=181 B1=11 spec=87 splits=29 fail=0 | min_r=1.00091 | 9.92s
+N=56: CERTIFIED | RegA(M0=0.1599): 0.5850>0.5805 RegB(T0=2.63e-04) | infeas=181 B1=11 spec=87 splits=29 fail=0 | min_r=1.00606 | 10.05s
+N=57: CERTIFIED | RegA(M0=0.1601): 0.5851>0.5807 RegB(T0=2.63e-04) | infeas=181 B1=11 spec=86 splits=28 fail=0 | min_r=1.00112 | 9.97s
+N=58: CERTIFIED | RegA(M0=0.1603): 0.5851>0.5809 RegB(T0=2.64e-04) | infeas=181 B1=11 spec=87 splits=29 fail=0 | min_r=1.01431 | 10.63s
+N=59: CERTIFIED | RegA(M0=0.1605): 0.5851>0.5811 RegB(T0=2.65e-04) | infeas=181 B1=11 spec=86 splits=28 fail=0 | min_r=1.00633 | 10.39s
+N=60: CERTIFIED | RegA(M0=0.1607): 0.5852>0.5812 RegB(T0=2.65e-04) | infeas=181 B1=11 spec=85 splits=27 fail=0 | min_r=1.00733 | 10.63s
+N=61: CERTIFIED | RegA(M0=0.1609): 0.5854>0.5814 RegB(T0=2.66e-04) | infeas=181 B1=11 spec=84 splits=26 fail=0 | min_r=1.00707 | 11.34s
+N=62: CERTIFIED | RegA(M0=0.1611): 0.5856>0.5816 RegB(T0=2.67e-04) | infeas=181 B1=12 spec=83 splits=26 fail=0 | min_r=1.00059 | 11.13s
+N=63: CERTIFIED | RegA(M0=0.1613): 0.5858>0.5818 RegB(T0=2.67e-04) | infeas=181 B1=12 spec=83 splits=26 fail=0 | min_r=1.00448 | 10.73s
+N=64: CERTIFIED | RegA(M0=0.1615): 0.5859>0.5819 RegB(T0=2.68e-04) | infeas=179 B1=17 spec=72 splits=18 fail=0 | min_r=1.00047 | 9.49s
+N=65: CERTIFIED | RegA(M0=0.1617): 0.5861>0.5821 RegB(T0=2.69e-04) | infeas=179 B1=17 spec=71 splits=17 fail=0 | min_r=1.00155 | 9.70s
+N=66: CERTIFIED | RegA(M0=0.1618): 0.5862>0.5822 RegB(T0=2.69e-04) | infeas=179 B1=17 spec=71 splits=17 fail=0 | min_r=1.00727 | 9.93s
+N=67: CERTIFIED | RegA(M0=0.1620): 0.5864>0.5824 RegB(T0=2.70e-04) | infeas=179 B1=17 spec=71 splits=17 fail=0 | min_r=1.00982 | 10.08s
+N=68: CERTIFIED | RegA(M0=0.1621): 0.5865>0.5825 RegB(T0=2.70e-04) | infeas=179 B1=17 spec=71 splits=17 fail=0 | min_r=1.01450 | 9.96s
+N=69: CERTIFIED | RegA(M0=0.1618): 0.5874>0.5822 RegB(T0=2.69e-04) | infeas=179 B1=17 spec=71 splits=17 fail=0 | min_r=1.01800 | 10.42s
+N=70: CERTIFIED | RegA(M0=0.1611): 0.5890>0.5815 RegB(T0=2.67e-04) | infeas=179 B1=17 spec=71 splits=17 fail=0 | min_r=1.01996 | 10.53s
+N=71: CERTIFIED | RegA(M0=0.1607): 0.5853>0.5793 RegB(T0=2.65e-04) | infeas=179 B1=18 spec=69 splits=16 fail=0 | min_r=1.00243 | 10.48s
+N=72: CERTIFIED | RegA(M0=0.1609): 0.5834>0.5794 RegB(T0=2.66e-04) | infeas=179 B1=18 spec=69 splits=16 fail=0 | min_r=1.00254 | 10.39s
+N=73: CERTIFIED | RegA(M0=0.1610): 0.5835>0.5795 RegB(T0=2.66e-04) | infeas=179 B1=18 spec=69 splits=16 fail=0 | min_r=1.00907 | 10.78s
+N=74: CERTIFIED | RegA(M0=0.1612): 0.5836>0.5796 RegB(T0=2.67e-04) | infeas=178 B1=18 spec=68 splits=14 fail=0 | min_r=1.00180 | 10.22s
+N=75: CERTIFIED | RegA(M0=0.1613): 0.5837>0.5797 RegB(T0=2.67e-04) | infeas=178 B1=18 spec=68 splits=14 fail=0 | min_r=1.00316 | 10.37s
+N=76: CERTIFIED | RegA(M0=0.1612): 0.5842>0.5797 RegB(T0=2.67e-04) | infeas=178 B1=18 spec=67 splits=13 fail=0 | min_r=1.00015 | 10.25s
+N=77: CERTIFIED | RegA(M0=0.1603): 0.5859>0.5789 RegB(T0=2.64e-04) | infeas=178 B1=18 spec=67 splits=13 fail=0 | min_r=1.00447 | 10.62s
+N=78: CERTIFIED | RegA(M0=0.1600): 0.5819>0.5765 RegB(T0=2.63e-04) | infeas=178 B1=18 spec=67 splits=13 fail=0 | min_r=1.01068 | 10.86s
+N=79: CERTIFIED | RegA(M0=0.1601): 0.5805>0.5766 RegB(T0=2.64e-04) | infeas=178 B1=18 spec=66 splits=12 fail=0 | min_r=1.00216 | 10.84s
+==================================================================================
+SUMMARY: 67 / 67 INTEGERS STRICTLY CERTIFIED in 1145.63s!
+==================================================================================

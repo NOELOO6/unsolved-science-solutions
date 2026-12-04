@@ -1,0 +1,42 @@
+=== MAX-GAP CENTERED IDENTITY-(*) PROOF FOR N = 10 ===
+Bounds: d_min >= 0.209200, d_max <= 4.048144, reg uniq_rad = 0.000501
+Worklist: 8632 boxes...
+  [2000/8632] nodes=229960 p_star=52 t=6.1s
+  [4000/8632] nodes=338584 p_star=83 t=9.0s
+  [6000/8632] nodes=461032 p_star=112 t=12.0s
+  [8000/8632] nodes=713202 p_star=381 t=17.5s
+  [8632/8632] nodes=1774863 p_star=1070 t=38.0s
+
+SUMMARY N=10 (time=42.84s): nodes=2000986 | p_dom=6479 p_star=1136 p_F=723586 p_mvt=259565 p_kraw=14038 cert_reg=5 unk=0 fail=0
+  VERDICT: *** 100% UNCONDITIONALLY PROVED (UNIQUE REGULAR N-GON) ***
+=== MAX-GAP CENTERED IDENTITY-(*) PROOF FOR N = 11 ===
+Bounds: d_min >= 0.190182, d_max <= 4.020261, reg uniq_rad = 0.000501
+Worklist: 18930 boxes...
+  [2000/18930] nodes=735465 p_star=647 t=20.0s
+  [4000/18930] nodes=803143 p_star=1207 t=22.4s
+  [6000/18930] nodes=852841 p_star=1905 t=23.6s
+  [8000/18930] nodes=896033 p_star=2426 t=25.2s
+  [10000/18930] nodes=971510 p_star=3037 t=27.2s
+  [12000/18930] nodes=1042725 p_star=3237 t=29.0s
+  [14000/18930] nodes=1103655 p_star=3982 t=30.7s
+  [16000/18930] nodes=1223165 p_star=4469 t=35.9s
+  [18000/18930] nodes=1279379 p_star=4485 t=38.1s
+  [18930/18930] nodes=3017393 p_star=5147 t=72.5s
+
+SUMMARY N=11 (time=132.94s): nodes=5137624 | p_dom=11651 p_star=5659 p_F=1979871 p_mvt=554378 p_kraw=26716 cert_reg=2 unk=0 fail=0
+  VERDICT: *** 100% UNCONDITIONALLY PROVED (UNIQUE REGULAR N-GON) ***
+=== MAX-GAP CENTERED IDENTITY-(*) PROOF FOR N = 12 ===
+Bounds: d_min >= 0.174334, d_max <= 3.997086, reg uniq_rad = 0.000501
+Worklist: 17484 boxes...
+  [2000/17484] nodes=1471615 p_star=482 t=42.5s
+  [4000/17484] nodes=2328257 p_star=1092 t=74.1s
+  [6000/17484] nodes=2692733 p_star=3083 t=89.1s
+  [8000/17484] nodes=2867142 p_star=3663 t=94.6s
+  [10000/17484] nodes=3093947 p_star=4406 t=102.3s
+  [12000/17484] nodes=3216668 p_star=4877 t=106.4s
+  [14000/17484] nodes=3614429 p_star=6018 t=119.1s
+  [16000/17484] nodes=3707525 p_star=6414 t=121.8s
+  [17484/17484] nodes=11390295 p_star=9009 t=434.8s
+
+SUMMARY N=12 (time=616.95s): nodes=13711736 | p_dom=21233 p_star=9191 p_F=5600457 p_mvt=1174256 p_kraw=59379 cert_reg=94 unk=0 fail=0
+  VERDICT: *** 100% UNCONDITIONALLY PROVED (UNIQUE REGULAR N-GON) ***
