@@ -1,6 +1,6 @@
 # Complete Unconditional Resolution of Albouy–Cabral–Santos Problem 14
 
-**Release:** [`v1.0-coorbital-problem-14`](https://github.com/NOELOO6/unsolved-science-solutions/releases/tag/v1.0-coorbital-problem-14)
+**Preprint (Zenodo):** [doi:10.5281/zenodo.24808033](https://doi.org/10.5281/zenodo.24808033) · **Release:** [`v1.0-coorbital-problem-14`](https://github.com/NOELOO6/unsolved-science-solutions/releases/tag/v1.0-coorbital-problem-14)
 
 Complete, zero-symmetry, four-tier proof of **Albouy–Cabral–Santos Problem 14** (Jaume Llibre's planar $(1 + N)$-body co-orbital central configuration conjecture) across **all integers $N \ge 1$**, smashing the 1994 Casasayas–Llibre–Nunes uniqueness threshold $N \ge e^{73} \approx 5.05 \times 10^{31}$ all the way down to the sharp transition $N = 9$ and completing the exact Salo–Yoder classification and non-degeneracy certification for all $N \le 8$.
 
