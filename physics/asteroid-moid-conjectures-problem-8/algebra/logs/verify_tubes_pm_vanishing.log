@@ -1,0 +1,41 @@
+=================================================================
+LEMMA PM-1: Exact Q[a2, W, W^{-1}] Proof of e2^4 Divisibility
+=================================================================
+  [Tube P (s=-1)] Exact t^0 check: P_0(1) == 0 and B_0(W; a2) == 0 IDENTICALLY in Q[a2, W, W^-1]!
+  [Tube P (s=-1)] Exact t^1 (e2^2) check: p1(a2) = (-1/2) + (1/2)*a2^2
+  [Tube P (s=-1)] Exact t^1 (e2^2) check: q1(a2) = (-1/16) + (1/4)*a2 + (3/8)*a2^2 + (-1/4)*a2^3 + (-5/16)*a2^4
+  [Tube P (s=-1)] ==> D(W) * B_2(W; a2) == 0 IDENTICALLY in Q[a2, W, W^-1] (ALL k >= 1 simultaneously)!!
+  [Tube M1 (s=+1)] Exact t^0 check: P_0(1) == 0 and B_0(W; a2) == 0 IDENTICALLY in Q[a2, W, W^-1]!
+  [Tube M1 (s=+1)] Exact t^1 (e2^2) check: p1(a2) = (-1/2) + (1/2)*a2^2
+  [Tube M1 (s=+1)] Exact t^1 (e2^2) check: q1(a2) = (-1/16) + (-1/4)*a2 + (3/8)*a2^2 + (1/4)*a2^3 + (-5/16)*a2^4
+  [Tube M1 (s=+1)] ==> D(W) * B_2(W; a2) == 0 IDENTICALLY in Q[a2, W, W^-1] (ALL k >= 1 simultaneously)!!
+
+=================================================================
+LEMMA PM-2: Exact Q[e2, b2, w, w^{-1}] Proof of a2^2 Divisibility
+=================================================================
+  [Tube P (s=-1)] Exact a2^1 solution: sig1* = (1/2)*e2^5, cI1* = (-1)*e2^2 + (1/2)*e2^4
+  [Tube P (s=-1)] ==> g_0(w) == 0 AND g_1(w) == 0 IDENTICALLY in Q[e2, b2, w, w^-1] (ALL k >= 1, ALL e2)!!
+  [Tube M1 (s=+1)] Exact a2^1 solution: sig1* = (-1/2)*e2^5, cI1* = (1)*e2^2 + (-1/2)*e2^4
+  [Tube M1 (s=+1)] ==> g_0(w) == 0 AND g_1(w) == 0 IDENTICALLY in Q[e2, b2, w, w^-1] (ALL k >= 1, ALL e2)!!
+
+=================================================================
+LEMMA PM-3: Exact (1 - a2)^2 Divisibility on Tube M1 Cone (Off-Center)
+=================================================================
+  [Tube M1 Cone] Exact algebraic verification: r1(v) - r2(v) = O(delta) and r2z(v) = O(delta)
+  ==> D(u_-(v), v) = ||r1(u_-(v)) - r2(v)||^2 = O(delta^2) IDENTICALLY for ALL (e2, ex, ey, xu, xv, w)!
+  ==> g_-(w) = f_-'(v)/(2*a2) is EXACTLY DIVISIBLE by (1 - a2)^2 EVEN OFF-CENTER!!
+
+=================================================================
+LEMMA PM-4: Exact Q[a2, W, W^{-1}] Proof of e2^2 Divisibility of
+            partial_{q_j}[g_phys(e2*W) - P_2(e2*W)]|_{q*}
+=================================================================
+  [Tube P (s=-1)] EXACT FACTORIZATION: d(-i*g_0)/dU|_1 == (-1/2) * D(W) IDENTICALLY!
+  [Tube P (s=-1)] d(-i*g_0)/d(t_mal) = (-1)*W^-2   (ZERO for ALL k >= 3!)
+  [Tube P (s=-1)] d(-i*g_0)/d(H_hat) = [(-1/2) + (-1/2)*a2]*W^-1 + [(-1/2)*a2 + (-1/2)*a2^2]*W^-2   (ZERO for ALL k >= 3!)
+  [Tube P (s=-1)] ==> ALL 4 linear off-center tail derivatives divide EXACTLY by e2^2!!
+  [Tube M1 (s=+1)] EXACT FACTORIZATION: d(-i*g_0)/dU|_1 == (1/2) * D(W) IDENTICALLY!
+  [Tube M1 (s=+1)] d(-i*g_0)/d(t_mal) = (1)*W^-2   (ZERO for ALL k >= 3!)
+  [Tube M1 (s=+1)] d(-i*g_0)/d(H_hat) = [(1/2) + (-1/2)*a2]*W^-1 + [(-1/2)*a2 + (1/2)*a2^2]*W^-2   (ZERO for ALL k >= 3!)
+  [Tube M1 (s=+1)] ==> ALL 4 linear off-center tail derivatives divide EXACTLY by e2^2!!
+
+ALL 4 EXACT SYMBOLIC DIVISIBILITY LEMMAS (PM-1..PM-4) PROVED OVER Q[a2, e2, b2] WITH ZERO FLOATING POINT!

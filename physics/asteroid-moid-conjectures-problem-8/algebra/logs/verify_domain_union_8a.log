@@ -1,0 +1,17 @@
+=================================================================
+EXACT RATIONAL (Fraction) SEAM & DOMAIN-UNION VERIFICATION (8A)
+=================================================================
+[PASS] Locus B sigma partition: Side1 [1/3, inf), Side2-Far [0.14, 1/3], Side2-Near (0, 1/6] (overlap = 0.02667 > 0)
+[PASS] Piece A Hole C subset Piece C: a2 [0.95,1] c [0.94,1], |S|,hI <= 0.18 < 0.20 => eps_c <= 0.25, da <= 0.06
+[PASS] Piece A Hole P subset Piece B Tube P: |e| <= 0.13252 < 0.14, |x| <= 0.11669 < 0.18
+[PASS] Piece A Hole M1(a2<=0.955) subset Piece B Tube M1: |e| <= 0.06626 < 0.08, |x| <= 0.11669 < 0.18
+[PASS] Piece A Hole M1(a2 in [0.95,0.96]) subset Piece C Hole C: hI <= 0.05431 < 0.20, |S| <= 0.06 < 0.20 (overlap [0.950, 0.955])
+[PASS] Piece C M1 micro-cone (Face0 & Face6, r=0.220) subset Piece B M3 Cone: max = 0.28205 < 0.300, a2 [0.94,1] c [0.93,1]
+[PASS] Piece B Tube P inner core: covers [0.0000, 1.0000] (30 pieces, min seam overlap = 0.00050 > 0)
+[PASS] Piece B Tube M1 Bulk inner core: covers [0.0000, 0.9550] (35 pieces, min seam overlap = 0.00050 > 0)
+[PASS] Piece B M3 Cone inner core: covers [0.9300, 1.0000] (4 pieces, min seam overlap = 0.00100 > 0)
+[PASS] Piece B Phase 4 companion skip-regions: K=3 overlap [0, 0.484] strictly covers both skip cutoffs (0.45, 0.47)!
+[PASS] Theorem B3 e_1 partition covers [0.045, 1.000] (strictly overlaps Locus B eta_B = 0.050 by 0.005)
+=================================================================
+ALL EXACT RATIONAL SEAM & DOMAIN-UNION CHECKS PASSED (ZERO GAPS!)
+=================================================================

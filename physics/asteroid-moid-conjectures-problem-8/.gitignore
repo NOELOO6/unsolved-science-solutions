@@ -1,0 +1,22 @@
+# Compiled binaries built by build_all.sh
+algebra/cert_*
+algebra/perp_branches
+algebra/probe_*
+algebra/test_*
+!algebra/*.cpp
+!algebra/*.hpp
+!algebra/*.py
+!algebra/*.sh
+!algebra/logs/*.log
+search-cert/cert_*
+search-cert/bench_*
+search-cert/check_*
+search-cert/hunt_*
+search-cert/test_*
+!search-cert/*.cpp
+!search-cert/*.hpp
+!search-cert/*.py
+!search-cert/*.sh
+!search-cert/logs/*.log
+__pycache__/
+*.pyc

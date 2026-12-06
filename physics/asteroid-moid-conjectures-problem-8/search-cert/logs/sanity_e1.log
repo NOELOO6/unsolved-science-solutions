@@ -1,0 +1,2 @@
+  [prog] q=0 act=9 vis=65536 cert=32797 wind=0 maxd=33 t=40.1s
+[CHART2] nu=[0.31,0.34] s2=[0.24,0.27] e1=[0.99,1] CERT_8A=46155 WIND=0 EXCL=0 VISIT=92182 FAIL=0 MAXD=33 TIME=58s (2e+03 box/s)

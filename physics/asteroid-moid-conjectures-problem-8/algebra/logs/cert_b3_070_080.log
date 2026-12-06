@@ -1,0 +1,44 @@
+[SELF-TEST 1] All 7 Z-aligned faces (F*W+eps*D1 vs 6x6 Sylv + W(i)=64i*e1^2*Z_*Z+): max_rel_err=3.906e-12
+[PRECOMP D1 TABLE] n_e1=5, n_d4=3, 12 radii built in 9.91 s (3.7 MB)
+  [UD1_global at e1~0.7500]: r=0.03:373897.5(F=0.11) r=0.06:209550.9(F=0.40) r=0.10:154825.4(F=1.02) r=0.15:140199.5(F=2.06) r=0.22:151643.3(F=3.75) r=0.30:191158.9(F=5.72) r=0.40:286289.9(F=7.71) r=0.50:468130.3(F=8.78) r=0.60:827489.6(F=8.75) r=0.70:1612299.0(F=7.64) r=0.78:3048267.9(F=6.09) r=0.85:6106320.8(F=4.37)
+[SELF-TEST 2] Poly11 Cub35 + Quart70(D4) + 0.5*eps*D5 encloses exact D^(1) (max true/ub=0.4797, raw-d1=3.50e-16, d4-exact=2.11e-16)
+Certifying Theorem B3 [8A: w>=2] (Z-Aligned 7-Face Monomial-Dom + 5D-First): e1 in [0.7000, 0.8000], eps in (0, 0.0010], max_depth=52, 896 jobs...
+  [progress 112/896 jobs, 6.6s] cert=16261 (MD=9014 W=4941 d6=0 fail=0 maxd=22)
+  [heartbeat 8.3s] cert=20000 (MD=10911 W=6275 d6=0 maxd=22)
+  [heartbeat 19.2s] cert=40000 (MD=20458 W=13446 d6=0 maxd=23)
+  [progress 224/896 jobs, 30.9s] cert=58365 (MD=29527 W=20270 d6=0 fail=0 maxd=23)
+  [heartbeat 32.0s] cert=60000 (MD=30402 W=20802 d6=0 maxd=23)
+  [heartbeat 46.1s] cert=80000 (MD=40538 W=28412 d6=0 maxd=23)
+  [progress 336/896 jobs, 46.6s] cert=80605 (MD=40875 W=28644 d6=0 fail=0 maxd=23)
+  [heartbeat 59.6s] cert=100000 (MD=50731 W=35804 d6=0 maxd=23)
+  [progress 448/896 jobs, 71.5s] cert=114943 (MD=59342 W=39347 d6=0 fail=0 maxd=23)
+  [heartbeat 75.2s] cert=120000 (MD=62458 W=40354 d6=0 maxd=23)
+  [heartbeat 91.8s] cert=140000 (MD=74196 W=45309 d6=0 maxd=23)
+  [heartbeat 108.4s] cert=160000 (MD=86363 W=51229 d6=0 maxd=23)
+  [heartbeat 125.6s] cert=180000 (MD=98460 W=56720 d6=0 maxd=23)
+  [progress 560/896 jobs, 140.4s] cert=196148 (MD=108752 W=61310 d6=0 fail=0 maxd=23)
+  [heartbeat 143.5s] cert=200000 (MD=111088 W=62534 d6=0 maxd=23)
+  [heartbeat 159.6s] cert=220000 (MD=122925 W=69364 d6=0 maxd=23)
+  [heartbeat 175.7s] cert=240000 (MD=135508 W=75536 d6=0 maxd=23)
+  [heartbeat 198.0s] cert=260000 (MD=148037 W=81985 d6=0 maxd=23)
+  [progress 672/896 jobs, 202.3s] cert=265589 (MD=151545 W=83427 d6=0 fail=0 maxd=23)
+  [new maxd=42 at 203.4s cert=267567 face=6] u0=[-0.00391,-0.00195] u1=[0.87793,0.87891] u2=[-0.00391,0.00000] u3=[0.00000,0.00195] e1=[0.70078,0.70156] eps=[0.00000,0.00100]
+  [new maxd=43 at 203.5s cert=267649 face=6] u0=[-0.00391,-0.00195] u1=[0.87793,0.87842] u2=[-0.00391,0.00000] u3=[0.00000,0.00195] e1=[0.70078,0.70156] eps=[0.00000,0.00100]
+  [new maxd=44 at 203.6s cert=267774 face=6] u0=[-0.00391,-0.00195] u1=[0.87842,0.87891] u2=[-0.00391,-0.00195] u3=[0.00000,0.00195] e1=[0.70078,0.70156] eps=[0.00000,0.00100]
+  [new maxd=45 at 205.1s cert=269546 face=6] u0=[-0.00391,-0.00195] u1=[0.87891,0.87939] u2=[-0.00391,-0.00195] u3=[0.00000,0.00195] e1=[0.70039,0.70078] eps=[0.00000,0.00100]
+  [heartbeat 214.2s] cert=280000 (MD=159733 W=87553 d6=0 maxd=45)
+  [progress 784/896 jobs, 219.9s] cert=286893 (MD=163472 W=89905 d6=0 fail=0 maxd=45)
+  [heartbeat 231.6s] cert=300000 (MD=169977 W=94451 d6=0 maxd=45)
+  [heartbeat 259.6s] cert=320000 (MD=179889 W=102346 d6=0 maxd=45)
+  [new maxd=46 at 261.6s cert=321480 face=6] u0=[-0.00391,-0.00195] u1=[0.87695,0.87744] u2=[-0.00195,0.00000] u3=[-0.00098,-0.00049] e1=[0.70234,0.70312] eps=[0.00000,0.00100]
+  [heartbeat 286.2s] cert=340000 (MD=190134 W=111171 d6=0 maxd=46)
+  [heartbeat 309.2s] cert=360000 (MD=199767 W=121110 d6=0 maxd=46)
+  [heartbeat 325.6s] cert=380000 (MD=210294 W=130164 d6=0 maxd=46)
+  [heartbeat 341.1s] cert=400000 (MD=220625 W=139483 d6=0 maxd=46)
+  [progress 896/896 jobs, 361.6s] cert=415873 (MD=226139 W=149540 d6=0 fail=0 maxd=46)
+=================================================================
+Elapsed:      361.63 s  (OpenMP threads: 18)
+Certified:    415873 boxes  (pruned=40194, MD_w3=485, MD_w2m=225654, W_w3=143826, W_w2m=5714, d6=0)
+Max depth:    46
+UNRESOLVED:   0
+=================================================================

@@ -1,0 +1,77 @@
+[SELF-TEST 1 & 2] 200 3D pts + Dual6 implicit-diff: max|g-g_ref|=2.777e-13, max_d6_rel=1.617e-09 => PASS
+[GLOBAL ANNULUS ISO PASS] 3.0*rho <= |w| <= 1/(3.0*rho) 4 roots separated! (max dF/P0: in=0.2263, ReU=0=0.2218, out=0.0535)
+[TIER-1.5 ANNULUS ISO PASS] |S|<=1.05 => 1.75*rho <= |w| <= 1/(1.75*rho) 4 roots separated! (max dF/P0: in=0.5168, ReU=0=0.5366, out=0.1007)
+[TIER-2 ANNULUS ISO PASS] |S|<=0.35 => 1.35*rho <= |w| <= 1/(1.35*rho) 4 roots separated! (max dF/P0: in=0.4244, ReU=0=0.5108, out=0.1230)
+[TIER-3 ANNULUS ISO PASS] |S|<=0.12 => 1.05*rho <= |w| <= 1/(1.05*rho) 4 roots separated! (max dF/P0: in=0.5745, ReU=0=0.7106, out=0.1780)
+Certifying Theorem B2 Side 2-Near Piece A (Bulk + Villarceau + Anti-Aligned Cyl): 128 jobs, max_depth=64...
+  [progress 20/128 jobs, 0.3s] cert=308 (P=0 M1=0 S=0 C=0 fail=0 maxd=8)
+  [progress 40/128 jobs, 0.5s] cert=613 (P=0 M1=0 S=0 C=0 fail=0 maxd=9)
+  [new maxd=24 face=0] a2=[0.08000,0.16000] rho=[0.03750,0.05000] f0=[0.96875,0.97656] f1=[0.87500,0.93750] th=[0.04909,0.05522] al=[2.74889,2.79798]
+  [heartbeat 5.6s] cert=5000 (holes: P=0 M1=0 C=0 | maxd=24)
+  [progress 60/128 jobs, 6.5s] cert=5629 (P=0 M1=0 S=0 C=0 fail=0 maxd=24)
+  [heartbeat 14.3s] cert=10000 (holes: P=0 M1=0 C=0 | maxd=24)
+  [new maxd=25 face=0] a2=[0.10000,0.12000] rho=[0.02500,0.05000] f0=[0.96875,0.98438] f1=[0.89062,0.90625] th=[0.02454,0.03682] al=[2.89616,2.94524]
+  [new maxd=26 face=0] a2=[0.10000,0.11000] rho=[0.02500,0.05000] f0=[0.96875,0.98438] f1=[0.87500,0.89062] th=[0.02454,0.03682] al=[2.89616,2.94524]
+  [new maxd=27 face=0] a2=[0.10000,0.11000] rho=[0.02500,0.05000] f0=[0.96875,0.98438] f1=[0.87500,0.89062] th=[0.02454,0.03682] al=[2.89616,2.92070]
+  [new maxd=28 face=0] a2=[0.05000,0.06000] rho=[0.02500,0.05000] f0=[0.97656,0.98438] f1=[0.88281,0.89062] th=[0.02454,0.04909] al=[2.92070,2.94524]
+  [heartbeat 23.1s] cert=15000 (holes: P=0 M1=8 C=0 | maxd=28)
+  [new maxd=29 face=0] a2=[0.07500,0.08000] rho=[0.02500,0.05000] f0=[0.96875,0.97656] f1=[0.87500,0.88281] th=[0.00000,0.04909] al=[2.89616,2.90843]
+  [new maxd=30 face=0] a2=[0.07500,0.08000] rho=[0.02500,0.05000] f0=[0.97656,0.98438] f1=[0.96094,0.96484] th=[0.00000,0.04909] al=[2.96979,2.98206]
+  [heartbeat 30.8s] cert=20000 (holes: P=43 M1=201 C=0 | maxd=30)
+  [progress 80/128 jobs, 33.0s] cert=21702 (P=53 M1=334 S=0 C=0 fail=0 maxd=30)
+  [heartbeat 36.8s] cert=25000 (holes: P=61 M1=816 C=0 | maxd=30)
+  [new maxd=31 face=0] a2=[0.08500,0.09000] rho=[0.02500,0.05000] f0=[0.97266,0.97656] f1=[0.78516,0.78906] th=[0.00000,0.04909] al=[3.06796,3.08023]
+  [new maxd=32 face=0] a2=[0.12500,0.12750] rho=[0.02500,0.05000] f0=[0.98047,0.98438] f1=[0.78516,0.78906] th=[0.00000,0.04909] al=[2.94524,2.95751]
+  [new maxd=33 face=0] a2=[0.12500,0.12750] rho=[0.02500,0.05000] f0=[0.98047,0.98438] f1=[0.78516,0.78906] th=[0.00000,0.04909] al=[2.94524,2.95138]
+  [heartbeat 42.7s] cert=30000 (holes: P=126 M1=1296 C=0 | maxd=33)
+  [new maxd=34 face=0] a2=[0.14500,0.14750] rho=[0.02500,0.05000] f0=[0.96875,0.97266] f1=[0.75977,0.76172] th=[0.00000,0.04909] al=[2.94524,2.95138]
+  [new maxd=35 face=0] a2=[0.14000,0.14250] rho=[0.02500,0.05000] f0=[0.96875,0.97070] f1=[0.75781,0.75977] th=[0.00000,0.04909] al=[2.95138,2.95751]
+  [new maxd=36 face=0] a2=[0.14000,0.14125] rho=[0.02500,0.05000] f0=[0.97070,0.97266] f1=[0.75781,0.75977] th=[0.00000,0.04909] al=[2.95138,2.95751]
+  [heartbeat 46.7s] cert=35000 (holes: P=126 M1=1981 C=0 | maxd=36)
+  [heartbeat 51.2s] cert=40000 (holes: P=126 M1=2607 C=0 | maxd=36)
+  [heartbeat 55.7s] cert=45000 (holes: P=126 M1=2917 C=0 | maxd=36)
+  [heartbeat 60.1s] cert=50000 (holes: P=145 M1=3139 C=0 | maxd=36)
+  [progress 100/128 jobs, 64.4s] cert=54892 (P=147 M1=3280 S=0 C=0 fail=0 maxd=36)
+  [heartbeat 64.5s] cert=55000 (holes: P=147 M1=3280 C=0 | maxd=36)
+  [heartbeat 68.7s] cert=60000 (holes: P=164 M1=3344 C=0 | maxd=36)
+  [heartbeat 73.3s] cert=65000 (holes: P=182 M1=3347 C=0 | maxd=36)
+  [heartbeat 77.4s] cert=70000 (holes: P=222 M1=3389 C=0 | maxd=36)
+  [heartbeat 81.7s] cert=75000 (holes: P=222 M1=3461 C=0 | maxd=36)
+  [heartbeat 86.0s] cert=80000 (holes: P=223 M1=3765 C=0 | maxd=36)
+  [heartbeat 90.7s] cert=85000 (holes: P=231 M1=4027 C=0 | maxd=36)
+  [heartbeat 96.6s] cert=90000 (holes: P=270 M1=4140 C=0 | maxd=36)
+  [heartbeat 102.9s] cert=95000 (holes: P=270 M1=4149 C=0 | maxd=36)
+  [heartbeat 109.1s] cert=100000 (holes: P=270 M1=4190 C=0 | maxd=36)
+  [heartbeat 114.4s] cert=105000 (holes: P=344 M1=4503 C=0 | maxd=36)
+  [heartbeat 119.6s] cert=110000 (holes: P=431 M1=5150 C=0 | maxd=36)
+  [heartbeat 124.5s] cert=115000 (holes: P=437 M1=5707 C=0 | maxd=36)
+  [heartbeat 129.3s] cert=120000 (holes: P=437 M1=6527 C=0 | maxd=36)
+  [heartbeat 134.1s] cert=125000 (holes: P=437 M1=7307 C=0 | maxd=36)
+  [heartbeat 139.4s] cert=130000 (holes: P=460 M1=7973 C=0 | maxd=36)
+  [heartbeat 144.6s] cert=135000 (holes: P=460 M1=8334 C=0 | maxd=36)
+  [new maxd=37 face=0] a2=[0.15500,0.15625] rho=[0.05000,0.10833] f0=[0.97266,0.97461] f1=[0.75000,0.75195] th=[0.00000,0.04909] al=[2.94831,2.95138]
+  [new maxd=38 face=0] a2=[0.15500,0.15625] rho=[0.05000,0.10833] f0=[0.97266,0.97461] f1=[0.75000,0.75098] th=[0.00000,0.04909] al=[2.94524,2.94831]
+  [new maxd=39 face=0] a2=[0.15500,0.15625] rho=[0.05000,0.10833] f0=[0.97266,0.97363] f1=[0.75000,0.75098] th=[0.00000,0.04909] al=[2.94524,2.94831]
+  [heartbeat 149.6s] cert=140000 (holes: P=461 M1=8840 C=0 | maxd=39)
+  [heartbeat 154.2s] cert=145000 (holes: P=525 M1=9880 C=0 | maxd=39)
+  [heartbeat 158.8s] cert=150000 (holes: P=545 M1=10648 C=0 | maxd=39)
+  [heartbeat 163.4s] cert=155000 (holes: P=580 M1=11226 C=0 | maxd=39)
+  [progress 120/128 jobs, 165.9s] cert=157592 (P=580 M1=11336 S=0 C=0 fail=0 maxd=39)
+  [heartbeat 168.3s] cert=160000 (holes: P=583 M1=11389 C=0 | maxd=39)
+  [heartbeat 173.1s] cert=165000 (holes: P=591 M1=11455 C=0 | maxd=39)
+  [heartbeat 178.0s] cert=170000 (holes: P=603 M1=11526 C=0 | maxd=39)
+  [heartbeat 183.2s] cert=175000 (holes: P=617 M1=11731 C=0 | maxd=39)
+  [heartbeat 188.5s] cert=180000 (holes: P=625 M1=11943 C=0 | maxd=39)
+  [heartbeat 194.8s] cert=185000 (holes: P=690 M1=12086 C=0 | maxd=39)
+  [heartbeat 201.2s] cert=190000 (holes: P=734 M1=12497 C=0 | maxd=39)
+  [heartbeat 207.2s] cert=195000 (holes: P=773 M1=13564 C=0 | maxd=39)
+  [heartbeat 212.9s] cert=200000 (holes: P=849 M1=14964 C=0 | maxd=39)
+  [heartbeat 220.2s] cert=205000 (holes: P=1010 M1=16384 C=0 | maxd=39)
+  [progress 128/128 jobs, 230.9s] cert=207799 (P=1235 M1=16848 S=0 C=0 fail=0 maxd=39)
+=================================================================
+Theorem B2 Side 2-Near Piece A (Bulk + Villarceau + Anti-Aligned)
+Elapsed:    230.89 s  (OpenMP threads: 9)
+Certified:  207799 boxes (holes: P=1235 M1=16848 S=0 C=0)
+Max depth:  39
+FAIL:       0
+=================================================================
